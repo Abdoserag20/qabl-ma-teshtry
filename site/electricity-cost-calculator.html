@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>احسب استهلاك جهازك من الكهرباء بالجنيه | قبل ما تشتري</title>
+<meta name="description" content="حاسبة تقديرية لاستهلاك الكهرباء: القدرة بالواط × عدد ساعات الاستخدام × سعر الكيلووات في شريحتك = التكلفة الشهرية بالجنيه.">
+<link rel="canonical" href="https://abdoserag20.github.io/qabl-ma-teshtry/electricity-cost-calculator.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="قبل ما تشتري">
+<meta property="og:title" content="احسب استهلاك جهازك من الكهرباء بالجنيه | قبل ما تشتري">
+<meta property="og:description" content="حاسبة تقديرية لاستهلاك الكهرباء: القدرة بالواط × عدد ساعات الاستخدام × سعر الكيلووات في شريحتك = التكلفة الشهرية بالجنيه.">
+<meta property="og:url" content="https://abdoserag20.github.io/qabl-ma-teshtry/electricity-cost-calculator.html">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "احسب استهلاك جهازك من الكهرباء بالجنيه", "description": "حاسبة تقديرية لاستهلاك الكهرباء: القدرة بالواط × عدد ساعات الاستخدام × سعر الكيلووات في شريحتك = التكلفة الشهرية بالجنيه.", "inLanguage": "ar", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "author": {"@type": "Organization", "name": "قبل ما تشتري"}, "publisher": {"@type": "Organization", "name": "قبل ما تشتري"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://abdoserag20.github.io/qabl-ma-teshtry/electricity-cost-calculator.html"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html">قبل ما <span>تشتري</span></a>
+<nav><a href="index.html">الرئيسية</a><a href="pages/about.html">من نحن</a><a href="pages/methodology.html">المنهجية</a><a href="pages/disclosure.html">الإفصاح</a></nav>
+</div></header>
+<main><div class="wrap">
+<div class="crumbs"><a href="index.html">الرئيسية</a> / احسب استهلاك جهازك من الكهرباء بالجنيه</div>
+<p class="meta">آخر تحديث: 25 ديسمبر 2026 · قراءة 5 دقائق</p>
+<p class="lede">قبل ما تشتري جهاز، اعرف تكلفة تشغيله الشهرية — مش سعره بس. الحاسبة دي بتحوّل القدرة بالواط لرقم بالجنيه على أساس سعر الشريحة اللي في فاتورتك.</p>
+
+<div class="calc" id="kwh-calc">
+<label for="watts">قدرة الجهاز (واط) — مكتوبة على اللافتة أو في المواصفات</label>
+<input id="watts" type="number" inputmode="decimal" placeholder="مثال: 2000" min="10" max="10000">
+<label for="hours">عدد ساعات التشغيل الفعلية في اليوم</label>
+<input id="hours" type="number" inputmode="decimal" value="1" min="0.1" max="24" step="0.5">
+<label for="days">عدد أيام الاستخدام في الشهر</label>
+<input id="days" type="number" inputmode="numeric" value="30" min="1" max="31">
+<label for="price">سعر الكيلووات/ساعة في شريحتك (جنيه) — من آخر فاتورة كهرباء</label>
+<input id="price" type="number" inputmode="decimal" placeholder="مثال: 2.20" min="0.1" max="20" step="0.01">
+<input type="button" id="kwh-go" value="احسب التكلفة">
+<div class="out" id="kwh-out">املأ الخانات واضغط «احسب التكلفة».</div>
+<p class="note">الحساب تقديري: القدرة المكتوبة غالبًا أقصى قدرة، والاستهلاك الفعلي بيقل في التشغيل المتقطع. سعر الشريحة بيختلف حسب إجمالي استهلاكك الشهري — استخدم السعر الظاهر في آخر فاتورة.</p>
+</div>
+<script>
+(function(){
+  var go=document.getElementById('kwh-go');
+  if(!go) return;
+  go.addEventListener('click',function(){
+    var w=parseFloat(document.getElementById('watts').value||'0');
+    var h=parseFloat(document.getElementById('hours').value||'0');
+    var d=parseFloat(document.getElementById('days').value||'0');
+    var p=parseFloat(document.getElementById('price').value||'0');
+    if(!w||!h||!d||!p){document.getElementById('kwh-out').textContent='املأ كل الخانات بأرقام صحيحة.';return;}
+    var kwh=(w/1000)*h*d;
+    var cost=kwh*p;
+    var yearly=cost*12;
+    document.getElementById('kwh-out').textContent='الاستهلاك التقديري: '+kwh.toFixed(1)+' كيلووات/ساعة شهريًا — التكلفة: '+cost.toFixed(0)+' جنيهًا شهريًا (نحو '+yearly.toFixed(0)+' جنيهًا في السنة).';
+  });
+})();
+</script>
+
+<h2>إزاي تستخدم الرقم؟</h2>
+<p>الحاسبة بتساعدك تقارن بين جهازين قبل الشراء: جهاز أعلى كفاءة بفرق سعر معقول ممكن يوفّر الفرق في التشغيل على سنتين–ثلاثة. وهي كمان بتوريك الأجهزة اللي بتاكل كهرباء من غير ما تحس: السخانات، التكييفات، والمجففات.</p>
+
+<h2>أمثلة تقديرية</h2>
+<table>
+<tr><th>الجهاز</th><th>القدرة التقريبية</th><th>الاستخدام</th><th>الاستهلاك الشهري</th></tr>
+<tr><td>تكييف ١.٥ حصان</td><td>١٣٠٠–١٦٠٠ واط</td><td>٦ ساعات × ٣٠ يومًا</td><td>٢٣٠–٢٩٠ ك.و.س</td></tr>
+<tr><td>غسالة</td><td>٢٠٠٠ واط (سخان)</td><td>دورة كل يومين</td><td>٢٠–٣٠ ك.و.س</td></tr>
+<tr><td>قلاية هوائية</td><td>١٥٠٠ واط</td><td>٢٠ دقيقة × ١٢ مرة</td><td>٦ ك.و.س</td></tr>
+<tr><td>ثلاجة</td><td>١٥٠–٢٥٠ واط (متوسط)</td><td>٢٤ ساعة</td><td>٤٥–٧٥ ك.و.س</td></tr>
+</table>
+<p class="note">الأرقام إرشادية وتختلف حسب الموديل والكفاءة وظروف الاستخدام. المنهجية: معادلة الاستهلاك الأساسية (القدرة × الزمن) مع توضيح أن القدرة المعلنة أقصى قيمة.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+<p><strong>قبل ما تشتري</strong> — دليل شراء الأجهزة المنزلية — بالمواصفات، مش بالإعلانات</p>
+<p class="note">المحتوى مبني على المواصفات المنشورة من الشركات المصنّعة وتجارب المستخدمين، وليس على تجربة يدوية للمنتجات. لا نعرض أسعارًا؛ السعر النهائي والتوفر يظهران على صفحة المتجر نفسها.</p>
+<p class="note"><a href="pages/about.html">من نحن</a> · <a href="pages/methodology.html">المنهجية</a> · <a href="pages/disclosure.html">إفصاح العمولة</a> · <a href="pages/privacy.html">الخصوصية</a> · <a href="pages/terms.html">الشروط</a></p>
+<p class="note">© 2026 قبل ما تشتري</p>
+</div></footer>
+</body></html>

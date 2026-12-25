@@ -1,0 +1,44 @@
+
+:root{--ink:#14181d;--muted:#5c6672;--line:#e2ddd3;--bg:#fbfaf7;--card:#fff;--accent:#0f6b52;--accent-soft:#eaf3ef;--warn:#8a4b12;--warn-soft:#fdf3e7}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI","Noto Naskh Arabic",Tahoma,Arial,sans-serif;line-height:1.9;font-size:17px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header.site{border-bottom:1px solid var(--line);background:var(--card)}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:20px;color:var(--ink)}
+.brand span{color:var(--accent)}
+nav a{color:var(--muted);font-size:15px;margin-inline-start:14px}
+main{padding:26px 0 40px}
+h1{font-size:30px;line-height:1.5;margin:0 0 10px}
+h2{font-size:22px;margin:32px 0 10px;line-height:1.5}
+h3{font-size:18px;margin:22px 0 8px}
+p,li{margin:0 0 12px}
+ul,ol{padding-inline-start:22px}
+.meta{color:var(--muted);font-size:14px;margin-bottom:22px}
+.lede{font-size:19px;color:#26303a;margin-bottom:22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:22px 0}
+.box h3{margin-top:0}
+.box.accent{background:var(--accent-soft);border-color:#cfe4dc}
+.box.warn{background:var(--warn-soft);border-color:#f0dcc0}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:8px 10px;text-align:right;vertical-align:top}
+th{background:#f3f0e9;font-weight:700}
+.cards{display:grid;grid-template-columns:1fr;gap:14px;margin:22px 0}
+@media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+footer.site{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:14px;background:var(--card)}
+footer.site a{color:var(--muted)}
+.crumbs{font-size:14px;color:var(--muted);margin-bottom:14px}
+.crumbs a{color:var(--muted)}
+.note{font-size:14px;color:var(--muted)}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin:22px 0}
+.calc label{display:block;margin:10px 0 4px;font-size:15px;color:#26303a}
+.calc input,.calc select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font-size:16px;font-family:inherit;background:#fff}
+.calc button{margin-top:14px;padding:11px 18px;border:0;border-radius:9px;background:var(--accent);color:#fff;font-size:16px;font-family:inherit;cursor:pointer}
+.calc .out{margin-top:14px;padding:12px 14px;background:var(--accent-soft);border-radius:9px;font-weight:700}
+input[type=button]{-webkit-appearance:none}

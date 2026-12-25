@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>احسب قدرة التكييف اللي محتاجها لغرفتك (BTU وحصان) | قبل ما تشتري</title>
+<meta name="description" content="حاسبة مجانية لتحديد قدرة التكييف المناسبة لغرفتك بالمتر المربع: BTU والحصان، مع عوامل الشمس وعدد الأفراد وارتفاع السقف.">
+<link rel="canonical" href="https://abdoserag20.github.io/qabl-ma-teshtry/ac-capacity-calculator.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="قبل ما تشتري">
+<meta property="og:title" content="احسب قدرة التكييف اللي محتاجها لغرفتك (BTU وحصان) | قبل ما تشتري">
+<meta property="og:description" content="حاسبة مجانية لتحديد قدرة التكييف المناسبة لغرفتك بالمتر المربع: BTU والحصان، مع عوامل الشمس وعدد الأفراد وارتفاع السقف.">
+<meta property="og:url" content="https://abdoserag20.github.io/qabl-ma-teshtry/ac-capacity-calculator.html">
+<meta property="og:locale" content="ar_EG">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "احسب قدرة التكييف اللي محتاجها لغرفتك (BTU وحصان)", "description": "حاسبة مجانية لتحديد قدرة التكييف المناسبة لغرفتك بالمتر المربع: BTU والحصان، مع عوامل الشمس وعدد الأفراد وارتفاع السقف.", "inLanguage": "ar", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "author": {"@type": "Organization", "name": "قبل ما تشتري"}, "publisher": {"@type": "Organization", "name": "قبل ما تشتري"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://abdoserag20.github.io/qabl-ma-teshtry/ac-capacity-calculator.html"}}</script>
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="brand" href="index.html">قبل ما <span>تشتري</span></a>
+<nav><a href="index.html">الرئيسية</a><a href="pages/about.html">من نحن</a><a href="pages/methodology.html">المنهجية</a><a href="pages/disclosure.html">الإفصاح</a></nav>
+</div></header>
+<main><div class="wrap">
+<div class="crumbs"><a href="index.html">الرئيسية</a> / احسب قدرة التكييف اللي محتاجها لغرفتك (BTU وحصان)</div>
+<p class="meta">آخر تحديث: 25 ديسمبر 2026 · قراءة 6 دقائق</p>
+<p class="lede">أكبر خطأ في شراء التكييف: قدرة أكبر من اللازم أو أقل. الأقل مش هتبرّد، والأكبر بتستهلك أكتر وبتشتغل بكرات وقطع تشغيل متكررة. الحاسبة دي تقدّر القدرة على أساس مساحة غرفتك وعوامل بسيطة.</p>
+
+<div class="calc" id="ac-calc">
+<label for="area">مساحة الغرفة (متر مربع)</label>
+<input id="area" type="number" inputmode="decimal" placeholder="مثال: 20" min="4" max="120">
+<label for="sun">تعرض الغرفة للشمس</label>
+<select id="sun">
+<option value="1.0">مظللة أغلب اليوم</option>
+<option value="1.1" selected>شمس جزئية</option>
+<option value="1.25">شمس مباشرة على الشبابيك أغلب اليوم</option>
+</select>
+<label for="people">عدد الأفراد اللي بيقعدوا في الغرفة عادة</label>
+<input id="people" type="number" inputmode="numeric" value="2" min="1" max="12">
+<label for="floor">الطابق</label>
+<select id="floor">
+<option value="0">طابق أوسط أو أرضي</option>
+<option value="0.1">آخر طابق (السطح فوقه)</option>
+</select>
+<input type="button" id="ac-go" value="احسب القدرة">
+<div class="out" id="ac-out">اكتب مساحة الغرفة واضغط «احسب القدرة».</div>
+<p class="note">الحساب تقديري ويعتمد على متوسط ٦٠٠ وحدة BTU لكل متر مربع في مناخ مصر، مع تعديلات للشمس وعدد الأفراد والطابق. الغرف ذات النوافذ الزجاجية الكبيرة أو المطابخ تحتاج قدرة أعلى — راجع فني تركيب معتمد قبل الشراء.</p>
+</div>
+<script>
+(function(){
+  var go=document.getElementById('ac-go');
+  if(!go) return;
+  go.addEventListener('click',function(){
+    var a=parseFloat(document.getElementById('area').value||'0');
+    if(!a||a<4){document.getElementById('ac-out').textContent='اكتب مساحة صحيحة بالمتر المربع.';return;}
+    var sun=parseFloat(document.getElementById('sun').value);
+    var ppl=parseInt(document.getElementById('people').value||'2',10);
+    var fl=parseFloat(document.getElementById('floor').value);
+    var btu=a*600*sun+(Math.max(0,ppl-2)*400)+(a*600*fl);
+    btu=Math.round(btu/500)*500;
+    var hp=(btu/9000);
+    var rec;
+    if(hp<=1.1) rec='١ حصان (٩٠٠٠ BTU) أو ١.٢٥ حصان حسب ظروف الغرفة';
+    else if(hp<=1.6) rec='١.٥ حصان (١٢٠٠٠ BTU)';
+    else if(hp<=2.2) rec='٢.٢٥ حصان (١٨٠٠٠ BTU)';
+    else if(hp<=2.8) rec='٣ حصان (٢٤٠٠٠ BTU)';
+    else rec='أكثر من ٣ حصان — يُفضّل وحدة مركزية أو أكتر من وحدة، استشر فنيًا';
+    document.getElementById('ac-out').textContent='القدرة التقديرية: '+btu.toLocaleString('en-US')+' BTU ≈ '+hp.toFixed(1)+' حصان — المقاس الأنسب: '+rec;
+  });
+})();
+</script>
+
+<h2>ليه القدرة الزيادة مش مكسب</h2>
+<p>التكييف الأكبر بيسقّع الهوا بسرعة ويقف، فما بيشتغلش وقت كافي لإزالة الرطوبة — والنتيجة إنك بتحس بـ«برد مبلول» مش راحة حقيقية. وفي المقابل التكييف الأصغر بيشتغل طول الوقت بدون ما يوصل لدرجة الحرارة المطلوبة، وبيستهلك أكتر ويقصر عمره.</p>
+
+<h2>عوامل بتغيّر الحساب</h2>
+<ul>
+<li><strong>الرطوبة:</strong> في المدن الساحلية، الرطوبة العالية بتحتاج قدرة أعلى قليلًا أو خاصية تجفيف جيدة.</li>
+<li><strong>النوافذ:</strong> زجاج كبير بدون ستارة أو عزل = حمل حراري إضافي.</li>
+<li><strong>المطبخ:</strong> أجهزة الطهي بتضيف حرارة، فالمطبخ محتاج قدرة أعلى من غرفة بنفس المساحة.</li>
+<li><strong>عدد الأفراد:</strong> كل شخص بيضيف حملًا حراريًا بسيطًا (نحو ٤٠٠ BTU).</li>
+<li><strong>ارتفاع السقف:</strong> سقف أعلى من ٣ أمتار معناه حجم هواء أكبر يحتاج قدرة أعلى.</li>
+</ul>
+
+<h2>قبل التركيب</h2>
+<p>تأكد من: وجود مكان للوحدة الخارجية وتهويتها، طول المواسير المسموح في المواصفات، عزل المواسير، وميل خرطوم الصرف. التركيب السيئ بيلغي مزايا أي تكييف مهما كانت قدرته.</p>
+<p class="note">الحاسبة أداة تقديرية لا تغني عن معاينة فنية. المنهجية: معادلات متعارف عليها لتقدير الأحمال الحرارية مع تعديلات لمناخ مصر.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+<p><strong>قبل ما تشتري</strong> — دليل شراء الأجهزة المنزلية — بالمواصفات، مش بالإعلانات</p>
+<p class="note">المحتوى مبني على المواصفات المنشورة من الشركات المصنّعة وتجارب المستخدمين، وليس على تجربة يدوية للمنتجات. لا نعرض أسعارًا؛ السعر النهائي والتوفر يظهران على صفحة المتجر نفسها.</p>
+<p class="note"><a href="pages/about.html">من نحن</a> · <a href="pages/methodology.html">المنهجية</a> · <a href="pages/disclosure.html">إفصاح العمولة</a> · <a href="pages/privacy.html">الخصوصية</a> · <a href="pages/terms.html">الشروط</a></p>
+<p class="note">© 2026 قبل ما تشتري</p>
+</div></footer>
+</body></html>
