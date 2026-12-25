@@ -4,8 +4,8 @@
 
 ## البنية
 - `content/` — مقالات وصفحات بصيغة HTML مع front-matter (title, slug, description, date).
-- `build.py` — مولّد ثابت بدون أي اعتماديات خارجية: يبني `site/` مع `sitemap.xml` و`robots.txt` وبيانات schema.org.
-- `site/` — المخرج المنشور (لا يُحرَّر يدويًا).
+- `build.py` — مولّد ثابت بدون أي اعتماديات خارجية: يبني `docs/` مع `sitemap.xml` و`robots.txt` وبيانات schema.org.
+- `docs/` — المخرج المنشور (لا يُحرَّر يدويًا).
 
 ## البناء
 ```
@@ -13,7 +13,7 @@ python3 build.py
 ```
 
 ## النشر
-`site/` تُنشر على فرع `gh-pages` أو `main` عبر GitHub Pages.
+`docs/` تُنشر على فرع `gh-pages` أو `main` عبر GitHub Pages.
 
 ## المبادئ
 - لا أسعار مكتوبة في المحتوى؛ السعر يُقرأ من المتجر.

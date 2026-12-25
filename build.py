@@ -5,7 +5,7 @@ import os, re, html, datetime, shutil, json
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CONTENT = os.path.join(ROOT, "content")
-OUT = os.path.join(ROOT, "site")
+OUT = os.path.join(ROOT, "docs")
 SITE_URL = "https://abdoserag20.github.io/qabl-ma-teshtry"
 BRAND = "قبل ما تشتري"
 TAGLINE = "دليل شراء الأجهزة المنزلية — بالمواصفات، مش بالإعلانات"
