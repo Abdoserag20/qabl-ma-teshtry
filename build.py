@@ -72,6 +72,7 @@ HEAD = """<!doctype html>
 <meta property="og:locale" content="ar_EG">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="{root}style.css">
+{verif}
 {jsonld}
 </head>
 <body>
@@ -143,9 +144,15 @@ def render(meta, body, depth, titles=None):
         ld = '<script type="application/ld+json">' + json.dumps({"@context":"https://schema.org","@type":"WebPage","name":meta["title"],"description":meta.get("description",""),"inLanguage":"ar","url":url}, ensure_ascii=False) + "</script>"
     else:
         ld = jsonld_article(meta, url)
+    verif = ""
+    vf = os.path.join(ROOT, "gsc_verification.txt")
+    if os.path.exists(vf):
+        tok = open(vf, encoding="utf-8").read().strip()
+        if tok:
+            verif = f'<meta name="google-site-verification" content="{tok}">'
     head = HEAD.format(title=html.escape(title), desc=html.escape(desc), url=url,
                        root=root, brand=BRAND, ogtype="article" if meta.get("type") != "page" else "website",
-                       jsonld=ld)
+                       jsonld=ld, verif=verif)
     foot = FOOT.format(root=root, brand=BRAND, tagline=TAGLINE)
     crumbs = ""
     if slug != "index":
