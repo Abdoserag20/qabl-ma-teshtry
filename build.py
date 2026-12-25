@@ -119,7 +119,7 @@ def jsonld_article(meta, url):
     }
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
 
-def render(meta, body, depth):
+def render(meta, body, depth, titles=None):
     slug = meta["slug"]
     if slug == "index":
         depth = 0
@@ -161,7 +161,32 @@ def render(meta, body, depth):
             except Exception:
                 return d
         meta_line = f'<p class="meta">آخر تحديث: {ar_date(meta.get("updated", meta.get("date","")))} · قراءة {meta.get("read","6")} دقائق</p>\n'
-    out = head + crumbs + meta_line + body + "\n" + foot
+    extra = ""
+    # FAQ block (visible + FAQPage schema)
+    faq_raw = meta.get("faq")
+    if faq_raw:
+        try:
+            faq = json.loads(faq_raw)
+        except Exception:
+            faq = []
+        if faq:
+            items = "".join(
+                f'<h3>{html.escape(q["q"])}</h3><p>{html.escape(q["a"])}</p>' for q in faq)
+            extra += f'<div class="box faq"><h2>أسئلة شائعة</h2>{items}</div>\n'
+            ld2 = {"@context": "https://schema.org", "@type": "FAQPage",
+                   "mainEntity": [{"@type": "Question", "name": q["q"],
+                                   "acceptedAnswer": {"@type": "Answer", "text": q["a"]}} for q in faq]}
+            extra += '<script type="application/ld+json">' + json.dumps(ld2, ensure_ascii=False) + "</script>\n"
+    # related links
+    rel_raw = meta.get("related")
+    if rel_raw and titles:
+        links = []
+        for sl in [x.strip() for x in rel_raw.split(",") if x.strip()]:
+            if sl in titles:
+                links.append(f'<li><a href="{root}{sl}.html">{html.escape(titles[sl])}</a></li>')
+        if links:
+            extra += '<div class="box"><h3>أدلة ذات صلة</h3><ul>' + "".join(links) + "</ul></div>\n"
+    out = head + crumbs + meta_line + body + "\n" + extra + foot
     dest = os.path.join(OUT, rel)
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     open(dest, "w", encoding="utf-8").write(out)
@@ -174,13 +199,19 @@ def main():
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     open(os.path.join(OUT, "style.css"), "w", encoding="utf-8").write(CSS)
-    items = []
+    parsed = []
+    titles = {}
     for name in sorted(os.listdir(CONTENT)):
         if not name.endswith(".html"):
             continue
         meta, body = parse(os.path.join(CONTENT, name))
+        parsed.append((meta, body))
+        if meta.get("type") != "page" and meta.get("slug") != "index":
+            titles[meta["slug"]] = meta["title"]
+    items = []
+    for meta, body in parsed:
         depth = 1 if meta.get("type") == "page" else 0
-        items.append(render(meta, body, depth))
+        items.append(render(meta, body, depth, titles))
     arts = [i for i in items if i["type"] == "article"]
     arts.sort(key=lambda x: x["date"], reverse=True)
     # sitemap
