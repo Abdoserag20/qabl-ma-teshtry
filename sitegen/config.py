@@ -25,6 +25,7 @@ NAV = [
     ("index.html", "الرئيسية"),
     ("products.html", "المنتجات"),
     ("radar.html", "الرادار"),
+    ("lab.html", "المختبر"),
     ("guides.html", "الأدلة"),
     ("compare.html", "المقارنة"),
     ("favorites.html", "المفضلة"),

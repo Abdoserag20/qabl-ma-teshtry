@@ -14,6 +14,7 @@ from sitegen import config as C
 from sitegen import content as K
 from sitegen import render as R
 from sitegen import render_auth as A
+from sitegen import render_lab as L
 
 OUT = os.path.join(ROOT, "docs")
 ASSETS = os.path.join(ROOT, "assets")
@@ -58,10 +59,10 @@ def main():
     for path, doc in [R.render_home(pages, products), R.render_products_index(products),
                       R.render_guides(pages), R.render_search(), R.render_compare(products),
                       R.render_favorites(products), R.render_404()] + \
-                     ([A.signup(), A.login(), A.forgot(), A.reset(), A.confirm(), A.account(), A.admin()] if C.ACCOUNTS_ENABLED else []) + [R.render_radar(products, pages)]:
+                     ([A.signup(), A.login(), A.forgot(), A.reset(), A.confirm(), A.account(), A.admin()] if C.ACCOUNTS_ENABLED else []) + [R.render_radar(products, pages), L.lab_index(), L.electricity()]:
         write(path, doc)
         written.append(path)
-        if path in ("index.html", "products.html", "guides.html", "radar.html"):
+        if path in ("index.html", "products.html", "guides.html", "radar.html", "lab.html", "lab/electricity.html"):
             urls.append((path, TODAY))
 
     for slug in C.CATEGORY_NAMES:
@@ -92,7 +93,9 @@ def main():
         idx.append({"t": name, "u": K.category_url(slug), "k": "g", "s": blurb, "g": name})
     for extra in [("كل المنتجات", "products.html", "كل المنتجات ومقارنتها"), ("أدلة الشراء", "guides.html", "كل أدلة الشراء"),
                   ("المقارنة", "compare.html", "قارن منتجين"), ("المفضلة", "favorites.html", "منتجاتك المحفوظة"),
-                  ("رادار السوق", "radar.html", "الأكثر مشاهدة والأكثر بحثًا داخل الموقع")]:
+                  ("رادار السوق", "radar.html", "الأكثر مشاهدة والأكثر بحثًا داخل الموقع"),
+                  ("مختبر قبل ما تشتري", "lab.html", "حاسبات وقرارات تفاعلية"),
+                  ("حاسبة استهلاك الكهرباء", "lab/electricity.html", "احسب استهلاك الجهاز وتكلفته")]:
         idx.append({"t": extra[0], "u": extra[1], "k": "g", "s": extra[2], "g": extra[0]})
     write("search-index.json", json.dumps(idx, ensure_ascii=False, separators=(",", ":")))
 
