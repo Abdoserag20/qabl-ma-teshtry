@@ -612,3 +612,10 @@ a.sec-card:hover{transform:translateY(-3px);border-color:var(--gold)}
 .sec-card--soon{opacity:.72}
 .sec-card .soon{margin-top:auto;display:inline-block;padding:3px 9px;border-radius:var(--r-pill);font-size:11.5px;
   border:1px solid var(--line-strong);color:var(--muted);width:fit-content}
+
+/* admin: analytics blocks */
+.admin-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px}
+.admin-h3{font-size:15px;margin:0 0 8px;color:var(--ink-soft)}
+.admin-list{margin:0;padding-inline-start:18px;font-size:13.5px;line-height:1.9;color:var(--muted)}
+.admin-list b{color:var(--ink);font-weight:600}
+.admin-list .n{float:left;color:var(--gold);font-variant-numeric:tabular-nums}

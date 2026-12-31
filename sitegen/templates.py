@@ -215,5 +215,7 @@ def scripts(depth, names=()):
     names = list(names)
     if "search" not in names:
         names = ["search"] + names
+    if C.ACCOUNTS_ENABLED and "analytics" not in names:
+        names = names + ["analytics"]
     out = "".join('<script src="%sassets/js/%s.js?v=%s" defer></script>' % (root, n, _asset_ver("js/%s.js" % n)) for n in names)
     return out + "\n</body>\n</html>\n"

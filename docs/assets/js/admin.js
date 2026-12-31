@@ -132,6 +132,35 @@
     }).catch(function (e) { fail(out, e); });
   }
 
+
+  function renderAnalytics(a) {
+    var stats = $("[data-analytics-stats]");
+    if (stats) {
+      stats.innerHTML = [["زيارات", a.views], ["زوار (جلسات)", a.visitors], ["مشاركات", a.shares], ["أيام", a.days]]
+        .map(function (c) { return '<div class="stat"><span class="stat__n">' + esc(c[1]) + '</span><span class="stat__l">' + esc(c[0]) + "</span></div>"; }).join("");
+    }
+    function list(sel, rows, key) {
+      var el = $(sel);
+      if (!el) return;
+      if (!rows || !rows.length) { el.innerHTML = '<li class="muted">مفيش بيانات لسه</li>'; return; }
+      el.innerHTML = rows.map(function (r) {
+        var label = r[key] == null || r[key] === "" ? "(غير معروف)" : r[key];
+        return "<li><b>" + esc(label) + '</b><span class="n">' + esc(r.n) + "</span></li>";
+      }).join("");
+    }
+    list("[data-top-pages]", a.top_pages, "path");
+    list("[data-top-products]", a.top_products, "product_id");
+    list("[data-top-tools]", a.top_tools, "tool");
+    list("[data-top-searches]", a.top_searches, "q");
+    list("[data-top-refs]", a.referrers, "host");
+  }
+
+  function loadAnalytics(days) {
+    return api("/rest/v1/rpc/analytics_summary", { method: "POST", body: { days: days || 7 } })
+      .then(renderAnalytics)
+      .catch(function (e) { fail($("[data-analytics-msg]"), e); });
+  }
+
   function bind() {
     document.addEventListener("click", function (ev) {
       var b = ev.target.closest("[data-act]");
@@ -157,6 +186,11 @@
           .catch(function (e) { fail(uout, e); });
       }
     });
+    document.addEventListener("click", function (ev) {
+      var d = ev.target.closest("[data-days]");
+      if (!d) return;
+      loadAnalytics(parseInt(d.getAttribute("data-days"), 10));
+    });
     var save = $("[data-save-announcement]");
     if (save) save.addEventListener("click", saveAnnouncement);
   }
@@ -175,6 +209,7 @@
         loadMessages().catch(function (e) { fail($("[data-inbox-msg]"), e); });
         loadUsers().catch(function (e) { fail($("[data-users-msg]"), e); });
         loadSettings().catch(function () {});
+        loadAnalytics(7).catch(function () {});
       })
       .catch(function (e) { gate("مش قادر أتحقق من صلاحيتك: " + (e.message || "خطأ")); });
   });

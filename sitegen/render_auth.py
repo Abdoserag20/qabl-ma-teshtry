@@ -157,6 +157,24 @@ def admin():
       <div class="stats" data-admin-stats></div>
     </section>
     <section class="admin-sec">
+      <h2>أداء الموقع</h2>
+      <p class="muted">أرقام من موقعنا نفسه: بدون كوكيز وبدون تخزين أي بيانات شخصية. بتتسجل زيارة الصفحة، البحث، استخدام الأداة، ضغط رابط المنتج، والمشاركة.</p>
+      <div class="row" style="gap:8px;flex-wrap:wrap;margin:10px 0">
+        <button class="btn btn--sm btn--ghost" type="button" data-days="7">٧ أيام</button>
+        <button class="btn btn--sm btn--ghost" type="button" data-days="30">٣٠ يوم</button>
+        <button class="btn btn--sm btn--ghost" type="button" data-days="90">٩٠ يوم</button>
+      </div>
+      <div class="form-msg" data-analytics-msg role="status" aria-live="polite"></div>
+      <div class="stats" data-analytics-stats></div>
+      <div class="admin-cols">
+        <div><h3 class="admin-h3">أكثر الصفحات</h3><ol class="admin-list" data-top-pages></ol></div>
+        <div><h3 class="admin-h3">أكثر المنتجات نقرًا</h3><ol class="admin-list" data-top-products></ol></div>
+        <div><h3 class="admin-h3">أكثر الأدوات استخدامًا</h3><ol class="admin-list" data-top-tools></ol></div>
+        <div><h3 class="admin-h3">أكثر الكلمات بحثًا</h3><ol class="admin-list" data-top-searches></ol></div>
+        <div><h3 class="admin-h3">مصادر الزيارات</h3><ol class="admin-list" data-top-refs></ol></div>
+      </div>
+    </section>
+    <section class="admin-sec">
       <h2>رسائل الزوار</h2>
       <p class="muted">بتوصل من فورم التواصل في الموقع. تقدر تعلّمها مقروءة أو تم الرد أو سبام، أو تحذفها.</p>
       <div class="form-msg" data-inbox-msg role="status" aria-live="polite"></div>
