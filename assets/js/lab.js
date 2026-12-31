@@ -263,4 +263,66 @@
     uRender();
   }
 
+  /* ---------- washer load picker ---------- */
+  var wl = $("[data-tool=load]");
+  if (wl) {
+    var wout = $("[data-out]", wl), wmsg = $("[data-share-msg]", wl);
+    function wRead() {
+      var g = function (k) { var f = $("[data-" + k + "]", wl); return f ? f.value : ""; };
+      return { people: num(g("people")), washes: num(g("washes")), bulky: g("bulky") === "1" };
+    }
+    function wCalc(v) {
+      if (!(v.people > 0) || !(v.washes > 0)) return null;
+      var band, why, href, name;
+      if (v.bulky || v.people >= 6 || v.washes >= 5) {
+        band = "١١–١٣ كجم"; name = "washer-13kg-guide";
+        why = [];
+        if (v.bulky) why.push("عندك مفارش أو بطانيات كبيرة");
+        if (v.people >= 6) why.push("عدد أفراد البيت " + fmt(v.people, 0) + " أو أكتر");
+        if (v.washes >= 5) why.push("عدد الغسلات في الأسبوع " + fmt(v.washes, 0) + " أو أكتر");
+      } else if (v.people >= 4 || v.washes >= 3) {
+        band = "٩–١٠ كجم"; name = "washer-10kg-guide";
+        why = [];
+        if (v.people >= 4) why.push("عدد أفراد البيت " + fmt(v.people, 0));
+        if (v.washes >= 3) why.push("عدد الغسلات في الأسبوع " + fmt(v.washes, 0));
+      } else {
+        band = "٧–٨ كجم"; name = "washer-8kg-family";
+        why = ["عدد أفراد البيت " + fmt(v.people, 0), "عدد الغسلات في الأسبوع " + fmt(v.washes, 0)];
+      }
+      href = "../" + name + ".html";
+      return { band: band, why: why, href: href };
+    }
+    function wRender() {
+      var v = wRead(), r = wCalc(v);
+      if (!r) { wout.innerHTML = '<span class="muted">اكتب عدد أفراد البيت وعدد الغسلات في الأسبوع عشان تطلع النتيجة.</span>'; return; }
+      var html = '<div class="lab-out"><div><span class="lab-k">الفئة المناسبة</span><b>' + r.band + '</b></div></div>' +
+        '<p class="hint">السبب: ' + r.why.join(" · ") + '.</p>' +
+        '<p><a class="btn btn--ghost btn--sm" href="' + r.href + '">اقرا دليل الفئة دي</a></p>' +
+        '<p class="hint">قاعدة إرشادية مش قاعدة من مصنّع — راجع جدول التغطية في صفحة المصنّع، وقيس مكان الغسالة قبل الشراء.</p>';
+      wout.innerHTML = html;
+    }
+    wl.addEventListener("input", wRender);
+    wl.addEventListener("change", wRender);
+    var wshare = $("[data-share]", wl);
+    if (wshare) wshare.addEventListener("click", function () {
+      var v = wRead(), q = new URLSearchParams();
+      if (isFinite(v.people)) q.set("people", v.people);
+      if (isFinite(v.washes)) q.set("washes", v.washes);
+      q.set("bulky", v.bulky ? "1" : "0");
+      var url = location.origin + location.pathname + "?" + q.toString();
+      var done = function () { wmsg.textContent = "اتنسخ الرابط — شاركه مع أي حد."; wmsg.className = "form-msg show ok"; };
+      if (navigator.share) { navigator.share({ title: "أي حمولة غسالة تناسبك؟", url: url }).then(done).catch(function () {}); }
+      else if (navigator.clipboard) { navigator.clipboard.writeText(url).then(done).catch(function () { wmsg.textContent = url; }); }
+      else { wmsg.textContent = url; }
+      if (window.qmtTrack) window.qmtTrack("tool", { tool: "washer-load" });
+    });
+    (function () {
+      var q = new URLSearchParams(location.search);
+      ["people", "washes", "bulky"].forEach(function (k) {
+        var f = $("[data-" + k + "]", wl); if (f && q.get(k)) f.value = q.get(k);
+      });
+    })();
+    wRender();
+  }
+
 })();

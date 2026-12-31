@@ -24,6 +24,7 @@ def lab_index():
     <a class="sec-card" href="lab/air-conditioner.html"><span class="sec-card__n">٠٢</span><h3>حاسبة قدرة التكييف</h3><p>BTU المناسب للمساحة والظروف (شمس، الدور، عدد الأفراد) بجدول جهاز حماية المستهلك.</p></a>
     <a class="sec-card" href="lab/running-cost.html"><span class="sec-card__n">٠٣</span><h3>تكلفة التشغيل طويلة المدى</h3><p>قارن جهازين على ٥ سنين: كهرباء بسعر فاتورتك + صيانة بتكتبها إنت.</p></a>
     <a class="sec-card" href="lab/unit-price.html"><span class="sec-card__n">٠٤</span><h3>حاسبة سعر الوحدة</h3><p>عبوة كبيرة ولا صغيرة؟ قارن سعر الكيلو أو اللتر أو القطعة بين اختيارين وتعرف الأوفر فعلًا.</p></a>
+    <a class="sec-card" href="lab/washer-load.html"><span class="sec-card__n">٠٥</span><h3>أي حمولة غسالة تناسبك؟</h3><p>عدد أفراد البيت وعدد الغسلات في الأسبوع يحددوا الحمولة المناسبة — مش العكس.</p></a>
   </div>
   <p class="hint mt-4">كل الأدوات بتشتغل جوه المتصفح: مفيش بيانات بتتبعت لأي مكان، ومفيش كوكيز.</p>
 </div></section>"""
@@ -227,4 +228,47 @@ def unit_price():
           crumb_ld([("../index.html", "الرئيسية"), ("../lab.html", "المختبر"), ("", "سعر الوحدة")])]
     return _shell("lab/unit-price.html", "حاسبة سعر الوحدة — عبوة كبيرة ولا صغيرة؟ | %s" % C.BRAND,
                   "قارن سعر الكيلو أو اللتر أو القطعة بين اختيارين وتعرف الأوفر ونسبة الفرق — حساب جوه المتصفح بدون أسعار مفترضة.",
+                  body, ld)
+
+def washer_load():
+    body = """<section class="section section--tight"><div class="wrap">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a> <span>/</span> <a href="../lab.html">المختبر</a> <span>/</span> <span>حمولة الغسالة</span></nav>
+  <span class="eyebrow">أداة ٠٥</span>
+  <h1>أي حمولة غسالة تناسبك؟</h1>
+  <p class="lede">الحمولة مش «أكبر أحسن». اكتب عدد أفراد البيت وعدد الغسلات في الأسبوع، والأداة تقولك الفئة المناسبة (٧–٨ / ٩–١٠ / ١١–١٣ كجم) وليه — وتوديك على الدليل اللي يشرح الفئة دي.</p>
+  <div class="calc" data-tool="load">
+    <div class="calc-grid">
+      <label class="field"><span>عدد أفراد البيت</span><input class="input" type="number" inputmode="number" data-people min="1" max="12" step="1" placeholder="مثال: 4"></label>
+      <label class="field"><span>عدد الغسلات في الأسبوع</span><input class="input" type="number" inputmode="number" data-washes min="1" max="14" step="1" placeholder="مثال: 3"></label>
+      <label class="field"><span>فيه مفارش/بطانيات كبيرة بتغسلها في البيت؟</span><select class="input" data-bulky><option value="0">لأ</option><option value="1">أيوه</option></select></label>
+    </div>
+    <div class="out" data-out></div>
+    <div class="row mt-3" style="gap:10px;flex-wrap:wrap"><button class="btn btn--ghost btn--sm" type="button" data-share>شارك النتيجة برابط</button></div>
+    <div class="form-msg" data-share-msg role="status" aria-live="polite"></div>
+  </div>
+  <div class="prose mt-4">
+    <h2>طريقة القرار</h2>
+    <p>الفكرة إن الحمولة بتتحسب بعدد الدورات في الأسبوع مش بعدد الأفراد لوحده: بيت من ٦ أفراد بيغسل مرتين في الأسبوع ممكن يكون أنسب ليه حمولة أصغر من بيت من ٤ بيغسل كل يوم. القواعد اللي بتستخدمها الأداة:</p>
+    <ul>
+      <li><b>١١–١٣ كجم:</b> فيه مفارش/بطانيات كبيرة، أو ٦ أفراد أو أكتر، أو ٥ غسلات أو أكتر في الأسبوع.</li>
+      <li><b>٩–١٠ كجم:</b> ٤–٥ أفراد، أو ٣–٤ غسلات في الأسبوع.</li>
+      <li><b>٧–٨ كجم:</b> أقل من ٤ أفراد وأقل من ٣ غسلات في الأسبوع.</li>
+    </ul>
+    <h2>الافتراضات والحدود</h2>
+    <ul>
+      <li>دي <b>قاعدة إرشادية</b> مش قاعدة من مصنّع. جدول التغطية بيختلف من موديل للتاني، فراجع صفحة المصنّع للموديل اللي بتشتريه.</li>
+      <li>الحمولة الأكبر مش معناها تنظيف أحسن: دورة بحمولة قليلة في حلة كبيرة بتقلل كفاءة الغسيل.</li>
+      <li>قيس مكان الغسالة ومسار الدخول قبل الشراء — الحمولة الأكبر جسم أعرض وأثقل.</li>
+      <li>الأداة مش بتقول ماركة ولا موديل، ومش بتفترض أسعار.</li>
+    </ul>
+    <h2>الخصوصية</h2>
+    <p>الحساب كله جوه متصفحك. لو شاركت الرابط، الأرقام بتكون في الرابط نفسه بس.</p>
+  </div>
+</div></section>"""
+    ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "أي حمولة غسالة تناسبك؟",
+           "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "ar",
+           "url": C.SITE_URL + "/lab/washer-load.html", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}},
+          crumb_ld([("../index.html", "الرئيسية"), ("../lab.html", "المختبر"), ("", "حمولة الغسالة")])]
+    return _shell("lab/washer-load.html", "أي حمولة غسالة تناسبك؟ حاسبة القرار | %s" % C.BRAND,
+                  "أداة تحدد فئة حمولة الغسالة المناسبة (٧–٨ / ٩–١٠ / ١١–١٣ كجم) على أساس عدد أفراد البيت وعدد الغسلات في الأسبوع — بدون ماركات ولا أسعار.",
                   body, ld)
