@@ -59,10 +59,10 @@ def main():
     for path, doc in [R.render_home(pages, products), R.render_products_index(products),
                       R.render_guides(pages), R.render_search(), R.render_compare(products),
                       R.render_favorites(products), R.render_404()] + \
-                     ([A.signup(), A.login(), A.forgot(), A.reset(), A.confirm(), A.account(), A.admin()] if C.ACCOUNTS_ENABLED else []) + [R.render_radar(products, pages), L.lab_index(), L.electricity()]:
+                     ([A.signup(), A.login(), A.forgot(), A.reset(), A.confirm(), A.account(), A.admin()] if C.ACCOUNTS_ENABLED else []) + [R.render_radar(products, pages), L.lab_index(), L.electricity(), L.air_conditioner()]:
         write(path, doc)
         written.append(path)
-        if path in ("index.html", "products.html", "guides.html", "radar.html", "lab.html", "lab/electricity.html"):
+        if path in ("index.html", "products.html", "guides.html", "radar.html", "lab.html", "lab/electricity.html", "lab/air-conditioner.html"):
             urls.append((path, TODAY))
 
     for slug in C.CATEGORY_NAMES:
@@ -95,7 +95,8 @@ def main():
                   ("المقارنة", "compare.html", "قارن منتجين"), ("المفضلة", "favorites.html", "منتجاتك المحفوظة"),
                   ("رادار السوق", "radar.html", "الأكثر مشاهدة والأكثر بحثًا داخل الموقع"),
                   ("مختبر قبل ما تشتري", "lab.html", "حاسبات وقرارات تفاعلية"),
-                  ("حاسبة استهلاك الكهرباء", "lab/electricity.html", "احسب استهلاك الجهاز وتكلفته")]:
+                  ("حاسبة استهلاك الكهرباء", "lab/electricity.html", "احسب استهلاك الجهاز وتكلفته"),
+                  ("حاسبة قدرة التكييف", "lab/air-conditioner.html", "BTU المناسب لمساحة المكان")]:
         idx.append({"t": extra[0], "u": extra[1], "k": "g", "s": extra[2], "g": extra[0]})
     write("search-index.json", json.dumps(idx, ensure_ascii=False, separators=(",", ":")))
 

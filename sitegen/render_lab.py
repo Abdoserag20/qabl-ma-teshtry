@@ -21,7 +21,7 @@ def lab_index():
   <p class="lede">حاسبات وقرارات تفاعلية تحوّل الأرقام اللي على علبة الجهاز لرقم في فاتورتك. كل أداة بتقولك طريقة حسابها وافتراضاتها وحدودها، والنتيجة تقدر تشاركها برابط.</p>
   <div class="sections-map">
     <a class="sec-card" href="lab/electricity.html"><span class="sec-card__n">٠١</span><h3>حاسبة استهلاك الكهرباء</h3><p>قدرة الجهاز × ساعات التشغيل = استهلاك شهري وسنوي، والتكلفة بسعر الكيلوواط من فاتورتك.</p></a>
-    <div class="sec-card sec-card--soon"><span class="sec-card__n">٠٢</span><h3>حاسبة قدرة التكييف</h3><p>BTU المناسب للمساحة والظروف (شمس، عدد الأفراد، الارتفاع).</p><span class="soon">قيد الإنشاء</span></div>
+    <a class="sec-card" href="lab/air-conditioner.html"><span class="sec-card__n">٠٢</span><h3>حاسبة قدرة التكييف</h3><p>BTU المناسب للمساحة والظروف (شمس، الدور، عدد الأفراد) بجدول جهاز حماية المستهلك.</p></a>
     <div class="sec-card sec-card--soon"><span class="sec-card__n">٠٣</span><h3>تكلفة التشغيل طويلة المدى</h3><p>مقارنة جهازين على ٥ سنين: كهرباء + مياه + صيانة تقديرية.</p><span class="soon">قيد الإنشاء</span></div>
     <div class="sec-card sec-card--soon"><span class="sec-card__n">٠٤</span><h3>أي جهاز يناسبك؟</h3><p>أسئلة قصيرة عن استخدامك، والنتيجة فئة مواصفات تناسبك — مش ماركة.</p><span class="soon">قيد الإنشاء</span></div>
   </div>
@@ -71,4 +71,63 @@ def electricity():
           crumb_ld([("../index.html", "الرئيسية"), ("../lab.html", "المختبر"), ("", "حاسبة الكهرباء")])]
     return _shell("lab/electricity.html", "حاسبة استهلاك الكهرباء والتكلفة | %s" % C.BRAND,
                   "احسب استهلاك أي جهاز منزلي بالكيلوواط/ساعة شهريًا وسنويًا، والتكلفة بسعر الكيلوواط من فاتورتك — بشرح طريقة الحساب والحدود.",
+                  body, ld)
+
+
+def air_conditioner():
+    body = """<section class="section section--tight"><div class="wrap">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a> <span>/</span> <a href="../lab.html">المختبر</a> <span>/</span> <span>حاسبة التكييف</span></nav>
+  <span class="eyebrow">أداة ٠٢</span>
+  <h1>حاسبة قدرة التكييف</h1>
+  <p class="lede">اكتب مساحة المكان وظروفه، والحاسبة تقولك نطاق BTU المناسب وأقرب سعة قياسية تشتريها. الحساب مبني على جدول تقريبي منشور من جهاز حماية المستهلك المصري، ومكتوب جنبه كل معامل استخدمناها وحدودها.</p>
+  <div class="calc" data-tool="ac">
+    <div class="calc-grid">
+      <label class="field"><span>مساحة المكان (متر مربع)</span><input class="input" type="number" inputmode="decimal" data-area min="4" max="200" step="0.5" placeholder="مثال: 20"></label>
+      <label class="field"><span>ارتفاع السقف (متر)</span><input class="input" type="number" inputmode="decimal" data-height min="2" max="5" step="0.1" value="2.7"></label>
+      <label class="field"><span>التعرض للشمس</span>
+        <select class="input" data-sun>
+          <option value="0">ظل معظم اليوم</option>
+          <option value="1" selected>شمس جزء من اليوم</option>
+          <option value="2">شمس مباشرة معظم اليوم</option>
+        </select></label>
+      <label class="field"><span>الدور</span>
+        <select class="input" data-floor>
+          <option value="0">دور أرضي أو متوسط</option>
+          <option value="1">آخر دور تحت السطح مباشرة</option>
+        </select></label>
+      <label class="field"><span>عدد الأفراد عادةً</span><input class="input" type="number" inputmode="number" data-people min="1" max="20" step="1" value="2"></label>
+      <label class="field"><span>نوع المكان</span>
+        <select class="input" data-room>
+          <option value="0">غرفة نوم</option>
+          <option value="0.05" selected>صالة / معيشة</option>
+          <option value="0.10">مطبخ</option>
+        </select></label>
+    </div>
+    <div class="out" data-out></div>
+    <div class="row mt-3" style="gap:10px;flex-wrap:wrap"><button class="btn btn--ghost btn--sm" type="button" data-share>شارك النتيجة برابط</button></div>
+    <div class="form-msg" data-share-msg role="status" aria-live="polite"></div>
+  </div>
+  <div class="prose mt-4">
+    <h2>طريقة الحساب</h2>
+    <p>الأساس هو الجدول التقريبي المنشور من جهاز حماية المستهلك المصري، واللي بيربط المساحة بالقدرة: ١٠ متر مربع ≈ ١٠ آلاف BTU (١.٢٥ حصان)، ١٢ متر ≈ ١٢ ألف BTU (١.٥ حصان)، ١٦ متر ≈ ١٦ ألف BTU (٢ حصان)، ٢٠ متر ≈ ٢٠ ألف BTU (٢.٥ حصان)، ٢٢–٢٤ متر ≈ ٢٤ ألف BTU (٣ حصان)، ٣٠–٣٢ متر ≈ ٣٢ ألف BTU (٤ حصان)، ٣٦–٤٠ متر ≈ ٤٠ ألف BTU (٥ حصان)، ٤٥–٤٨ متر ≈ ٤٨ ألف BTU (٦ حصان).</p>
+    <p>الحاسبة تحوّل الجدول لمعامل: <b>١٠٠٠ BTU لكل متر مربع</b> كأساس، وبعدها تضيف معاملات للظروف اللي الجهاز الرسمي نفسه بيذكر إنها بتأثر على الحمل الحراري: التعرض للشمس، الدور تحت السطح، عدد الأفراد، نوع المكان، وارتفاع السقف.</p>
+    <h2>الافتراضات والحدود</h2>
+    <ul>
+      <li>المعاملات اللي بتتضاف بعد الأساس (شمس، دور، أفراد، مطبخ، ارتفاع سقف) <b>تقديرات عملية من عندنا</b> وليست من الجدول الرسمي، وهدفها تعطيك نطاق أوسع مش رقم قاطع.</li>
+      <li>جهاز حماية المستهلك نفسه بيقول إن حساب المساحة هو «أقل الحسابات دقة»، وإن الحساب الصحيح بيحتاج حساب أحمال حرارية (نوع الحوائط، العزل، الزجاج، الأجهزة).</li>
+      <li>الحاسبة مش بتعرف درجة الحرارة اللي إنت عايزها ولا جودة العزل ولا عدد النوافذ — وكلها بتأثر.</li>
+      <li>قبل الشراء والتركيب، اسأل فني تكييف معتمد يقيس المكان فعلًا. الرقم هنا للاسترشاد وللمقارنة بين الأجهزة، مش بديل عن قياس.</li>
+    </ul>
+    <h2>المصادر</h2>
+    <p>جهاز حماية المستهلك المصري — «الجهد المطلوب للمساحات بالنسبة لأجهزة التكيف» (تاريخ الزيارة: ٣١ ديسمبر ٢٠٢٦).</p>
+    <h2>الخصوصية</h2>
+    <p>الحساب كله جوه متصفحك، مفيش بيانات بتتبعت لأي مكان.</p>
+  </div>
+</div></section>"""
+    ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة قدرة التكييف",
+           "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "ar",
+           "url": C.SITE_URL + "/lab/air-conditioner.html", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}},
+          crumb_ld([("../index.html", "الرئيسية"), ("../lab.html", "المختبر"), ("", "حاسبة التكييف")])]
+    return _shell("lab/air-conditioner.html", "حاسبة قدرة التكييف (BTU) حسب المساحة | %s" % C.BRAND,
+                  "احسب قدرة التكييف المناسبة لمساحة المكان وظروفه: نطاق BTU وأقرب سعة قياسية، بجدول جهاز حماية المستهلك المصري والحدود مكتوبة.",
                   body, ld)
