@@ -1,0 +1,51 @@
+{
+ "slug": "fresh-power-2000-vac",
+ "name": "مكنسة فريش Power — ٢٠٠٠ واط",
+ "brand": "Fresh",
+ "model": "Power - Red/Black (500017596)",
+ "category": "vacuum-cleaners",
+ "order": 2,
+ "summary": "مكنسة كهربائية ٢٠٠٠ واط بدون كيس، سعة ٣.٥ لتر، لون أحمر/أسود، ضمان سنة.",
+ "specs": {
+  "النوع": "بدون كيس (Bagless)",
+  "القدرة": "٢٠٠٠ واط",
+  "سعة الأتربة": "٣.٥ لتر",
+  "اللون": "أحمر / أسود",
+  "كود الموديل": "500017596",
+  "ضمان الوحدة الخارجية": "سنة",
+  "ضمان الوحدة الداخلية": "سنة"
+ },
+ "specs_short": ["٢٠٠٠ واط", "بدون كيس", "٣.٥ لتر"],
+ "pros": [
+  "بدون كيس — مفيش مصاريف مستمرة ومفيش كيسات تتغير",
+  "سعة ٣.٥ لتر كبيرة نسبيًا لمكنسة بدون كيس",
+  "٢٠٠٠ واط قدرة عالية على السجاد والتراب الثقيل"
+ ],
+ "cons": [
+  "ضمان سنة واحدة بس",
+  "مفيش تفاصيل عن مستوى الصوت أو طول السلك في الصفحة الرسمية",
+  "بدون كيس محتاجة تفريغ وتنظيف فلتر دوري"
+ ],
+ "best_for": "شقة بأرضيات وسجاد، وميزانية محدودة، ومحتاج شفط قوي.",
+ "watch_out": "نضّف الفلتر بانتظام — الفلتر المسدود بيقلل الشفط وبيحمّل الموتور.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على موقع فريش الرسمي",
+   "url": "https://fresh.com.eg/en/products/fresh-vacuum-cleaner-power-2000-watt-bagless-red-black",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": ["مكنسة", "بدون كيس", "٢٠٠٠ واط"],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-power-2000-vac",
+ "image": "assets/img/products/fresh-power-2000-vac.webp",
+ "image_w": 900,
+ "image_h": 900,
+ "image_source": {
+  "label": "صورة المنتج — موقع فريش الرسمي",
+  "page": "https://fresh.com.eg/en/products/fresh-vacuum-cleaner-power-2000-watt-bagless-red-black",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/2/0/2000_w_power.jpg",
+  "checked": "2026-12-31"
+ }
+}

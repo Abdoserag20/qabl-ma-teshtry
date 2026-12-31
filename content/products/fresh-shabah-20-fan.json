@@ -1,0 +1,49 @@
+{
+ "slug": "fresh-shabah-20-fan",
+ "name": "مروحة فريش شبح ستاند — ٢٠ بوصة",
+ "brand": "Fresh",
+ "model": "Shabah 20 (500005312)",
+ "category": "fans",
+ "order": 2,
+ "summary": "مروحة ستاند ٢٠ بوصة لون أسود بمؤين هواء (Ionizer)، من فريش.",
+ "specs": {
+  "النوع": "ستاند",
+  "المقاس": "٢٠ بوصة",
+  "اللون": "أسود",
+  "مؤين هواء (Ionizer)": "نعم",
+  "كود الموديل": "500005312"
+ },
+ "specs_short": ["٢٠ بوصة", "ستاند", "مؤين هواء"],
+ "pros": [
+  "٢٠ بوصة — تغطية هواء أوسع من ١٦ بوصة",
+  "مؤين هواء مدمج",
+  "ستاند بارتفاع قابل للتعديل عادةً في الفئة دي"
+ ],
+ "cons": [
+  "مفيش تفاصيل عن عدد السرعات أو القدرة بالواط في الصفحة الرسمية",
+  "اللون أسود بس",
+  "مروحة ستاند سلكية — مش محمولة"
+ ],
+ "best_for": "صالة أو غرفة كبيرة، وتبريد اقتصادي بدل التكييف في الأيام المتوسطة.",
+ "watch_out": "راجع عدد السرعات والقدرة في المتجر قبل الشراء، وركّبها بعيد عن متناول الأطفال.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على موقع فريش الرسمي",
+   "url": "https://fresh.com.eg/en/products/fresh-stand-fan-shabah-ionizer-20",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": ["مروحة", "ستاند", "٢٠ بوصة"],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-shabah-20-fan",
+ "image": "assets/img/products/fresh-shabah-20-fan.webp",
+ "image_w": 513,
+ "image_h": 512,
+ "image_source": {
+  "label": "صورة المنتج — موقع فريش الرسمي",
+  "page": "https://fresh.com.eg/en/products/fresh-stand-fan-shabah-ionizer-20",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/_/2/_20.jpg",
+  "checked": "2026-12-31"
+ }
+}
