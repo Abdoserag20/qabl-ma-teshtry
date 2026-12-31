@@ -48,6 +48,33 @@ def theme_boot():
             '(window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark");'
             'd.setAttribute("data-theme",t);}catch(e){}})();</script>')
 
+
+
+def page_title(title):
+    """Keep SERP titles inside ~62 characters: drop the brand suffix before truncating meaning."""
+    title = (title or "").strip()
+    suffix = " | " + C.BRAND
+    if len(title) <= 62:
+        return title
+    bare = title[:-len(suffix)].strip() if title.endswith(suffix) else title
+    if len(bare) > 62:
+        cut = bare[:62]
+        if " " in cut:
+            cut = cut[:cut.rfind(" ")]
+        bare = cut.rstrip(" —-،,") + "…"
+    return bare
+
+
+def csp():
+    """Content-Security-Policy delivered as a meta tag (GitHub Pages cannot set headers).
+    Only our own origin, our own fonts, and the Supabase API may be used."""
+    return ("default-src 'self'; base-uri 'self'; object-src 'none'; "
+            "img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; "
+            "script-src 'self' 'unsafe-inline'; "
+            "connect-src 'self' " + C.SUPABASE_URL.rstrip("/") + "; "
+            "form-action 'self'; upgrade-insecure-requests")
+
+
 def head(title, desc, url, depth, jsonld=None, og_type="website", extra_head="", image=None, noindex=False):
     root = "../" * depth
     abs_url = C.SITE_URL.rstrip("/") + "/" + url.lstrip("/")
@@ -60,11 +87,13 @@ def head(title, desc, url, depth, jsonld=None, og_type="website", extra_head="",
     parts.append('<!doctype html>\n<html lang="ar" dir="rtl" data-theme="dark" data-base="%s">\n<head>' % root)
     parts.append('<meta charset="utf-8">')
     parts.append('<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">')
-    parts.append('<title>%s</title>' % e(title))
+    parts.append('<title>%s</title>' % e(page_title(title)))
     parts.append('<meta name="description" content="%s">' % e(desc))
     parts.append('<link rel="canonical" href="%s">' % abs_url)
     parts.append(robots)
     parts.append('<meta name="theme-color" content="#05070E">')
+    parts.append('<meta name="referrer" content="strict-origin-when-cross-origin">')
+    parts.append('<meta http-equiv="Content-Security-Policy" content="%s">' % csp())
     parts.append('<meta property="og:type" content="%s">' % og_type)
     parts.append('<meta property="og:site_name" content="%s">' % e(C.BRAND))
     parts.append('<meta property="og:locale" content="%s">' % C.LOCALE)
@@ -85,7 +114,7 @@ def head(title, desc, url, depth, jsonld=None, og_type="website", extra_head="",
     parts.append('<link rel="stylesheet" href="%sassets/css/site.css">' % root)
     parts.append(theme_boot())
     parts.append(extra_head)
-    parts.append(ld + "</head>")
+    parts.append(ld + "</head>\n<body>")
     return "\n".join(parts)
 
 def header(depth, active="", account=False):
@@ -165,5 +194,10 @@ def footer(depth):
 <script src="{root}assets/js/app.js" defer></script>"""
 
 def scripts(depth, names=()):
+    """Every page gets the header search wiring, so the search box in the header works site-wide."""
     root = "../" * depth
-    return "".join('<script src="%sassets/js/%s.js" defer></script>' % (root, n) for n in names)
+    names = list(names)
+    if "search" not in names:
+        names = ["search"] + names
+    out = "".join('<script src="%sassets/js/%s.js" defer></script>' % (root, n) for n in names)
+    return out + "\n</body>\n</html>\n"

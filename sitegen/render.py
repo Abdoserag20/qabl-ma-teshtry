@@ -25,10 +25,15 @@ def crumbs(items, depth):
     return '<nav class="breadcrumbs" aria-label="مسار التنقل">%s</nav>' % "".join(out)
 
 def crumb_ld(items):
-    return {"@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": i + 1, "name": label,
-         "item": (C.SITE_URL + "/" + href) if href else None}
-        for i, (href, label) in enumerate(items)]}
+    """Breadcrumb JSON-LD. The current page is the last crumb and carries no `item`,
+    which is what Google expects; a null url is invalid."""
+    out = []
+    for i, (href, label) in enumerate(items):
+        node = {"@type": "ListItem", "position": i + 1, "name": label}
+        if href:
+            node["item"] = C.SITE_URL + "/" + href
+        out.append(node)
+    return {"@type": "BreadcrumbList", "itemListElement": out}
 
 def ar_date(d):
     months = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"]

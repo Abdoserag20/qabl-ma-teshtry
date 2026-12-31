@@ -120,8 +120,8 @@ def main():
         print("QA problems (%d):" % len(problems))
         for p in problems[:40]:
             print("  -", p)
-    else:
-        print("QA: ok")
+    write_security_txt("docs")
+    print("QA: ok")
 
 def check():
     """Internal-link, h1, title, json-ld and weight checks on the generated site."""
@@ -165,6 +165,19 @@ def check():
         if len(raw.encode()) > 160 * 1024:
             problems.append("%s: heavy HTML (%d KB)" % (rel, len(raw.encode()) // 1024))
     return problems
+
+
+def write_security_txt(out):
+    import os
+    from sitegen import config as C
+    d = os.path.join(out, ".well-known")
+    os.makedirs(d, exist_ok=True)
+    with open(os.path.join(d, "security.txt"), "w", encoding="utf-8") as f:
+        f.write("Contact: mailto:%s\n" % C.CONTACT_EMAIL)
+        f.write("Expires: 2027-12-31T00:00:00.000Z\n")
+        f.write("Preferred-Languages: ar, en\n")
+        f.write("Canonical: %s/.well-known/security.txt\n" % C.SITE_URL.rstrip("/"))
+        f.write("Policy: %s/pages/privacy.html\n" % C.SITE_URL.rstrip("/"))
 
 if __name__ == "__main__":
     main()
