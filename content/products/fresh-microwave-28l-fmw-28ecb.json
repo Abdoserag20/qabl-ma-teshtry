@@ -1,0 +1,62 @@
+{
+ "slug": "fresh-microwave-28l-fmw-28ecb",
+ "name": "ميكروويف فريش ٢٨ لتر — FMW-28ECB",
+ "brand": "Fresh",
+ "model": "FMW-28ECB",
+ "category": "microwaves",
+ "summary": "ميكروويف فريش سعة ٢٨ لتر، أبعاده ٥١٣ × ٣٠٧ × ٣٩٨ مم، بضمان سنتين.",
+ "specs": {
+  "السعة": "٢٨ لتر",
+  "موديل المصنّع": "FMW-28ECB",
+  "كود الموديل": "500013395",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٥١٣ × ٣٠٧ × ٣٩٨ مم",
+  "اللون": "متعدد",
+  "الضمان": "سنتان"
+ },
+ "specs_short": [
+  "٢٨ لتر",
+  "ضمان سنتين",
+  "٥١٣ مم عرض",
+  "عمق ٣٩٨ مم"
+ ],
+ "pros": [
+  "٢٨ لتر — أكبر من ٢٥ لتر، بتشيل صواني وأطباق أكبر",
+  "عمق ٣٩٨ مم أقل من موديلات تانية، فبيوفر مساحة على الرصّة",
+  "ضمان سنتين",
+  "غطاء بلون متعدد بيناسب أكتر من ديكور"
+ ],
+ "cons": [
+  "مفيش قدرة واط ولا نوع تحكم ولا شواية في صفحة المنتج",
+  "عرض ٥١٣ مم محتاج رصّة أوسع شوية"
+ ],
+ "best_for": "مطبخ أسرة صغيرة محتاجة تسخين أطباق أكبر من طبق فردي.",
+ "watch_out": "اتأكد من مقاس الرصّة (٥١٣ مم عرض) واسأل عن القدرة بالواط.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-microwave-28l-fmw-28ecb",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-microwave-28l-fmw-28ecb",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٢٨ لتر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-microwave-28l-fmw-28ecb",
+ "image": "assets/img/products/fresh-microwave-28l-fmw-28ecb.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-microwave-28l-fmw-28ecb",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/6fdb9282313a7e48374fe05a5418029a/5/0/500013395.png",
+  "checked": "2026-12-31"
+ },
+ "order": 4,
+ "image_w": 900,
+ "image_h": 900
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "fresh-cooker-built-in-glass-60",
+ "name": "بوتاجاز فريش بلت إن زجاج ٦٠ سم — S2",
+ "brand": "Fresh",
+ "model": "S2",
+ "category": "cookers",
+ "summary": "بوتاجاز فريش بلت إن مقاس ٦٠ سم بسطح زجاج أسود، مع أمان وشعلات على شكل كوب، بضمان ٥ سنين.",
+ "specs": {
+  "المقاس": "٦٠ × ٦٠ سم",
+  "السطح": "زجاج",
+  "الأمان": "نعم",
+  "الشعلات": "شعلات كوب (Cup Burners)",
+  "اللون": "أسود",
+  "موديل المصنّع": "S2",
+  "كود الموديل": "500009624",
+  "الضمان": "٥ سنين"
+ },
+ "specs_short": [
+  "بلت إن",
+  "سطح زجاج",
+  "٦٠ سم",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "بلت إن — بيتحط في الرخامة وبيوفّر مساحة في المطبخ",
+  "سطح زجاج أسود سهل التنظيف",
+  "وجود أمان (Safety) موضّح في المواصفات",
+  "ضمان ٥ سنين"
+ ],
+ "cons": [
+  "بلت إن محتاج قص رخامة وفني — التكلفة مش في سعر الجهاز",
+  "الزجاج بيتأثر بالحرارة العالية المفاجئة، لازم حماية",
+  "مفيش عدد شعلات ولا قدرة حرارة في صفحة المنتج"
+ ],
+ "best_for": "مطبخ مودرن أو مطبخ صغير عايز سطح طبخ مسطّح ومساحة شغل على الرخامة.",
+ "watch_out": "احسب تكلفة القص والتركيب في الرخامة قبل ما تشتري، واسأل عن عدد الشعلات.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-gas-cooker-built-in-glass-60cm-s2",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-gas-cooker-built-in-glass-60cm-s2",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "بلت إن"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-cooker-built-in-glass-60",
+ "image": "assets/img/products/fresh-cooker-built-in-glass-60.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-gas-cooker-built-in-glass-60cm-s2",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/3/_/3_1.2.png",
+  "checked": "2026-12-31"
+ },
+ "order": 11,
+ "image_w": 800,
+ "image_h": 600
+}

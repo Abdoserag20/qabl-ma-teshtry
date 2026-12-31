@@ -1,0 +1,65 @@
+{
+ "slug": "fresh-ac-turbo-15-cold",
+ "name": "مكيف فريش Turbo — ١.٥ حصان تبريد فقط",
+ "brand": "Fresh",
+ "model": "Turbo",
+ "category": "air-conditioners",
+ "summary": "مكيف سبليت ١.٥ حصان للتبريد فقط، توزيع هواء باتجاهين، تيربو وتنظيف ذاتي وتشخيص ذاتي، بضمان ٥ سنين.",
+ "specs": {
+  "القدرة (حصان)": "١.٥",
+  "نوع التبريد": "تبريد فقط",
+  "موديل المصنّع": "Turbo",
+  "كود الموديل": "500017234",
+  "الضمان": "٥ سنين للوحدة الداخلية والخارجية",
+  "اللون": "أبيض",
+  "توزيع الهواء": "اتجاهان",
+  "خصائص": "تيربو، إعادة تشغيل تلقائي، تنظيف ذاتي، تشخيص ذاتي، شبكة نحاس مطلية (Golden Fin)"
+ },
+ "specs_short": [
+  "١.٥ حصان",
+  "تبريد فقط",
+  "ضمان ٥ سنين",
+  "تيربو"
+ ],
+ "pros": [
+  "أرخص مقاس للغرفة الصغيرة، ١.٥ حصان",
+  "ضمان ٥ سنين على الوحدتين",
+  "تنظيف ذاتي وتشخيص ذاتي",
+  "إعادة تشغيل تلقائي بعد انقطاع الكهربا"
+ ],
+ "cons": [
+  "تبريد فقط — مش بيدفّي",
+  "مش إنفرتر، والاستهلاك في التشغيل الطويل أعلى",
+  "توزيع هواء باتجاهين بس، ومفيش أرقام BTU في الصفحة"
+ ],
+ "best_for": "غرفة نوم أو غرفة صغيرة محتاجة تبريد بس في الصيف.",
+ "watch_out": "اسأل عن سعر التركيب والمواسير، واتأكد إن المقاس مناسب لمساحة الغرفة قبل الشراء.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-air-conditioner-turbo-1-5-hp-cold",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-air-conditioner-turbo-1-5-hp-cold",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "تبريد فقط"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-ac-turbo-15-cold",
+ "image": "assets/img/products/fresh-ac-turbo-15-cold.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-air-conditioner-turbo-1-5-hp-cold",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/f/r/fresh_air_conditioner_turbo_1.5_hp_cold_-_plasma_1_1.png",
+  "checked": "2026-12-31"
+ },
+ "order": 10,
+ "image_w": 900,
+ "image_h": 900
+}

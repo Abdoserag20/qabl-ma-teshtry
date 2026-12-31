@@ -1,0 +1,67 @@
+{
+ "slug": "fresh-cooker-professional-control-65",
+ "name": "بوتاجاز فريش Professional Control أسود ٦٥×٦٠ بدرج تسخين",
+ "brand": "Fresh",
+ "model": "Professional Control Black",
+ "category": "cookers",
+ "summary": "بوتاجاز فريش Professional Control مقاس ٦٥×٦٠ سم، ارتفاع ٨٥ سم، بفرن بمروحة وأمان ودرج تسخين، بضمان ٥ سنين.",
+ "specs": {
+  "المقاس": "٦٥ × ٦٠ سم",
+  "الارتفاع": "٨٥ سم",
+  "الفرن": "فرن بمروحة (Oven Fan)",
+  "درج التسخين": "نعم (Warming Drawer)",
+  "الأمان": "نعم",
+  "الشعلات": "شعلات كوب (Cup Burners)",
+  "اللون": "أسود",
+  "موديل المصنّع": "Professional Control Black",
+  "كود الموديل": "500001537",
+  "الضمان": "٥ سنين"
+ },
+ "specs_short": [
+  "٦٥ × ٦٠ سم",
+  "درج تسخين",
+  "فرن بمروحة",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "٦٥ سم عرض — أوسع من ٦٠ سم، مساحة شغل أكبر على السطح",
+  "درج تسخين تحت الفرن (Warming Drawer) — بيحفظ الأكل سخن قبل التقديم",
+  "فرن بمروحة وأمان موضّحين في المواصفات",
+  "ضمان ٥ سنين"
+ ],
+ "cons": [
+  "٦٥ سم عرض محتاج فتحة مطبخ أوسع — قِس قبل الشراء",
+  "أسود بيبان عليه الغبار والبقع أسرع من الستانلس",
+  "مفيش عدد شعلات ولا استهلاك غاز في صفحة المنتج"
+ ],
+ "best_for": "مطبخ واسع أو أسرة كبيرة بتحضّر أكتر من طبق في نفس الوقت.",
+ "watch_out": "قِس فتحة المطبخ (٦٥ سم) والارتفاع (٨٥ سم) قبل الشراء — مش كل المطابخ الجاهزة بتستوعب ٦٥ سم.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-gas-cooker-professional-control-black-65-60",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-gas-cooker-professional-control-black-65-60",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "درج تسخين"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-cooker-professional-control-65",
+ "image": "assets/img/products/fresh-cooker-professional-control-65.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-gas-cooker-professional-control-black-65-60",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/f/r/fresh_gas_cooker_professional_control_black_6560.png",
+  "checked": "2026-12-31"
+ },
+ "order": 12,
+ "image_w": 900,
+ "image_h": 900
+}

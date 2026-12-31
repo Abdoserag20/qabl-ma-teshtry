@@ -1,0 +1,62 @@
+{
+ "slug": "fresh-cooker-milano-60",
+ "name": "بوتاجاز فريش Milano ستانلس ٦٠×٦٠ بشواية وفرن بمروحة",
+ "brand": "Fresh",
+ "model": "Milano",
+ "category": "cookers",
+ "summary": "بوتاجاز فريش Milano مقاس ٦٠×٦٠ سم بلون ستانلس ستيل، فرن بمروحة، بضمان ٥ سنين.",
+ "specs": {
+  "المقاس": "٦٠ × ٦٠ سم",
+  "الفرن": "فرن بمروحة (Oven Fan)",
+  "اللون": "ستانلس ستيل",
+  "موديل المصنّع": "Milano",
+  "كود الموديل": "500017268",
+  "الضمان": "٥ سنين"
+ },
+ "specs_short": [
+  "٦٠ × ٦٠ سم",
+  "فرن بمروحة",
+  "ستانلس",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "مقاس ٦٠×٦٠ هو المقاس اللي بيدخل في معظم مطابخ مصر",
+  "فرن بمروحة — الحرارة بتتوزع أحسن من الفرن العادي",
+  "ستانلس ستيل بيستحمل الحرارة والتنظيف",
+  "ضمان ٥ سنين"
+ ],
+ "cons": [
+  "مفيش في صفحة المنتج عدد الشعلات ولا نوع الأمان ولا استهلاك الغاز",
+  "ستانلس بيبان عليه البصمات أكتر من الإينامل"
+ ],
+ "best_for": "مطبخ عادي محتاج بوتاجاز أرضي ٦٠×٦٠ بفرن بمروحة.",
+ "watch_out": "اسأل التاجر عن عدد الشعلات ووجود أمان (Cut-off) قبل الشراء، واتأكد من مقاس فتحة المطبخ.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-gas-cooker-milano-st-fan-60-60",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-gas-cooker-milano-st-fan-60-60",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٦٠×٦٠"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-cooker-milano-60",
+ "image": "assets/img/products/fresh-cooker-milano-60.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-gas-cooker-milano-st-fan-60-60",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/f/r/fresh_gas_cooker_milano_st_fan_6060.png",
+  "checked": "2026-12-31"
+ },
+ "order": 10,
+ "image_w": 900,
+ "image_h": 900
+}

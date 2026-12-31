@@ -1,0 +1,68 @@
+{
+ "slug": "fresh-ac-x-smart-3hp-r32",
+ "name": "مكيف فريش X-Smart إنفرتر R32 — ٣ حصان تبريد وتدفئة بفلتر بلازما",
+ "brand": "Fresh",
+ "model": "X-Smart Inverter Plasma",
+ "category": "air-conditioners",
+ "summary": "مكيف سبليت إنفرتر ٣ حصان بغاز R32، تبريد وتدفئة، فلتر بلازما وأيونايزر، وتوزيع هواء ٤ اتجاهات، بضمان ٥ سنين.",
+ "specs": {
+  "القدرة (حصان)": "٣",
+  "نوع التبريد": "تبريد وتدفئة",
+  "موديل المصنّع": "X-Smart Inverter Plasma",
+  "كود الموديل": "500021454",
+  "الضمان": "٥ سنين للوحدة الداخلية والخارجية",
+  "اللون": "أبيض",
+  "إنفرتر": "نعم",
+  "غاز التبريد": "R32",
+  "فلتر بلازما/أيونايزر": "نعم",
+  "توزيع الهواء": "٤ اتجاهات",
+  "خصائص": "تكييف إنفرتر، تيربو، إعادة تشغيل تلقائي، تنظيف ذاتي، تشخيص ذاتي، شبكة نحاس مطلية (Golden Fin)"
+ },
+ "specs_short": [
+  "٣ حصان",
+  "إنفرتر",
+  "R32",
+  "تبريد وتدفئة"
+ ],
+ "pros": [
+  "٣ حصان — أكبر من ٢.٢٥ حصان، مناسب للمساحات الكبيرة أو الصالات المفتوحة",
+  "بيشتغل تبريد ودفئة، فبتستخدمه طول السنة",
+  "غاز R32 اللي بيستخدم في المكيفات الحديثة بدل R410A",
+  "فلتر بلازما + ضمان ٥ سنين على الوحدتين"
+ ],
+ "cons": [
+  "صفحة المنتج مش بتوضّح BTU ولا استهلاك الكهرباء بالكيلووات، فمقارنة الكفاءة محتاجة أرقام من التاجر",
+  "التركيب مش داخل السعر ولا الضمان",
+  "٣ حصان محتاج عداد وكابل كهربا يتحملوا — اسأل الكهربائي قبل"
+ ],
+ "best_for": "صالة كبيرة أو غرفة مفتوحة على الصالون، ومحتاج تبريد في الصيف وتدفئة في الشتا من نفس الجهاز.",
+ "watch_out": "قبل الشراء اتأكد إن لوحة الكهربا في بيتك تتحمل ٣ حصان، واسأل التاجر عن سعر التركيب والمواسير.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-air-conditioner-x-smart-r32-inverter-3-hp-cool-hot-plasma",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-air-conditioner-x-smart-r32-inverter-3-hp-cool-hot-plasma",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "R32"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-ac-x-smart-3hp-r32",
+ "image": "assets/img/products/fresh-ac-x-smart-3hp-r32.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-air-conditioner-x-smart-r32-inverter-3-hp-cool-hot-plasma",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/f/r/fresh_air_conditioner_smart_inverter_plus_2.25_hp_cool-hot_1_1_4_1_1_1_1_1.png",
+  "checked": "2026-12-31"
+ },
+ "order": 6,
+ "image_w": 900,
+ "image_h": 678
+}

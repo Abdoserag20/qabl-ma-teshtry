@@ -1,0 +1,66 @@
+{
+ "slug": "fresh-ac-premier-turbo-4hp",
+ "name": "مكيف فريش Premier Turbo — ٤ حصان تبريد وتدفئة بفلتر بلازما",
+ "brand": "Fresh",
+ "model": "Premier Turbo",
+ "category": "air-conditioners",
+ "summary": "مكيف سبليت ٤ حصان تبريد وتدفئة، فلتر بلازما وأيونايزر، توزيع هواء ٤ اتجاهات، تحكم ديجيتال وضمان ٥ سنين.",
+ "specs": {
+  "القدرة (حصان)": "٤",
+  "نوع التبريد": "تبريد وتدفئة",
+  "موديل المصنّع": "Premier Turbo",
+  "كود الموديل": "500005065",
+  "الضمان": "٥ سنين للوحدة الداخلية والخارجية",
+  "اللون": "أبيض",
+  "فلتر بلازما/أيونايزر": "نعم",
+  "توزيع الهواء": "٤ اتجاهات",
+  "خصائص": "تيربو، إعادة تشغيل تلقائي، تنظيف ذاتي، تشخيص ذاتي، تحكم ديجيتال، شبكة نحاس مطلية (Golden Fin)"
+ },
+ "specs_short": [
+  "٤ حصان",
+  "تبريد وتدفئة",
+  "فلتر بلازما",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "٤ حصان — أكبر قدرة في المجموعة، للصالات الكبيرة والمحلات",
+  "تبريد وتدفئة وفلتر بلازما في نفس الجهاز",
+  "توزيع هواء ٤ اتجاهات وتيربو لتوزيع أسرع",
+  "ضمان ٥ سنين على الوحدتين"
+ ],
+ "cons": [
+  "٤ حصان بيسحب تيار عالي — محتاج كهربا مخصصة ومواسير أكبر",
+  "مش إنفرتر، فاستهلاك الكهربا في التشغيل الطويل أعلى",
+  "مفيش BTU أو كفاءة طاقة في صفحة المنتج"
+ ],
+ "best_for": "صالة كبيرة أو مكان تجاري محتاج قدرة تبريد عالية ودفئة في الشتا.",
+ "watch_out": "قبل الشراء لازم كهربائي يراجع لوحة الكهربا والكابل، وسعر التركيب هنا أعلى من المقاسات الصغيرة.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-air-conditioner-premier-turbo-4-hp-cool-hot-plasma",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-air-conditioner-premier-turbo-4-hp-cool-hot-plasma",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٤ حصان"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-ac-premier-turbo-4hp",
+ "image": "assets/img/products/fresh-ac-premier-turbo-4hp.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-air-conditioner-premier-turbo-4-hp-cool-hot-plasma",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/6fdb9282313a7e48374fe05a5418029a/f/r/fresh_air_conditioner_premier_turbo_5_hp_cold-hot_1.png",
+  "checked": "2026-12-31"
+ },
+ "order": 9,
+ "image_w": 517,
+ "image_h": 199
+}

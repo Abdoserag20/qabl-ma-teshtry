@@ -1,0 +1,67 @@
+{
+ "slug": "fresh-ac-smart-inverter-225-cool-plasma",
+ "name": "مكيف فريش Smart Inverter — ٢.٢٥ حصان تبريد فقط بفلتر بلازما",
+ "brand": "Fresh",
+ "model": "Smart Inverter Cool Plasma",
+ "category": "air-conditioners",
+ "summary": "مكيف سبليت إنفرتر ٢.٢٥ حصان للتبريد فقط، بفلتر بلازما وأيونايزر وتوزيع هواء ٤ اتجاهات، وضمان ٥ سنين للوحدة الداخلية والخارجية.",
+ "specs": {
+  "القدرة (حصان)": "٢.٢٥",
+  "نوع التبريد": "تبريد فقط",
+  "موديل المصنّع": "Smart Inverter Cool Plasma",
+  "كود الموديل": "500016375",
+  "الضمان": "٥ سنين للوحدة الداخلية والخارجية",
+  "اللون": "أبيض",
+  "إنفرتر": "نعم",
+  "فلتر بلازما/أيونايزر": "نعم",
+  "توزيع الهواء": "٤ اتجاهات",
+  "خصائص": "تكييف إنفرتر، تيربو، إعادة تشغيل تلقائي، تنظيف ذاتي، تشخيص ذاتي، شبكة نحاس مطلية (Golden Fin)"
+ },
+ "specs_short": [
+  "٢.٢٥ حصان",
+  "إنفرتر",
+  "فلتر بلازما",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "إنفرتر — بيعدّل سرعة الكمبروسور بدل ما يفصل ويشتغل، وده اللي بيقلل الاستهلاك في التشغيل الطويل",
+  "فلتر بلازما + أيونايزر لتنقية الهواء، مش مجرد شبكة عادية",
+  "توزيع هواء ٤ اتجاهات — بيغطي الغرفة أحسن من مكيف باتجاهين",
+  "ضمان ٥ سنين على الوحدتين الداخلية والخارجية، أطول من السنتين المعتادين"
+ ],
+ "cons": [
+  "تبريد فقط — مش بيدفّي في الشتا",
+  "صفحة المنتج مش بتوضّح BTU ولا تصنيف كفاءة الطاقة، فمقارنة الاستهلاك بالأرقام محتاجة تسأل التاجر",
+  "التركيب والتأريض على حسابك ومش داخل الضمان"
+ ],
+ "best_for": "غرفة معيشتك أو أوضتك في مصر لو بتشغّل التكييف ساعات طويلة في الصيف وعايز فاتورة كهربا أقل.",
+ "watch_out": "اتأكد من فني التركيب إنه هيستخدم مواسير بالمقاس الموصى بيه، واسأل عن سعر التركيب قبل الشراء — مش داخل في سعر الجهاز.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-air-conditioner-smart-inverter-2-25-hp-cool-plasma",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-air-conditioner-smart-inverter-2-25-hp-cool-plasma",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "إنفرتر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-ac-smart-inverter-225-cool-plasma",
+ "image": "assets/img/products/fresh-ac-smart-inverter-225-cool-plasma.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-air-conditioner-smart-inverter-2-25-hp-cool-plasma",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/f/r/fresh_air_conditioner_smart_inverter_plus_2.25_hp_cool-hot_1_1_1_1.png",
+  "checked": "2026-12-31"
+ },
+ "order": 5,
+ "image_w": 900,
+ "image_h": 678
+}

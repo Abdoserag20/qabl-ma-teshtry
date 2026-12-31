@@ -1,0 +1,62 @@
+{
+ "slug": "fresh-microwave-20l-black",
+ "name": "ميكروويف فريش ٢٠ لتر أسود — FMW-20MC-BM",
+ "brand": "Fresh",
+ "model": "FMW-20MC-BM",
+ "category": "microwaves",
+ "summary": "ميكروويف فريش سعة ٢٠ لتر بلون أسود، أبعاده ٤٤٠ × ٢٥٨ × ٣٥٥ مم، بضمان سنتين.",
+ "specs": {
+  "السعة": "٢٠ لتر",
+  "موديل المصنّع": "FMW-20MC-BM",
+  "كود الموديل": "500015993",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٤٤٠ × ٢٥٨ × ٣٥٥ مم",
+  "اللون": "أسود",
+  "الضمان": "سنتان"
+ },
+ "specs_short": [
+  "٢٠ لتر",
+  "أسود",
+  "ضمان سنتين",
+  "٤٤٠ مم عرض"
+ ],
+ "pros": [
+  "٢٠ لتر هو أصغر مقاس شائع — بينفع لمطبخ صغير أو فرد",
+  "عرض ٤٤٠ مم وعمق ٣٥٥ مم، أصغر من الموديلات الأكبر",
+  "ضمان سنتين",
+  "أسود بيستحمل البقع أحسن من الفاتح"
+ ],
+ "cons": [
+  "٢٠ لتر مش هتشيل صينية كبيرة أو طبق عائلي",
+  "مفيش قدرة واط ولا نوع تحكم في صفحة المنتج"
+ ],
+ "best_for": "شخص واحد أو مطبخ صغير محتاج تسخين سريع مش طبخ.",
+ "watch_out": "لو بتسخّن أطباق كبيرة على طول، ٢٠ لتر هيبقى ضيق — شوف ٢٥ أو ٢٨ لتر.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-microwave-oven-20l-black-fmw-20mc-bm",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-microwave-oven-20l-black-fmw-20mc-bm",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٢٠ لتر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-microwave-20l-black",
+ "image": "assets/img/products/fresh-microwave-20l-black.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-microwave-oven-20l-black-fmw-20mc-bm",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/5/0/500015993.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 5,
+ "image_w": 900,
+ "image_h": 900
+}

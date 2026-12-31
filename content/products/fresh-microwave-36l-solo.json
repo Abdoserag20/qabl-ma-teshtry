@@ -1,0 +1,63 @@
+{
+ "slug": "fresh-microwave-36l-solo",
+ "name": "ميكروويف فريش ٣٦ لتر سولو — FMW-36BC",
+ "brand": "Fresh",
+ "model": "FMW-36BC",
+ "category": "microwaves",
+ "summary": "ميكروويف فريش سولو سعة ٣٦ لتر بلون أسود، أبعاده ٥١٩ × ٣١٥ × ٤٣٧ مم، بضمان سنتين.",
+ "specs": {
+  "السعة": "٣٦ لتر",
+  "موديل المصنّع": "FMW-36BC",
+  "كود الموديل": "500017492",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٥١٩ × ٣١٥ × ٤٣٧ مم",
+  "اللون": "أسود",
+  "الضمان": "سنتان"
+ },
+ "specs_short": [
+  "٣٦ لتر",
+  "سولو",
+  "أسود",
+  "ضمان سنتين"
+ ],
+ "pros": [
+  "٣٦ لتر — أكبر سعة في المجموعة، بتشيل صواني وأطباق كبيرة",
+  "ضمان سنتين",
+  "أسود بيبان حلو في المطابخ المودرن",
+  "مناسب لمطبخ أسرة كبيرة"
+ ],
+ "cons": [
+  "سولو (تسخين بس) — مش شواية ولا خبز، حسب اسم الموديل في صفحة المنتج",
+  "٥١٩ مم عرض × ٤٣٧ مم عمق محتاج مساحة رصّة كبيرة",
+  "مفيش قدرة واط ولا نوع تحكم في الصفحة"
+ ],
+ "best_for": "أسرة كبيرة بتسخّن أطباق كبيرة، أو حد عايز سعة بدون دفع زيادة لشواية.",
+ "watch_out": "قِس الرصّة قبل الشراء — ٤٣٧ مم عمق مش هيدخل في كل مطبخ.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-microwave-oven-36l-black-solo-fmw-36bc",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-microwave-oven-36l-black-solo-fmw-36bc",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٣٦ لتر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-microwave-36l-solo",
+ "image": "assets/img/products/fresh-microwave-36l-solo.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-microwave-oven-36l-black-solo-fmw-36bc",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/6fdb9282313a7e48374fe05a5418029a/w/w/wwwww_1_1__1.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 6,
+ "image_w": 900,
+ "image_h": 900
+}

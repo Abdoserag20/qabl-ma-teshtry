@@ -1,0 +1,65 @@
+{
+ "slug": "fresh-ac-turbo-15-cool-hot",
+ "name": "مكيف فريش Turbo — ١.٥ حصان تبريد وتدفئة",
+ "brand": "Fresh",
+ "model": "FUFW12H/O-X2",
+ "category": "air-conditioners",
+ "summary": "مكيف سبليت ١.٥ حصان تبريد وتدفئة، توزيع هواء باتجاهين، تيربو وتنظيف ذاتي وتشخيص ذاتي، بضمان ٥ سنين.",
+ "specs": {
+  "القدرة (حصان)": "١.٥",
+  "نوع التبريد": "تبريد وتدفئة",
+  "موديل المصنّع": "FUFW12H/O-X2",
+  "كود الموديل": "500011945",
+  "الضمان": "٥ سنين للوحدة الداخلية والخارجية",
+  "اللون": "أبيض",
+  "توزيع الهواء": "اتجاهان",
+  "خصائص": "تيربو، إعادة تشغيل تلقائي، تنظيف ذاتي، تشخيص ذاتي، شبكة نحاس مطلية (Golden Fin)"
+ },
+ "specs_short": [
+  "١.٥ حصان",
+  "تبريد وتدفئة",
+  "ضمان ٥ سنين",
+  "تيربو"
+ ],
+ "pros": [
+  "١.٥ حصان هو المقاس المعتاد لغرفة نوم عادية",
+  "تبريد وتدفئة من نفس الجهاز — مش هتحتاج دفاية في الشتا",
+  "ضمان ٥ سنين على الوحدتين",
+  "تشخيص ذاتي بيطلع كود الخطأ، وده بيوفر وقت في الصيانة"
+ ],
+ "cons": [
+  "مش إنفرتر، فالاستهلاك في التشغيل الطويل أعلى",
+  "توزيع الهواء باتجاهين بس، مش ٤",
+  "مفيش أرقام BTU أو كفاءة طاقة في صفحة المنتج"
+ ],
+ "best_for": "غرفة نوم أو مكتب صغير محتاج تبريد صيف ودفء شتا.",
+ "watch_out": "اتأكد من التاجر إن التركيب داخل الضمان ولا لأ، واسأل عن مدة التسليم.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-air-conditioner-turbo-1-5-hp-cool-hot",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-air-conditioner-turbo-1-5-hp-cool-hot",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "١.٥ حصان"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-ac-turbo-15-cool-hot",
+ "image": "assets/img/products/fresh-ac-turbo-15-cool-hot.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-air-conditioner-turbo-1-5-hp-cool-hot",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/f/r/fresh_air_conditioner_turbo_1.5_hp_cold_-_plasma_1_2.png",
+  "checked": "2026-12-31"
+ },
+ "order": 8,
+ "image_w": 900,
+ "image_h": 900
+}
