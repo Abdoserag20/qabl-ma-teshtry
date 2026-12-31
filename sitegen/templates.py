@@ -137,7 +137,7 @@ def header(depth, active="", account=False):
     drawer_links = "".join(nav)
     user_block = ('<a class="icon-btn" href="%saccount.html" aria-label="حسابي" title="حسابي">%s</a>' % (root, ICONS["user"])) if C.ACCOUNTS_ENABLED else ""
     search_form = (
-      '<form class="search" role="search" data-search action="%ssearch.html">' % root +
+      '<form class="search search--header" role="search" data-search action="%ssearch.html">' % root +
       '<span class="search-icon" aria-hidden="true">%s</span>' % ICONS["search"] +
       '<input type="search" name="q" placeholder="دوّر على جهاز أو دليل…" aria-label="ابحث في الموقع" autocomplete="off">' +
       '<button class="btn btn--sm" type="submit">ابحث</button>' +
@@ -152,6 +152,7 @@ def header(depth, active="", account=False):
     </a>
     <nav class="nav" aria-label="التنقل الرئيسي">{''.join(nav)}</nav>
     <div class="header-tools">
+      {search_form}
       <div class="clock" title="التوقيت المحلي في مصر">
         <span class="dot" aria-hidden="true"></span>
         <time data-clock-time>--:--</time>

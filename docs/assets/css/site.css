@@ -547,3 +547,11 @@ html.js .reveal.in{animation:fadeUp .6s var(--ease-out) forwards}
 .pill--read{background:#33415533}
 .pill--replied{background:#14532d55}
 .pill--spam{background:#7f1d1d55}
+
+/* compact search in the header (desktop); phones use the drawer's بحث link */
+.search--header{max-width:250px;padding:2px 6px;border-radius:999px;gap:4px;flex:0 0 auto}
+.search--header .search-icon{width:26px;height:30px}
+.search--header input{padding:7px 4px;font-size:14px}
+.search--header .btn{display:none}
+.search--header .search-results{min-width:320px}
+@media (max-width:1180px){.search--header{display:none}}
