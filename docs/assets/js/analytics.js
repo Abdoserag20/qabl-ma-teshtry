@@ -5,6 +5,9 @@
   "use strict";
   var CFG = window.QMT_SUPABASE || {};
   if (!CFG.url || !CFG.anonKey) return;
+  // never record local files, previews or non-public protocols
+  if (!/^https?:$/.test(location.protocol)) return;
+  if (!/^\/qabl-ma-teshtry\//.test(location.pathname) && location.pathname !== "/qabl-ma-teshtry/") return;
   var KEY = "qmt-sid";
 
   function sid() {

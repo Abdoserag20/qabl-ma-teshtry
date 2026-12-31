@@ -24,6 +24,7 @@ AFFILIATE_TAG = ""
 NAV = [
     ("index.html", "الرئيسية"),
     ("products.html", "المنتجات"),
+    ("radar.html", "الرادار"),
     ("guides.html", "الأدلة"),
     ("compare.html", "المقارنة"),
     ("favorites.html", "المفضلة"),

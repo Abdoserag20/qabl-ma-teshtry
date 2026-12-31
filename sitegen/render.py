@@ -369,7 +369,7 @@ def render_home(pages, products):
   <p>كل قسم بيوصل لحاجة مختلفة: تعرف، تقارن، تحسب، وتقرر. اللي لسه بيتفتح مكتوب عليه «قيد الإنشاء» — مش بنعلن حاجة قبل ما تتختبر.</p></div></div>
   <div class="sections-map">
     <a class="sec-card" href="products.html"><span class="sec-card__n">٠١</span><h3>اكتشف المنتجات</h3><p>موديلات حقيقية بمواصفاتها ومصدرها وتاريخ التحقق، بفلترة بالفئة والماركة والمواصفة.</p></a>
-    <div class="sec-card sec-card--soon"><span class="sec-card__n">٠٢</span><h3>رادار السوق</h3><p>الأكثر بحثًا، الأكثر مبيعًا، الأكثر نموًا، والأكثر مشاهدة داخل الموقع — كل قائمة بمصدرها.</p><span class="soon">قيد الإنشاء</span></div>
+    <a class="sec-card" href="radar.html"><span class="sec-card__n">٠٢</span><h3>رادار السوق</h3><p>الأكثر مشاهدة والأكثر بحثًا داخل الموقع بأرقام حقيقية، وقوائم المبيعات لما يبقى ليها مصدر متجر.</p></a>
     <a class="sec-card" href="compare.html"><span class="sec-card__n">٠٣</span><h3>المقارنات والأدلة</h3><p>قارن منتجين لثلاثة جنب بعض، واقرأ دليل الفئة قبل ما تختار.</p></a>
     <div class="sec-card sec-card--soon"><span class="sec-card__n">٠٤</span><h3>مختبر قبل ما تشتري</h3><p>حاسبات وقرارات تفاعلية: استهلاك الكهرباء، قدرة التكييف، والاختيار حسب احتياجك.</p><span class="soon">قيد الإنشاء</span></div>
     <a class="sec-card" href="appliance-buying-mistakes.html"><span class="sec-card__n">٠٥</span><h3>نصائح وقرارات</h3><p>أخطاء المشترين، الموسمية، وقرارات حسب الحالة — قبل ما تدفع.</p></a>
@@ -640,3 +640,81 @@ def render_404():
 </div>
 """ + footer(depth) + scripts(depth)
     return "404.html", doc
+
+
+def render_radar(products, pages):
+    """Market radar v1: two lists from our own site data (real), two lists honestly marked as pending
+    because a sales/growth ranking needs a retailer source with a date, and we do not invent one."""
+    depth = 0
+    arts = [p for p in pages if p["type"] != "page"]
+    amap = {}
+    for a in arts:
+        url = a["slug"] + ".html"
+        amap["path:" + url] = {"u": url, "n": a.get("title", a["slug"])}
+    pmap = {}
+    for p in products:
+        pmap[p["id"]] = {"u": "products/%s.html" % p["slug"], "n": p["name"]}
+    pmap["path:products.html"] = {"u": "products.html", "n": "كل المنتجات"}
+    pmap["path:guides.html"] = {"u": "guides.html", "n": "كل الأدلة"}
+    pmap["path:index.html"] = {"u": "index.html", "n": "الرئيسية"}
+    amap.update(pmap)
+    import json as _json
+    map_js = '<script>window.QMT_RADAR_MAP=%s;</script>' % _json.dumps(amap, ensure_ascii=False)
+    ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "رادار السوق",
+           "description": "قوائم الأكثر بحثًا والأكثر مشاهدة داخل الموقع، بمصادرها وتاريخ تحديثها.",
+           "url": C.SITE_URL + "/radar.html", "inLanguage": "ar"},
+          dict(ORG, **{"@context": "https://schema.org"})]
+    body = f"""<section class="section section--tight"><div class="wrap">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="index.html">الرئيسية</a> <span>/</span> <span>رادار السوق</span></nav>
+  <span class="eyebrow">القسم ٢</span>
+  <h1>رادار السوق</h1>
+  <p class="lede">أربع قوائم مختلفة، وكل واحدة ليها معنى مختلف. إحنا بنفصل بينهم بوضوح: «الأكثر مشاهدة» و«الأكثر بحثًا» أرقام من موقعنا نفسه، و«الأكثر مبيعًا» لازم ييجي من قائمة متجر بمصدرها وتاريخها — ومش بنخترع أرقام مبيعات.</p>
+  <div class="row" style="gap:8px;flex-wrap:wrap;margin-top:14px">
+    <button class="btn btn--sm btn--ghost" type="button" data-radar-days="7">٧ أيام</button>
+    <button class="btn btn--sm btn--ghost is-on" type="button" data-radar-days="30">٣٠ يوم</button>
+    <button class="btn btn--sm btn--ghost" type="button" data-radar-days="90">٩٠ يوم</button>
+    <span class="muted" style="font-size:12.5px">آخر تحديث: <span data-radar-stamp>—</span> · إجمالي زيارات الفترة: <b data-radar-views>—</b></span>
+  </div>
+</div></section>
+<div class="frieze" aria-hidden="true"></div>
+<section class="section section--tight"><div class="wrap">
+  <div class="radar-grid" data-radar>
+    <div>
+      <h2>الأكثر مشاهدة داخل الموقع</h2>
+      <p class="muted" style="font-size:13.5px">صفحات موقعنا اللي الناس فتحوها أكتر في الفترة المختارة. دي مش بيانات مبيعات — دي سلوك زوار الموقع.</p>
+      <ol class="radar-list" data-radar-pages></ol>
+    </div>
+    <div>
+      <h2>الأكثر نقرًا من صفحات المنتجات</h2>
+      <p class="muted" style="font-size:13.5px">المنتجات اللي الناس ضغطوا عليها أكتر عشان يشوفوا تفاصيلها.</p>
+      <ol class="radar-list" data-radar-products></ol>
+    </div>
+    <div>
+      <h2>الأكثر بحثًا داخل الموقع</h2>
+      <p class="muted" style="font-size:13.5px">الكلمات اللي الناس كتبتها في بحث الموقع. دي أقوى إشارة عندنا على اللي الناس بتدور عليه فعلًا في مصر.</p>
+      <ol class="radar-list" data-radar-searches></ol>
+    </div>
+    <div>
+      <h2>الأكثر مبيعًا</h2>
+      <div class="radar-soon"><b>قيد الجمع — مش منشور بعد.</b><br>
+      القائمة دي محتاجة قائمة «الأكثر مبيعًا» من متجر مصري موثوق، بمصدرها وتاريخ سحبها، وبتتكتب باسم المتجر وليس «السوق كله». مش بننشر ترتيب مبيعات من غير مصدر، ومش بنحوّل «الأكثر بحثًا» لمبيعات.</div>
+      <h2 style="margin-top:18px">الأكثر نموًا في الاهتمام</h2>
+      <div class="radar-soon"><b>قيد الجمع.</b><br>
+      النمو محتاج مقارنة فترتين على نفس المصدر. هنستخدم مؤشر اهتمام البحث (اقتراحات البحث) ونكتبه صريح كـ«مؤشر اهتمام» مش أرقام بحث.</div>
+    </div>
+  </div>
+</div></section>
+<div class="frieze" aria-hidden="true"></div>
+<section class="section"><div class="wrap">
+  <div class="section-head"><div><span class="eyebrow">المنهجية</span><h2>إزاي بنبني كل قائمة</h2></div></div>
+  <div class="grid grid-3">
+    <div class="card"><h3>أرقام من عندنا</h3><p>الزيارات والبحث واستخدام الأدوات بتتسجل في نظام إحصاءات بسيط على موقعنا: بدون كوكيز، بدون تخزين IP أو بيانات شخصية. الأرقام المعروضة مجاميع بس.</p></div>
+    <div class="card"><h3>أرقام من متجر</h3><p>لما نضيف قائمة مبيعات، كل صف هيكون مكتوب جنبه: اسم المتجر، رابط الصفحة، وتاريخ سحب البيانات. ومكتوب إنه ترتيب متجر واحد مش السوق كله.</p></div>
+    <div class="card"><h3>اللي مش متوفر</h3><p>أي خانة مش عندنا مصدر ليها بتتكتب «مش متوفر». مفيش ترتيب مخترع ولا تقييم ملفق ولا سعر من الخيال.</p></div>
+  </div>
+</div></section>
+""" + map_js
+    doc = head("رادار السوق — الأكثر بحثًا والأكثر مشاهدة | %s" % C.BRAND,
+               "رادار سوق قبل ما تشتري: الأكثر مشاهدة داخل الموقع، الأكثر بحثًا، وقوائم المبيعات بمصادرها — بدون أرقام مختلقة.",
+               "radar.html", depth, ld) + header(depth, "radar.html", True) + body + footer(depth) + scripts(depth, ("radar",))
+    return "radar.html", doc

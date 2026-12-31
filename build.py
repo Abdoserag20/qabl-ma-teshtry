@@ -58,10 +58,10 @@ def main():
     for path, doc in [R.render_home(pages, products), R.render_products_index(products),
                       R.render_guides(pages), R.render_search(), R.render_compare(products),
                       R.render_favorites(products), R.render_404()] + \
-                     ([A.signup(), A.login(), A.forgot(), A.reset(), A.confirm(), A.account(), A.admin()] if C.ACCOUNTS_ENABLED else []):
+                     ([A.signup(), A.login(), A.forgot(), A.reset(), A.confirm(), A.account(), A.admin()] if C.ACCOUNTS_ENABLED else []) + [R.render_radar(products, pages)]:
         write(path, doc)
         written.append(path)
-        if path in ("index.html", "products.html", "guides.html"):
+        if path in ("index.html", "products.html", "guides.html", "radar.html"):
             urls.append((path, TODAY))
 
     for slug in C.CATEGORY_NAMES:
@@ -91,7 +91,8 @@ def main():
     for slug, name, _i, blurb in C.CATEGORIES:
         idx.append({"t": name, "u": K.category_url(slug), "k": "g", "s": blurb, "g": name})
     for extra in [("كل المنتجات", "products.html", "كل المنتجات ومقارنتها"), ("أدلة الشراء", "guides.html", "كل أدلة الشراء"),
-                  ("المقارنة", "compare.html", "قارن منتجين"), ("المفضلة", "favorites.html", "منتجاتك المحفوظة")]:
+                  ("المقارنة", "compare.html", "قارن منتجين"), ("المفضلة", "favorites.html", "منتجاتك المحفوظة"),
+                  ("رادار السوق", "radar.html", "الأكثر مشاهدة والأكثر بحثًا داخل الموقع")]:
         idx.append({"t": extra[0], "u": extra[1], "k": "g", "s": extra[2], "g": extra[0]})
     write("search-index.json", json.dumps(idx, ensure_ascii=False, separators=(",", ":")))
 
