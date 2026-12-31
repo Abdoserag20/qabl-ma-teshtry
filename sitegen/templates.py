@@ -81,10 +81,15 @@ def page_title(title):
 def csp():
     """Content-Security-Policy delivered as a meta tag (GitHub Pages cannot set headers).
     Only our own origin, our own fonts, and the Supabase API may be used."""
+    g = (" https://www.googletagmanager.com https://www.google-analytics.com"
+         " https://pagead2.googlesyndication.com https://partner.googleadservices.com"
+         " https://googleads.g.doubleclick.net https://tpc.googlesyndication.com")
     return ("default-src 'self'; base-uri 'self'; object-src 'none'; "
-            "img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; "
-            "script-src 'self' 'unsafe-inline'; "
-            "connect-src 'self' " + C.SUPABASE_URL.rstrip("/") + "; "
+            "img-src 'self' data:" + g + "; font-src 'self'; style-src 'self' 'unsafe-inline'; "
+            "script-src 'self' 'unsafe-inline'" + g + "; "
+            "connect-src 'self' " + C.SUPABASE_URL.rstrip("/") + g + "; "
+            "frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com"
+            " https://www.google.com; "
             "form-action 'self'; upgrade-insecure-requests")
 
 
