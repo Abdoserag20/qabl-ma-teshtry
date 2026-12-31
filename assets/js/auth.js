@@ -144,8 +144,14 @@
         if (pw.value !== $("#su-password2").value) { msg(m, "كلمتا السر مش متطابقتين.", "err"); return; }
         busy(btn, true, "بيتم الإنشاء…");
         API.signUp($("#su-email").value.trim(), pw.value, $("#su-name").value.trim())
-          .then(function () {
-            msg(m, "تم إنشاء الحساب. بعتنالك رابط تأكيد على بريدك — افتحه لتنشيط الحساب، وبعدها سجّل الدخول.", "ok");
+          .then(function (res) {
+            if (res && res.access_token) {
+              store(res);
+              msg(m, "تم إنشاء الحساب وتسجيل الدخول. جاري التحويل…", "ok");
+              setTimeout(function () { window.location.href = base + "account.html"; }, 700);
+            } else {
+              msg(m, "تم إنشاء الحساب. بعتنالك رابط تأكيد على بريدك — افتحه لتنشيط الحساب، وبعدها سجّل الدخول.", "ok");
+            }
             signup.reset(); if (meter) meter.setAttribute("data-score", 0);
           })
           .catch(function (err) { msg(m, authError(err), "err"); })
@@ -185,7 +191,17 @@
       var type = params.get("type") || "recovery";
       var status = $("[data-reset-status]");
       var ok = false;
-      if (tokenHash) {
+      // 1) tokens delivered in the URL fragment (Supabase default email link)
+      var hash = (location.hash || "").replace(/^#/, "");
+      if (hash.indexOf("access_token") > -1) {
+        var hp = new URLSearchParams(hash);
+        saveSession({ access_token: hp.get("access_token"), refresh_token: hp.get("refresh_token"),
+                      expires_at: expiresAt(+ (hp.get("expires_in") || 3600)), user: null });
+        ok = true;
+        status.textContent = "الرابط صالح. اكتب كلمة السر الجديدة.";
+        status.className = "form-msg show ok";
+        history.replaceState(null, "", location.pathname);
+      } else if (tokenHash) {
         API.verify(type, tokenHash).then(function () {
           ok = true; status.textContent = "الرابط صالح. اكتب كلمة السر الجديدة."; status.className = "form-msg show ok";
         }).catch(function (err) {

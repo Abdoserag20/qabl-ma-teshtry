@@ -145,3 +145,8 @@ grant execute on function public.delete_own_account() to authenticated;
 create index if not exists favorites_user_idx on public.favorites (user_id);
 create index if not exists contact_created_idx on public.contact_messages (created_at desc);
 create index if not exists products_category_idx on public.products (category) where published;
+
+-- ---------- fix: admin read policy must use the security-definer helper ----------
+-- (a policy on public.profiles that queries public.profiles recurses; is_admin() runs as owner)
+drop policy if exists "profiles: admin read all" on public.profiles;
+create policy "profiles: admin read all" on public.profiles for select to authenticated using (public.is_admin());
