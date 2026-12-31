@@ -1,0 +1,69 @@
+{
+ "slug": "ariston-rubis-pro-80h",
+ "name": "سخان أريستون Rubis Pro أفقي — ٨٠ لتر",
+ "brand": "Ariston",
+ "model": "Rubis Pro 80H",
+ "category": "water-heaters",
+ "summary": "سخان تخزين كهربائي ٨٠ لتر تركيبة أفقية، قدرة ١.٥ كيلوواط، حماية TitanShield، وضغط تشغيل أقصى ٠.٨ ميجاباسكال.",
+ "specs": {
+  "السعة": "٨٠ لتر",
+  "نوع التركيب": "أفقي",
+  "القدرة": "١.٥ كيلوواط",
+  "الجهد": "٢٣٠ فولت",
+  "عنصر التسخين": "نحاس",
+  "درجة الحماية": "IPX1",
+  "أقصى ضغط تشغيل": "٠.٨ ميجاباسكال",
+  "أقصى حرارة للثرموستات": "٨٠°م",
+  "أنود الماغنسيوم": "نعم",
+  "الأبعاد (ارتفاع × عرض × عمق)": "٤٥٠ × ٧٨٠ × ٤٨٠ مم"
+ },
+ "specs_short": [
+  "٨٠ لتر",
+  "١.٥ كيلوواط",
+  "أفقي",
+  "IPX1"
+ ],
+ "pros": [
+  "٨٠ لتر — أكبر سعة، بتكفي أسرة كبيرة أو استخدام أكتر من حمام",
+  "تركيبة أفقية — بتنفع تحت السقف أو في مساحة مش عالية",
+  "TitanShield + أنود ماغنسيوم للحماية من الصدأ",
+  "١.٥ كيلوواط على ٢٣٠ فولت"
+ ],
+ "cons": [
+  "درجة الحماية IPX1 (أقل من IPX3) — للتركيب الأفقي في مكان مش معرّض للرشاش",
+  "عرض ٧٨٠ مم محتاج مساحة أفقية كبيرة",
+  "سخان تخزين: استهلاك مستمر في حفظ الحرارة"
+ ],
+ "best_for": "أسرة كبيرة أو فيلا بمصدر كهربا مستقر، ومكان التركيب الأفقي متاح.",
+ "watch_out": "التركيب الأفقي لازم فني — اتأكد من تحمل الحامل للوزن الكامل والسخان مليان مياه.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Ariston مصر",
+   "url": "https://www.ariston.com/en-eg/products/storage-water-heaters/medium-capacities/rubis-pro/",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Ariston (Rubis Pro 80 أفقي)",
+   "url": "https://www.ariston.com/en-eg/products/storage-water-heaters/medium-capacities/rubis-pro/",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "كهربائي",
+  "٨٠ لتر",
+  "أفقي"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "ariston-rubis-pro-80h",
+ "image": "assets/img/products/ariston-rubis-pro-80h.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Ariston (Rubis Pro 80 أفقي)",
+  "page": "https://www.ariston.com/en-eg/products/storage-water-heaters/medium-capacities/rubis-pro/",
+  "asset": "https://ariston.kleecks-cdn.com/imgix/pub/media/catalog/product/r/u/rubis_pro_80h_cx_1_.png",
+  "checked": "2026-12-31"
+ },
+ "order": 9,
+ "image_w": 600,
+ "image_h": 900
+}

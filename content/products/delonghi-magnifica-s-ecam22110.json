@@ -1,0 +1,66 @@
+{
+ "slug": "delonghi-magnifica-s-ecam22110",
+ "name": "ماكينة قهوة ديلونجي Magnifica S أوتوماتيك — ECAM22.110.B",
+ "brand": "De'Longhi",
+ "model": "ECAM22.110.B",
+ "category": "coffee-machines",
+ "summary": "ماكينة أوتوماتيك من الحبوب بنظام Twin-Shot لكوبين إسبريسو مرة واحدة، منفاخ حليب يدوي قابل للتعديل وشاشة ديجيتال.",
+ "specs": {
+  "النوع": "أوتوماتيك من الحبوب",
+  "نظام Twin-Shot": "نعم — كوبين إسبريسو مرة واحدة",
+  "منفاخ الحليب": "يدوي قابل للتعديل",
+  "الشدّة والكمية": "قابلة للتعديل",
+  "الشاشة": "ديجيتال",
+  "صينية التقطير": "قابلة للغسل في غسالة الأطباق",
+  "اللون": "أسود لامع",
+  "الموديل": "ECAM22.110.B"
+ },
+ "specs_short": [
+  "Twin-Shot",
+  "أوتوماتيك",
+  "منفاخ حليب",
+  "شاشة ديجيتال"
+ ],
+ "pros": [
+  "Twin-Shot — بتعمل كوبين إسبريسو في نفس الوقت، مفيد لو أكتر من حد بيشرب",
+  "بتطحن الحبوب قبل التحضير مباشرة",
+  "الشدّة والكمية قابلين للتعديل من غير تغيير نوع البن",
+  "صينية التقطير بتتغسل في غسالة الأطباق"
+ ],
+ "cons": [
+  "منفاخ حليب يدوي — التبخير مش أوتوماتيك",
+  "مفيش أرقام ضغط أو سعة خزان في صفحة المنتج",
+  "محتاج إزالة ترسبات دورية"
+ ],
+ "best_for": "بيت فيه أكتر من شخص بيشرب قهوة، وعايز أوتوماتيك بسعر أقل من موديلات Evo.",
+ "watch_out": "قارن ECAM22.110.B مع ECAM290.21.B: التانية فيها شاشة ملوّنة و٤ مشروبات بلمسة، الأولى Twin-Shot.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على De'Longhi مصر",
+   "url": "https://www.delonghi.com/en-eg/p/magnifica-s-ecam22.110.b-magnifica-s-automatic-coffee-maker/ECAM22.110.B.html",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي De'Longhi",
+   "url": "https://www.delonghi.com/en-eg/p/magnifica-s-ecam22.110.b-magnifica-s-automatic-coffee-maker/ECAM22.110.B.html",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "أوتوماتيك",
+  "Twin-Shot"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "delonghi-magnifica-s-ecam22110",
+ "image": "assets/img/products/delonghi-magnifica-s-ecam22110.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي De'Longhi",
+  "page": "https://www.delonghi.com/en-eg/p/magnifica-s-ecam22.110.b-magnifica-s-automatic-coffee-maker/ECAM22.110.B.html",
+  "asset": "https://dam.delonghi.com/902x902/assets/223655",
+  "checked": "2026-12-31"
+ },
+ "order": 9,
+ "image_w": 900,
+ "image_h": 900
+}

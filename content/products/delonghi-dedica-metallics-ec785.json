@@ -1,0 +1,65 @@
+{
+ "slug": "delonghi-dedica-metallics-ec785",
+ "name": "ماكينة إسبريسو ديلونجي Dedica Metallics — EC785.GY",
+ "brand": "De'Longhi",
+ "model": "EC785.GY",
+ "category": "coffee-machines",
+ "summary": "ماكينة إسبريسو يدوية بضغط ١٥ بار وتقنية Thermoblock ومنفاخ حليب قابل للتعديل، بلون رمادي معدني.",
+ "specs": {
+  "النوع": "إسبريسو يدوي (بفلتر)",
+  "ضغط المضخة": "١٥ بار",
+  "تقنية التسخين": "Thermoblock",
+  "منفاخ الحليب": "قابل للتعديل",
+  "صينية التقطير": "على مستويين — أكواب حتى ١٢ سم",
+  "اللون": "رمادي معدني",
+  "الموديل": "EC785.GY"
+ },
+ "specs_short": [
+  "١٥ بار",
+  "Thermoblock",
+  "منفاخ حليب",
+  "رمادي معدني"
+ ],
+ "pros": [
+  "١٥ بار — ضغط المضخة المعتاد لماكينات الإسبريسو الجدية",
+  "منفاخ حليب قابل للتعديل — كريمي للكابتشينو أو بخار للاتيه",
+  "تقنية Thermoblock بتحافظ على حرارة المياه للاستخلاص",
+  "صينية على مستويين بتشيل مج حتى ١٢ سم"
+ ],
+ "cons": [
+  "يدوية — محتاج تطحن وتحط البن وتضغط بنفسك، مش بلمسة واحدة",
+  "مفيش مطحنة داخلية، فلازم مطحنة منفصلة أو بن مطحون",
+  "صفحة المنتج مش بتذكر سعة خزان المياه"
+ ],
+ "best_for": "حد بيحب يعمل الإسبريسو بنفسه وعايز تحكم كامل في الاستخلاص.",
+ "watch_out": "لو عايز كابتشينو بضغطة واحدة، شوف الماكينات الأوتوماتيك بدل اليدوية دي.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على De'Longhi مصر",
+   "url": "https://www.delonghi.com/en-eg/p/dedica-manual-espresso-makers-ec785.gy-dedica-metallics-manual-espresso-maker/EC785.GY.html",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي De'Longhi",
+   "url": "https://www.delonghi.com/en-eg/p/dedica-manual-espresso-makers-ec785.gy-dedica-metallics-manual-espresso-maker/EC785.GY.html",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "إسبريسو يدوي",
+  "١٥ بار"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "delonghi-dedica-metallics-ec785",
+ "image": "assets/img/products/delonghi-dedica-metallics-ec785.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي De'Longhi",
+  "page": "https://www.delonghi.com/en-eg/p/dedica-manual-espresso-makers-ec785.gy-dedica-metallics-manual-espresso-maker/EC785.GY.html",
+  "asset": "https://dam.delonghi.com/902x902/assets/209400",
+  "checked": "2026-12-31"
+ },
+ "order": 7,
+ "image_w": 900,
+ "image_h": 900
+}

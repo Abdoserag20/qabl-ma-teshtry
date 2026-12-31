@@ -1,0 +1,68 @@
+{
+ "slug": "ariston-rubis-pro-30",
+ "name": "سخان أريستون Rubis Pro — ٣٠ لتر",
+ "brand": "Ariston",
+ "model": "Rubis Pro 30V",
+ "category": "water-heaters",
+ "summary": "سخان تخزين كهربائي ٣٠ لتر رأسي، قدرة ١.٥ كيلوواط، حماية TitanShield للتانك، وضغط تشغيل أقصى ٠.٨ ميجاباسكال.",
+ "specs": {
+  "السعة": "٣٠ لتر",
+  "نوع التركيب": "رأسي",
+  "القدرة": "١.٥ كيلوواط",
+  "الجهد": "٢٣٠ فولت",
+  "عنصر التسخين": "نحاس",
+  "درجة الحماية": "IPX3",
+  "أقصى ضغط تشغيل": "٠.٨ ميجاباسكال",
+  "أقصى حرارة للثرموستات": "٨٠°م",
+  "أنود الماغنسيوم": "نعم",
+  "الأبعاد (ارتفاع × عرض × عمق)": "٤٠٨ × ٤٥٠ × ٤٨٠ مم"
+ },
+ "specs_short": [
+  "٣٠ لتر",
+  "١.٥ كيلوواط",
+  "رأسي",
+  "IPX3"
+ ],
+ "pros": [
+  "٣٠ لتر هي أصغر سعة في العيلة — مناسبة لشخص أو اتنين أو استخدام بسيط",
+  "ارتفاع ٤٠٨ مم بس، أقل من باقي المقاسات، فبتدخل في حمامات صغيرة",
+  "TitanShield بيحمي التانك من الصدأ، وأنود ماغنسيوم قابل للاستبدال",
+  "IPX3 — درجة حماية من رشاش المياه"
+ ],
+ "cons": [
+  "٣٠ لتر مش هتكفي أسرة ٤ أفراد في الاستخدام المتواصل",
+  "سخان تخزين بيستهلك في الحفاظ على الحرارة حتى لو مش بتستخدم مياه",
+  "محتاج تركيب بفني وتأريض سليم"
+ ],
+ "best_for": "شقة صغيرة أو حمام واحد باستخدام خفيف، أو كمصدر مياه ساخنة إضافي.",
+ "watch_out": "اتأكد من مقاس المساحة قبل الشراء (٤٠٨ مم ارتفاع + مسافة أمان)، واسأل عن ضمان التانك.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Ariston مصر",
+   "url": "https://www.ariston.com/en-eg/products/storage-water-heaters/medium-capacities/rubis-pro/",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Ariston (Rubis Pro 30)",
+   "url": "https://www.ariston.com/en-eg/products/storage-water-heaters/medium-capacities/rubis-pro/",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "كهربائي",
+  "٣٠ لتر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "ariston-rubis-pro-30",
+ "image": "assets/img/products/ariston-rubis-pro-30.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Ariston (Rubis Pro 30)",
+  "page": "https://www.ariston.com/en-eg/products/storage-water-heaters/medium-capacities/rubis-pro/",
+  "asset": "https://ariston.kleecks-cdn.com/imgix/pub/media/catalog/product/r/u/rubis_pro_30_cx_1_.png",
+  "checked": "2026-12-31"
+ },
+ "order": 8,
+ "image_w": 600,
+ "image_h": 900
+}

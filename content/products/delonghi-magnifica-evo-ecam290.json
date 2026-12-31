@@ -1,0 +1,65 @@
+{
+ "slug": "delonghi-magnifica-evo-ecam290",
+ "name": "ماكينة قهوة ديلونجي Magnifica Evo أوتوماتيك — ECAM290.21.B",
+ "brand": "De'Longhi",
+ "model": "ECAM290.21.B",
+ "category": "coffee-machines",
+ "summary": "ماكينة أوتوماتيك من الحبوب بلمسة واحدة، ٤ مشروبات، شاشة لمس ملوّنة ومنفاخ حليب تقليدي.",
+ "specs": {
+  "النوع": "أوتوماتيك من الحبوب",
+  "مشروبات بلمسة واحدة": "٤",
+  "الشاشة": "لمس ملوّنة",
+  "منفاخ الحليب": "تقليدي",
+  "طحن البن": "قبل التحضير مباشرة (مطحنة مدمجة)",
+  "اللون": "أسود",
+  "الموديل": "ECAM290.21.B"
+ },
+ "specs_short": [
+  "أوتوماتيك",
+  "٤ مشروبات",
+  "شاشة ملوّنة",
+  "مطحنة مدمجة"
+ ],
+ "pros": [
+  "بتطحن الحبوب لحظة التحضير — الطعم أفضى من البن المطحون المخزّن",
+  "٤ مشروبات بضغطة واحدة، والشاشة الملوّنة بتوضّح كل مشروب بأيقونة",
+  "منفاخ حليب تقليدي للكابتشينو + ماء سخن للشاي",
+  "حاصلة على Red Dot Design Award حسب صفحة المصنّع"
+ ],
+ "cons": [
+  "منفاخ الحليب تقليدي مش أوتوماتيك — التبخير يدوي",
+  "صفحة المنتج مش بتذكر سعة خزان المياه ولا الحبوب ولا القدرة بالواط",
+  "محتاج تنظيف وصيانة دورية (إزالة الترسبات)"
+ ],
+ "best_for": "حد عايز إسبريسو وكابتشينو بضغطة واحدة من غير خطوات يدوية.",
+ "watch_out": "اسأل التاجر عن سعة الخزان والقدرة بالواط، واتأكد من توفر فلتر تنقية المياه.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على De'Longhi مصر",
+   "url": "https://www.delonghi.com/en-eg/p/magnifica-evo-ecam290.21.b-magnifica-evo-automatic-coffee-maker/ECAM290.21.B.html",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي De'Longhi",
+   "url": "https://www.delonghi.com/en-eg/p/magnifica-evo-ecam290.21.b-magnifica-evo-automatic-coffee-maker/ECAM290.21.B.html",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "أوتوماتيك",
+  "٤ مشروبات"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "delonghi-magnifica-evo-ecam290",
+ "image": "assets/img/products/delonghi-magnifica-evo-ecam290.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي De'Longhi",
+  "page": "https://www.delonghi.com/en-eg/p/magnifica-evo-ecam290.21.b-magnifica-evo-automatic-coffee-maker/ECAM290.21.B.html",
+  "asset": "https://dam.delonghi.com/902x902/assets/228161",
+  "checked": "2026-12-31"
+ },
+ "order": 8,
+ "image_w": 900,
+ "image_h": 900
+}

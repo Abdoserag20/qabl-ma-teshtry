@@ -18,6 +18,10 @@ from sitegen import render_lab as L
 
 OUT = os.path.join(ROOT, "docs")
 ASSETS = os.path.join(ROOT, "assets")
+PRODUCT_REDIRECTS = {
+    "fresh-microwave-25l-silver": "../category/microwaves.html",
+}
+
 TODAY = datetime.date.today().isoformat()
 
 def write(rel, content):
@@ -94,6 +98,17 @@ def main():
         write(path, doc)
         written.append(path)
         urls.append((path, p.get("updated") or TODAY))
+
+    # ---- redirect stubs for products removed because their official source page vanished ----
+    for _slug, _dest in PRODUCT_REDIRECTS.items():
+        _p = "products/%s.html" % _slug
+        write(_p, '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">'
+                  '<title>تحويل</title><link rel="canonical" href="%s">'
+                  '<meta name="robots" content="noindex,follow">'
+                  '<meta http-equiv="refresh" content="0;url=%s"></head>'
+                  '<body><h1>الصفحة اتنقلت</h1><p><a href="%s">اتفضل هنا</a></p></body></html>\n'
+                  % (_dest, _dest, _dest))
+        written.append(_p)
 
     # ---- search index ----
     idx = []
