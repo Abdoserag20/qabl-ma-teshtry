@@ -51,7 +51,7 @@
    "checked": "2026-12-31"
   },
   {
-   "label": "صورة المنتج: الموقع الرسمي للمصنّع",
+   "label": "صورة المنتج — الموقع الرسمي Samsung مصر",
    "url": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5000c-front-loading-eco-bubble-smartthings-ai-energy-mode-less-microfiber-cycle-9kg-black-ww90cgc0edabas/",
    "checked": "2026-12-31"
   }
@@ -64,5 +64,13 @@
  "added": "2026-12-31",
  "updated": "2026-12-31",
  "id": "samsung-ww90cgc0edabas",
- "image": "assets/img/products/samsung-ww90cgc0edabas.webp"
+ "image": "assets/img/products/samsung-ww90cgc0edabas.webp",
+ "image_w": 900,
+ "image_h": 600,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Samsung مصر",
+  "page": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5000c-front-loading-eco-bubble-smartthings-ai-energy-mode-less-microfiber-cycle-9kg-black-ww90cgc0edabas/",
+  "asset": "https://images.samsung.com/is/image/samsung/p6pim/eg/ww90cgc0edabas/gallery/eg-ww5000c-ww90cgc0edabas-539287024?$1164_776_PNG$",
+  "checked": "2026-12-31"
+ }
 }

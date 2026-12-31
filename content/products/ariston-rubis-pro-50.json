@@ -45,7 +45,7 @@
    "checked": "2026-12-31"
   },
   {
-   "label": "صورة المنتج: الموقع الرسمي للمصنّع",
+   "label": "صورة المنتج — الموقع الرسمي Ariston (Rubis Pro 50)",
    "url": "https://www.ariston.com/en-eg/products/storage-water-heaters/medium-capacities/rubis-pro/",
    "checked": "2026-12-31"
   }
@@ -57,5 +57,13 @@
  "added": "2026-12-31",
  "updated": "2026-12-31",
  "id": "ariston-rubis-pro-50",
- "image": "assets/img/products/ariston-rubis-pro-50.webp"
+ "image": "assets/img/products/ariston-rubis-pro-50.webp",
+ "image_w": 352,
+ "image_h": 397,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Ariston (Rubis Pro 50)",
+  "page": "https://www.ariston.com/en-eg/products/storage-water-heaters/medium-capacities/rubis-pro/",
+  "asset": "https://ariston.kleecks-cdn.com/imgix/pub/media/catalog/product/r/u/rubis_pro_50_cx.png",
+  "checked": "2026-12-31"
+ }
 }

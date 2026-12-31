@@ -42,7 +42,7 @@
    "checked": "2026-12-31"
   },
   {
-   "label": "صورة المنتج: الموقع الرسمي للمصنّع",
+   "label": "صورة المنتج — الموقع الرسمي LG مصر",
    "url": "https://www.lg.com/eg_ar/washer-dryers/front-loading-washing-machines/f4r5tyg0w/",
    "checked": "2026-12-31"
   }
@@ -55,5 +55,13 @@
  "added": "2026-12-31",
  "updated": "2026-12-31",
  "id": "lg-f4r5tyg0w",
- "image": "assets/img/products/lg-f4r5tyg0w.webp"
+ "image": "assets/img/products/lg-f4r5tyg0w.webp",
+ "image_w": 900,
+ "image_h": 597,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي LG مصر",
+  "page": "https://www.lg.com/eg_ar/washer-dryers/front-loading-washing-machines/f4r5tyg0w/",
+  "asset": "https://www.lg.com/content/dam/channel/wcms/eg_ar/images/washing-machines/f4r5tyg0w_abwpeec_efeg_eg_ar_c/D-01.jpg",
+  "checked": "2026-12-31"
+ }
 }

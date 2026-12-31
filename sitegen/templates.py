@@ -103,7 +103,7 @@ def head(title, desc, url, depth, jsonld=None, og_type="website", extra_head="",
     parts.append('<meta name="description" content="%s">' % e(desc))
     parts.append('<link rel="canonical" href="%s">' % abs_url)
     parts.append(robots)
-    parts.append('<meta name="theme-color" content="#05070E">')
+    parts.append('<meta name="theme-color" content="#040A24">')
     parts.append('<meta name="referrer" content="strict-origin-when-cross-origin">')
     parts.append('<meta http-equiv="Content-Security-Policy" content="%s">' % csp())
     parts.append('<meta property="og:type" content="%s">' % og_type)
@@ -120,8 +120,10 @@ def head(title, desc, url, depth, jsonld=None, og_type="website", extra_head="",
     parts.append('<meta name="twitter:description" content="%s">' % e(desc))
     parts.append('<meta name="twitter:image" content="%s">' % og_image)
     parts.append(gsc_meta())
-    parts.append('<link rel="icon" href="%sassets/img/favicon.svg" type="image/svg+xml">' % root)
-    parts.append('<link rel="apple-touch-icon" href="%sassets/img/favicon.svg">' % root)
+    parts.append('<link rel="icon" href="%sassets/brand/favicon/favicon.ico" sizes="any">' % root)
+    parts.append('<link rel="icon" type="image/png" sizes="32x32" href="%sassets/brand/favicon/favicon-32.png">' % root)
+    parts.append('<link rel="icon" type="image/png" sizes="16x16" href="%sassets/brand/favicon/favicon-16.png">' % root)
+    parts.append('<link rel="apple-touch-icon" sizes="180x180" href="%sassets/brand/favicon/apple-touch-icon-180.png">' % root)
     parts.append('<link rel="preload" href="%sassets/fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>' % root)
     parts.append('<link rel="stylesheet" href="%sassets/css/site.css?v=%s">' % (root, _asset_ver("css/site.css")))
     if C.ACCOUNTS_ENABLED:
@@ -152,8 +154,8 @@ def header(depth, active="", account=False):
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="{root}index.html" aria-label="{e(C.BRAND)} — الرئيسية">
-      <img class="brand-mark" src="{root}assets/img/logo.svg" alt="" width="32" height="32">
-      <span class="brand-text">قبل ما <span>تشتري</span></span>
+      <img class="brand-logo brand-logo--dark" src="{root}assets/brand/svg/qabl-logo-horizontal-dark.svg" alt="قبل ما تشتري" width="173" height="44" fetchpriority="high">
+      <img class="brand-logo brand-logo--light" src="{root}assets/brand/svg/qabl-logo-horizontal-light.svg" alt="" width="173" height="44" aria-hidden="true">
     </a>
     <nav class="nav" aria-label="التنقل الرئيسي">{''.join(nav)}</nav>
     <div class="header-tools">
@@ -194,7 +196,7 @@ def footer(depth):
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="brand" href="{root}index.html"><img class="brand-mark" src="{root}assets/img/logo.svg" alt="" width="32" height="32"><span class="brand-text">قبل ما <span>تشتري</span></span></a>
+        <a class="brand" href="{root}index.html" aria-label="{e(C.BRAND)} — الرئيسية"><img class="brand-logo brand-logo--dark" src="{root}assets/brand/svg/qabl-logo-horizontal-dark.svg" alt="قبل ما تشتري" width="204" height="52" loading="lazy"><img class="brand-logo brand-logo--light" src="{root}assets/brand/svg/qabl-logo-horizontal-light.svg" alt="" width="204" height="52" aria-hidden="true" loading="lazy"></a>
         <p>{e(C.TAGLINE)}. محتوى مستقل مبني على المواصفات المنشورة من المصنّعين وتجارب المشترين — بدون أسعار مختلقة وبدون ادعاء تجربة يدوية.</p>
         <div class="clock mt-2" title="التوقيت المحلي في مصر"><span class="dot" aria-hidden="true"></span><time data-clock-time>--:--</time><span class="clock-date" data-clock-date></span></div>
       </div>

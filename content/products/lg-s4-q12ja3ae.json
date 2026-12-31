@@ -41,7 +41,7 @@
    "checked": "2026-12-31"
   },
   {
-   "label": "صورة المنتج: الموقع الرسمي للمصنّع",
+   "label": "صورة المنتج — الموقع الرسمي LG مصر",
    "url": "https://www.lg.com/eg_ar/residential-air-conditioners/single-split-inverter-air-conditioners/s4-q12ja3ae/",
    "checked": "2026-12-31"
   }
@@ -54,5 +54,13 @@
  "added": "2026-12-31",
  "updated": "2026-12-31",
  "id": "lg-s4-q12ja3ae",
- "image": "assets/img/products/lg-s4-q12ja3ae.webp"
+ "image": "assets/img/products/lg-s4-q12ja3ae.webp",
+ "image_w": 900,
+ "image_h": 597,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي LG مصر",
+  "page": "https://www.lg.com/eg_ar/residential-air-conditioners/single-split-inverter-air-conditioners/s4-q12ja3ae/",
+  "asset": "https://www.lg.com/content/dam/channel/wcms/eg_ar/images/split-air-conditioners/s4-q12ja3ae_aa6geeg_efeg_eg_ar_c/gallery/D01.jpg",
+  "checked": "2026-12-31"
+ }
 }

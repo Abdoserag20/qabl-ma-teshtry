@@ -43,7 +43,7 @@
    "checked": "2026-12-31"
   },
   {
-   "label": "صورة المنتج: الموقع الرسمي للمصنّع",
+   "label": "صورة المنتج — الموقع الرسمي Toshiba Lifestyle مصر",
    "url": "https://www.toshiba-lifestyle.com/eg/small-appliances/fans/toshiba-stand-fan-with-dc-motor-f-dsd70egw",
    "checked": "2026-12-31"
   }
@@ -55,5 +55,13 @@
  "added": "2026-12-31",
  "updated": "2026-12-31",
  "id": "toshiba-f-dsd70egw",
- "image": "assets/img/products/toshiba-f-dsd70egw.webp"
+ "image": "assets/img/products/toshiba-f-dsd70egw.webp",
+ "image_w": 900,
+ "image_h": 900,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Toshiba Lifestyle مصر",
+  "page": "https://www.toshiba-lifestyle.com/eg/small-appliances/fans/toshiba-stand-fan-with-dc-motor-f-dsd70egw",
+  "asset": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/eg/eg-new-assets/small-appliances/fans/f-dsd70eg(w)/product-images/A-f-dsd70eg-w-left-v1.png",
+  "checked": "2026-12-31"
+ }
 }

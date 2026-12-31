@@ -48,7 +48,7 @@
    "checked": "2026-12-31"
   },
   {
-   "label": "صورة المنتج: الموقع الرسمي للمصنّع",
+   "label": "صورة المنتج — الموقع الرسمي Toshiba Lifestyle مصر",
    "url": "https://www.toshiba-lifestyle.com/eg/all-refrigerators/refrigerators/toshiba-411-liter-refrigerator-with-inverter-compressor-gr-rt558we-pmn57",
    "checked": "2026-12-31"
   }
@@ -61,5 +61,13 @@
  "added": "2026-12-31",
  "updated": "2026-12-31",
  "id": "toshiba-gr-rt558we",
- "image": "assets/img/products/toshiba-gr-rt558we.webp"
+ "image": "assets/img/products/toshiba-gr-rt558we.webp",
+ "image_w": 900,
+ "image_h": 900,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Toshiba Lifestyle مصر",
+  "page": "https://www.toshiba-lifestyle.com/eg/all-refrigerators/refrigerators/toshiba-411-liter-refrigerator-with-inverter-compressor-gr-rt558we-pmn57",
+  "asset": "https://www.toshiba-lifestyle.com/content/dam/toshiba-aem/eg/eg-new-assets/all-refrigerators/gr-rt559we-pmn(57)/A-GR-RT559WE-PMN-57-front-close-view-v1.png",
+  "checked": "2026-12-31"
+ }
 }

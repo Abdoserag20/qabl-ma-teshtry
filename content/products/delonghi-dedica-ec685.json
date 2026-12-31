@@ -41,7 +41,7 @@
    "checked": "2026-12-31"
   },
   {
-   "label": "صورة المنتج: الموقع الرسمي للمصنّع",
+   "label": "صورة المنتج — الموقع الرسمي De'Longhi (Dedica EC685.BK)",
    "url": "https://www.delonghi.com/en-eg/p/dedica-manual-espresso-makers-dedica-style-manual-coffee-maker-ec685.bk/EC685.BK.html",
    "checked": "2026-12-31"
   }
@@ -53,5 +53,13 @@
  "added": "2026-12-31",
  "updated": "2026-12-31",
  "id": "delonghi-dedica-ec685",
- "image": "assets/img/products/delonghi-dedica-ec685.webp"
+ "image": "assets/img/products/delonghi-dedica-ec685.webp",
+ "image_w": 900,
+ "image_h": 900,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي De'Longhi (Dedica EC685.BK)",
+  "page": "https://www.delonghi.com/en-eg/p/dedica-manual-espresso-makers-dedica-style-manual-coffee-maker-ec685.bk/EC685.BK.html",
+  "asset": "https://dam.delonghi.com/902x902/assets/223691",
+  "checked": "2026-12-31"
+ }
 }

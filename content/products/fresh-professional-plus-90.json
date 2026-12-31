@@ -43,6 +43,11 @@
    "label": "صفحة المنتج على متجر فريش الرسمي",
    "url": "https://fresh.com.eg/ar/products/fresh-gas-cooker-professional-plus-stainless-90",
    "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh مصر",
+   "url": "https://fresh.com.eg/ar/products/fresh-gas-cooker-professional-plus-stainless-90",
+   "checked": "2026-12-31"
   }
  ],
  "tags": [
@@ -53,5 +58,13 @@
  "added": "2026-12-31",
  "updated": "2026-12-31",
  "id": "fresh-professional-plus-90",
- "image": "assets/img/products/fresh-professional-plus-90.webp"
+ "image": "assets/img/products/fresh-professional-plus-90.webp",
+ "image_w": 900,
+ "image_h": 900,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh مصر",
+  "page": "https://fresh.com.eg/ar/products/fresh-gas-cooker-professional-plus-stainless-90",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/g/c/gc_1_.jpg",
+  "checked": "2026-12-31"
+ }
 }

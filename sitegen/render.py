@@ -67,8 +67,9 @@ def product_card(p, depth):
     if p.get("rating"):
         rating = ('<span class="rating"><span class="stars" aria-hidden="true">★</span><b>%s</b><span>/٥</span>'
                   '<span class="muted">(%s)</span></span>') % (e(p["rating"]["value"]), e(p["rating"]["count"]))
-    media = ('<img src="%s%s" alt="%s" loading="lazy" width="400" height="300">' % (root, p["image"], e(p["name"]))) if p.get("image") \
-        else '<div class="ph">صورة المنتج من أمازون</div>'
+    media = ('<img src="%s%s" alt="%s" loading="lazy" width="%d" height="%d" decoding="async">'
+             % (root, p["image"], e(p["name"]), int(p.get("image_w") or 400), int(p.get("image_h") or 300))) if p.get("image") \
+        else '<div class="ph">صورة المنتج — مش متوفرة</div>'
     badge = ('<span class="badge %s">%s</span>' % (p.get("badge_class", ""), e(p["badge"]))) if p.get("badge") else ""
     return f"""<article class="product reveal">
   <div class="product-media">{media}{badge}</div>
@@ -554,7 +555,12 @@ def render_product(p, products, pages):
         rating = f"""<div class="box accent"><h3>تقييم المشترين</h3>
 <p><b style="font-size:22px">{e(r['value'])} من ٥</b> <span class="stars" aria-hidden="true">★★★★★</span> — من {e(r['count'])} تقييم على {e(r.get('source','Amazon.eg'))}، بتاريخ {e(r.get('checked',''))}.</p>
 <p class="small muted">ده تقييم المتجر نفسه، منسوب لمصدره، ومش تقييم من الموقع ولا تقييم مستقل مننا. بيتغير مع الوقت.</p></div>"""
-    media = ('<img src="%s%s" alt="%s" width="600" height="450">' % (root, p["image"], e(name))) if p.get("image") else '<div class="ph">صورة المنتج</div>'
+    ims = p.get("image_source") or {}
+    media = ('<figure class="product-figure"><img src="%s%s" alt="%s" width="%d" height="%d" decoding="async">'
+             '<figcaption class="img-credit">%s — <a href="%s" target="_blank" rel="noopener nofollow">%s</a> · تاريخ السحب: %s</figcaption></figure>'
+             % (root, p["image"], e(name), int(p.get("image_w") or 600), int(p.get("image_h") or 450),
+                e(ims.get("label", "صورة المنتج")), e(ims.get("page", "#")), e(ims.get("page", "").replace("https://", "").split("/")[0]),
+                e(ims.get("checked", "")))) if p.get("image") else '<div class="ph">صورة المنتج — مش متوفرة</div>'
     doc = head("%s — %s | %s" % (name, p.get("brand", ""), C.BRAND), (p.get("summary") or "")[:155], path, depth, ld,
                og_type="product", image=p.get("image")) + header(depth, "products.html", True) + f"""
 <div class="wrap page-head">

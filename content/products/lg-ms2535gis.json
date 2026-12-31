@@ -43,7 +43,7 @@
    "checked": "2026-12-31"
   },
   {
-   "label": "صورة المنتج: الموقع الرسمي للمصنّع",
+   "label": "صورة المنتج — الموقع الرسمي LG مصر",
    "url": "https://www.lg.com/eg_ar/cooking-appliances/microwave-ovens/ms2535gis/",
    "checked": "2026-12-31"
   }
@@ -55,5 +55,13 @@
  "added": "2026-12-31",
  "updated": "2026-12-31",
  "id": "lg-ms2535gis",
- "image": "assets/img/products/lg-ms2535gis.webp"
+ "image": "assets/img/products/lg-ms2535gis.webp",
+ "image_w": 900,
+ "image_h": 594,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي LG مصر",
+  "page": "https://www.lg.com/eg_ar/cooking-appliances/microwave-ovens/ms2535gis/",
+  "asset": "https://www.lg.com/content/dam/channel/wcms/eg_ar/images/cooking-appliances/ms2535gis_bbkqeec_efeg_eg_ar_c/gallery/d1.jpg",
+  "checked": "2026-12-31"
+ }
 }
