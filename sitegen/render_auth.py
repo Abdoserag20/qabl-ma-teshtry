@@ -28,7 +28,7 @@ def signup():
       <input class="input" id="su-name" type="text" autocomplete="name" required maxlength="80" placeholder="اسمك"></div>
     <div class="field"><label for="su-email">البريد الإلكتروني</label>
       <input class="input" id="su-email" type="email" autocomplete="email" required maxlength="120" placeholder="name@example.com">
-      <div class="hint">هنبعتلك رابط تأكيد على البريد ده.</div></div>
+      <div class="hint">الحساب بيتفعّل فورًا بعد التسجيل. اكتب بريد حقيقي عشان تقدر تستعيد كلمة السر بعدين.</div></div>
     <div class="field"><label for="su-password">كلمة السر</label>
       <input class="input" id="su-password" type="password" autocomplete="new-password" required minlength="8" maxlength="72">
       <div class="pw-strength" data-pw-strength data-score="0"><i></i></div>
@@ -64,6 +64,7 @@ def forgot():
     body = f"""<div class="wrap"><div class="auth-card">
   <h1>استعادة كلمة السر</h1>
   <p class="lede">اكتب بريدك وهنبعتلك رابط لإعادة تعيين كلمة السر. الرابط صالح لمدة محدودة ومستخدم مرة واحدة.</p>
+  <div class="hint" style="margin-bottom:14px">لو الرسالة ما وصلتش في صندوق الوارد، بصّ في مجلد الرسائل غير المرغوب فيها (Spam).</div>
   {_warn()}
   <form data-form="forgot" novalidate>
     <div class="field"><label for="fp-email">البريد الإلكتروني</label>
