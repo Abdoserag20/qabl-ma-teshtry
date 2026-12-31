@@ -151,7 +151,7 @@ def check():
         for href in re.findall(r'href="([^"]+)"', raw):
             if href.startswith(("http", "mailto:", "tel:", "#", "data:")):
                 continue
-            target = href.split("#")[0]
+            target = href.split("#")[0].split("?")[0]  # ignore cache-busting query strings
             if not target:
                 continue
             tpath = os.path.normpath(os.path.join(os.path.dirname(path), target))

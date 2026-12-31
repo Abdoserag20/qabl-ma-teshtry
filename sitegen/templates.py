@@ -50,6 +50,17 @@ def theme_boot():
 
 
 
+
+def _asset_ver(path):
+    """Short content hash so a deploy never leaves users on a cached old stylesheet or script."""
+    import hashlib, os
+    try:
+        with open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "assets", path), "rb") as f:
+            return hashlib.sha256(f.read()).hexdigest()[:8]
+    except Exception:
+        return "1"
+
+
 def page_title(title):
     """Keep SERP titles inside ~62 characters: drop the brand suffix before truncating meaning."""
     title = (title or "").strip()
@@ -111,7 +122,7 @@ def head(title, desc, url, depth, jsonld=None, og_type="website", extra_head="",
     parts.append('<link rel="icon" href="%sassets/img/favicon.svg" type="image/svg+xml">' % root)
     parts.append('<link rel="apple-touch-icon" href="%sassets/img/favicon.svg">' % root)
     parts.append('<link rel="preload" href="%sassets/fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>' % root)
-    parts.append('<link rel="stylesheet" href="%sassets/css/site.css">' % root)
+    parts.append('<link rel="stylesheet" href="%sassets/css/site.css?v=%s">' % (root, _asset_ver("css/site.css")))
     parts.append(theme_boot())
     parts.append(extra_head)
     parts.append(ld + "</head>\n<body>")
@@ -199,5 +210,5 @@ def scripts(depth, names=()):
     names = list(names)
     if "search" not in names:
         names = ["search"] + names
-    out = "".join('<script src="%sassets/js/%s.js" defer></script>' % (root, n) for n in names)
+    out = "".join('<script src="%sassets/js/%s.js?v=%s" defer></script>' % (root, n, _asset_ver("js/%s.js" % n)) for n in names)
     return out + "\n</body>\n</html>\n"
