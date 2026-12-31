@@ -329,7 +329,7 @@ def render_home(pages, products):
 </div></section>"""
     cats = "".join(category_tile(c, depth, counts.get(c[0], 0)) for c in C.CATEGORIES)
     last_update = max([a.get("updated") or a.get("date") or "" for a in arts] or ["2026-12-25"])
-    doc = head("%s — %s" % (C.BRAND, C.TAGLINE), C.DESCRIPTION, "index.html", depth, ld) + header(depth, "index.html", True) + f"""
+    doc = head("%s — دليل شراء الأجهزة المنزلية في مصر" % C.BRAND, C.DESCRIPTION, "index.html", depth, ld) + header(depth, "index.html", True) + f"""
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
