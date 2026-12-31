@@ -95,7 +95,8 @@ def csp():
 
 def head(title, desc, url, depth, jsonld=None, og_type="website", extra_head="", image=None, noindex=False):
     root = "../" * depth
-    abs_url = C.SITE_URL.rstrip("/") + "/" + url.lstrip("/")
+    _u = (url or "").lstrip("/")
+    abs_url = (C.SITE_URL.rstrip("/") + "/") if _u in ("", "index.html") else (C.SITE_URL.rstrip("/") + "/" + _u)
     og_image = C.SITE_URL.rstrip("/") + "/" + (image or "assets/img/og.png")
     ld = ""
     for d in (jsonld or []):

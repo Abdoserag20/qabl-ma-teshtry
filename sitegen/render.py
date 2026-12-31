@@ -7,10 +7,9 @@ from .templates import e, ICONS, head, header, footer, scripts, search_block
 
 ORG = {"@type": "Organization", "name": C.BRAND, "url": C.SITE_URL + "/",
        "logo": {"@type": "ImageObject", "url": C.SITE_URL + "/assets/img/logo.svg"}}
-WEBSITE = {"@type": "WebSite", "name": C.BRAND, "url": C.SITE_URL + "/", "inLanguage": "ar",
-           "potentialAction": {"@type": "SearchAction",
-                               "target": {"@type": "EntryPoint", "urlTemplate": C.SITE_URL + "/search.html?q={search_term_string}"},
-                               "query-input": "required name=search_term_string"}}
+# No SearchAction: our internal search page is deliberately disallowed in robots.txt,
+# so advertising it as a sitelinks searchbox would point Google at a blocked URL.
+WEBSITE = {"@type": "WebSite", "name": C.BRAND, "url": C.SITE_URL + "/", "inLanguage": "ar"}
 
 def crumbs(items, depth):
     root = "../" * depth
@@ -536,12 +535,23 @@ def render_product(p, products, pages):
     cat_slug = p.get("category", "")
     related = [x for x in products if x.get("category") == cat_slug and x["id"] != p["id"]][:3]
     guides = [a for a in pages if a["type"] != "page" and a.get("category") == cat_slug][:2]
-    ld = [{"@context": "https://schema.org", "@type": "Product",
-           "name": name, "brand": {"@type": "Brand", "name": p.get("brand", "")},
-           "model": p.get("model", ""), "description": p.get("summary", ""),
-           "image": C.SITE_URL + "/" + p["image"] if p.get("image") else C.SITE_URL + "/assets/img/og.png",
-           "url": K.abs_url(path), "category": cat_name,
-           "isRelatedTo": [{"@type": "Product", "name": x["name"]} for x in related]}]
+    # Product rich results need offers (price + availability). We publish no price without an
+    # official, dated source, so Product is emitted only when a verified price exists; otherwise
+    # the page carries WebPage + Breadcrumb only rather than a Product that can never qualify.
+    if p.get("price") and p.get("price_source"):
+        ld = [{"@context": "https://schema.org", "@type": "Product",
+               "name": name, "brand": {"@type": "Brand", "name": p.get("brand", "")},
+               "model": p.get("model", ""), "description": p.get("summary", ""),
+               "image": C.SITE_URL + "/" + p["image"] if p.get("image") else C.SITE_URL + "/assets/img/og.png",
+               "url": K.abs_url(path), "category": cat_name,
+               "offers": {"@type": "Offer", "price": p["price"], "priceCurrency": "EGP",
+                          "availability": "https://schema.org/" + p.get("availability", "InStock"),
+                          "url": p["price_source"], "priceValidUntil": p.get("price_checked", "")},
+               "isRelatedTo": [{"@type": "Product", "name": x["name"]} for x in related]}]
+    else:
+        ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": name,
+               "url": K.abs_url(path), "description": p.get("summary", ""),
+               "inLanguage": "ar"}]
     ld.append(dict(crumb_ld([("index.html", "الرئيسية"), (K.category_url(cat_slug), cat_name), (None, name)]),
                    **{"@context": "https://schema.org"}))
     specs_rows = "".join("<tr><th>%s</th><td>%s</td></tr>" % (e(k), e(v)) for k, v in (p.get("specs") or {}).items())
