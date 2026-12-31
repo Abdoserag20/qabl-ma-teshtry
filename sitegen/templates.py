@@ -137,6 +137,9 @@ def head(title, desc, url, depth, jsonld=None, og_type="website", extra_head="",
         import json as _json
         parts.append('<script>window.QMT_SUPABASE=%s;</script>' % _json.dumps(
             {"url": C.SUPABASE_URL, "anonKey": C.SUPABASE_ANON_KEY}, ensure_ascii=False))
+    if C.GA4_ID:
+        parts.append('<script async src="https://www.googletagmanager.com/gtag/js?id=%s"></script>' % C.GA4_ID)
+        parts.append("<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','%s',{anonymize_ip:true});</script>" % C.GA4_ID)
     parts.append(theme_boot())
     parts.append(extra_head)
     parts.append(ld + "</head>\n<body>")

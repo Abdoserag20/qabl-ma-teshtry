@@ -2,6 +2,8 @@
 """Site-wide configuration. One place to change brand, nav, categories, affiliate tag."""
 
 SITE_URL = "https://abdoserag20.github.io/qabl-ma-teshtry"
+GA4_ID = "G-EGP8ZRJTMW"
+
 BRAND = "قبل ما تشتري"
 BRAND_EN = "Qabl Ma Teshtry"
 TAGLINE = "دليل شراء الأجهزة المنزلية في مصر — بالمواصفات، مش بالإعلانات"
