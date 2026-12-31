@@ -1,0 +1,5 @@
+Contact: mailto:abdoserag100@gmail.com
+Expires: 2027-12-31T00:00:00.000Z
+Preferred-Languages: ar, en
+Canonical: https://abdoserag20.github.io/qabl-ma-teshtry/security.txt
+Policy: https://abdoserag20.github.io/qabl-ma-teshtry/pages/privacy.html

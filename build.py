@@ -172,11 +172,13 @@ def write_security_txt(out):
     from sitegen import config as C
     d = os.path.join(out, ".well-known")
     os.makedirs(d, exist_ok=True)
-    with open(os.path.join(d, "security.txt"), "w", encoding="utf-8") as f:
+    targets = [os.path.join(d, "security.txt"), os.path.join(out, "security.txt")]  # GitHub Pages does not serve dot-directories
+    for t in targets:
+      with open(t, "w", encoding="utf-8") as f:
         f.write("Contact: mailto:%s\n" % C.CONTACT_EMAIL)
         f.write("Expires: 2027-12-31T00:00:00.000Z\n")
         f.write("Preferred-Languages: ar, en\n")
-        f.write("Canonical: %s/.well-known/security.txt\n" % C.SITE_URL.rstrip("/"))
+        f.write("Canonical: %s/security.txt\n" % C.SITE_URL.rstrip("/"))
         f.write("Policy: %s/pages/privacy.html\n" % C.SITE_URL.rstrip("/"))
 
 if __name__ == "__main__":
