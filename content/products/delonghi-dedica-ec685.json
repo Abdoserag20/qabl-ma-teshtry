@@ -1,0 +1,57 @@
+{
+ "slug": "delonghi-dedica-ec685",
+ "name": "ماكينة إسبريسو De'Longhi Dedica EC685",
+ "brand": "De'Longhi",
+ "model": "EC685.BK",
+ "category": "coffee-machines",
+ "order": 6,
+ "summary": "ماكينة إسبريسو يدوية بمضخة ١٥ بار، خزان ١.١ لتر، وقدرة ١٣٠٠ واط، بتقنية Thermoblock للتسخين السريع.",
+ "specs": {
+  "نوع الماكينة": "إسبريسو يدوية (يدوي بالفلتر المكبوس)",
+  "ضغط المضخة": "١٥ بار",
+  "سعة خزان المياه": "١.١ لتر",
+  "القدرة": "١٣٠٠ واط",
+  "التردد": "٥٠/٦٠ هرتز",
+  "أقصى ارتفاع للكوب": "١٢٠ مم",
+  "تقنية التسخين": "Thermoblock"
+ },
+ "specs_short": [
+  "١٥ بار",
+  "١.١ لتر",
+  "١٣٠٠ واط",
+  "Thermoblock"
+ ],
+ "pros": [
+  "١٥ بار ضغط كافي لإسبريسو حقيقي بكريما",
+  "Thermoblock بيسخّن في ثواني بدل دقائق",
+  "رفع الكوب لـ١٢٠ مم بيسمح باستخدام أكواب لاتيه كبيرة",
+  "حجم صغير يناسب مطبخ مصري عادي"
+ ],
+ "cons": [
+  "يدوية: لازم تطحن وتكبس بنفسك — مش مناسبة لو عايز كبسة زرار",
+  "خزان ١.١ لتر يعني تعبئة متكررة لو بتعمل أكتر من ٣–٤ أكواب",
+  "محتاجة مطحنة قهوة منفصلة (مش مدمجة)"
+ ],
+ "best_for": "حد بيحب يتحكم في الإسبريسو بنفسه وعنده مطحنة، وعايز جهاز صغير بسعر أقل من ماكينات الباريستا.",
+ "watch_out": "المطحنة مش مدمجة — احسب تكلفتها. ولازم تنظيف دوري وإزالة الترسبات للحفاظ على الضغط.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على De'Longhi مصر",
+   "url": "https://www.delonghi.com/en-eg/p/dedica-manual-espresso-makers-dedica-style-manual-coffee-maker-ec685.bk/EC685.BK.html",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج: الموقع الرسمي للمصنّع",
+   "url": "https://www.delonghi.com/en-eg/p/dedica-manual-espresso-makers-dedica-style-manual-coffee-maker-ec685.bk/EC685.BK.html",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "إسبريسو",
+  "يدوية"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "delonghi-dedica-ec685",
+ "image": "assets/img/products/delonghi-dedica-ec685.webp"
+}

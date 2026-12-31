@@ -1,0 +1,58 @@
+---
+title: تواصل معنا
+slug: contact
+description: اقتراح منتج، تصحيح معلومة، مشكلة في الموقع، أو طلب تعاون — بنقرا كل رسالة.
+type: page
+order: 9
+scripts: contact
+---
+<p class="lede">أي رسالة بتوصلنا بتتقري. لو بتصحح معلومة، اكتب اسم الصفحة والجملة والمصدر الصح — ده أسرع طريق للتصحيح.</p>
+
+<form class="contact-form" data-contact-form novalidate>
+  <div class="grid grid-2" style="gap:14px">
+    <div class="field">
+      <label for="c-name">الاسم</label>
+      <input class="input" id="c-name" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="اسمك">
+    </div>
+    <div class="field">
+      <label for="c-email">البريد الإلكتروني</label>
+      <input class="input" id="c-email" name="email" type="email" autocomplete="email" required maxlength="120" placeholder="name@example.com">
+    </div>
+  </div>
+  <div class="field">
+    <label for="c-topic">نوع الرسالة</label>
+    <select class="select" id="c-topic" name="topic">
+      <option value="correction">تصحيح معلومة</option>
+      <option value="suggestion">اقتراح منتج أو دليل</option>
+      <option value="bug">مشكلة في الموقع</option>
+      <option value="collab">تعاون أو إعلان</option>
+      <option value="other">حاجة تانية</option>
+    </select>
+  </div>
+  <div class="field">
+    <label for="c-page">رابط الصفحة (لو الرسالة عن صفحة معينة)</label>
+    <input class="input" id="c-page" name="page_url" type="url" placeholder="https://..." maxlength="300">
+  </div>
+  <div class="field">
+    <label for="c-msg">الرسالة</label>
+    <textarea class="textarea" id="c-msg" name="message" required minlength="10" maxlength="4000" placeholder="اكتب التفاصيل…"></textarea>
+    <div class="hint">متبعتش بيانات حساسة زي كلمات السر أو أرقام بطاقات.</div>
+  </div>
+  <label class="checkline"><input type="checkbox" name="consent" required> موافق إننا نستخدم بريدك للرد على الرسالة دي بس.</label>
+  <div class="form-msg" data-contact-msg role="status" aria-live="polite"></div>
+  <button class="btn" type="submit">ابعت الرسالة</button>
+</form>
+
+<h2>قنوات تانية</h2>
+<ul>
+<li><strong>البريد:</strong> <a href="mailto:abdoserag100@gmail.com">abdoserag100@gmail.com</a></li>
+<li><strong>وقت الرد:</strong> عادةً خلال ٢–٣ أيام عمل.</li>
+<li><strong>تصحيح عاجل لمعلومة غلط:</strong> اكتب في العنوان «تصحيح عاجل» وهنراجعه أول حاجة.</li>
+</ul>
+
+<h2>اللي مش بنعمله</h2>
+<ul>
+<li>مفيش محتوى مدفوع ولا ترتيب مدفوع للمنتجات، ومش بنشيل روابط إعلانية.</li>
+<li>مش بنطلب منك بيانات دفع، ولا بنبعت رسائل تسويقية على بريدك.</li>
+<li>مش بنرد على طلبات «احذف المقال» إلا لو فيه خطأ فعلي أو حق ملكية — وساعتها بنتحقق الأول.</li>
+</ul>
