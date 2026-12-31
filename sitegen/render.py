@@ -642,6 +642,16 @@ def render_404():
     return "404.html", doc
 
 
+
+def _radar_data():
+    import json as _json, os as _os
+    p = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "content", "radar.json")
+    try:
+        with open(p, encoding="utf-8") as f:
+            return _json.load(f)
+    except Exception:
+        return {"lists": [], "captured_at": "", "note": ""}
+
 def render_radar(products, pages):
     """Market radar v1: two lists from our own site data (real), two lists honestly marked as pending
     because a sales/growth ranking needs a retailer source with a date, and we do not invent one."""
@@ -660,6 +670,22 @@ def render_radar(products, pages):
     amap.update(pmap)
     import json as _json
     map_js = '<script>window.QMT_RADAR_MAP=%s;</script>' % _json.dumps(amap, ensure_ascii=False)
+
+    rd = _radar_data()
+    lists_html = ""
+    for L in rd.get("lists", []):
+        rows = []
+        for i, it in enumerate(L.get("items", []), 1):
+            t = it.get("title", "")
+            short = t if len(t) <= 78 else t[:76].rstrip() + "…"
+            rows.append('<tr><td class="rk">%d</td><td><span title="%s">%s</span></td><td>%s</td></tr>' % (
+                i, e(t), e(short), e(it.get("brand") or "مش متوفر")))
+        lists_html += f"""<div class="card radar-src">
+  <div class="radar-src__head"><h3>{e(L.get('category_name',''))}</h3>
+  <a class="link-arrow" href="{e(L.get('source_url',''))}" target="_blank" rel="noopener">المصدر: {e(L.get('source_name',''))} {ICONS['arrow']}</a></div>
+  <p class="muted" style="font-size:13px">ترتيب الشعبية كما يعرضه المتجر وقت السحب ({e(rd.get('captured_at',''))}). السبب في ظهور كل صف: {e(L.get('why',''))}.</p>
+  <div class="table-scroll"><table class="admin-table radar-table"><thead><tr><th>#</th><th>اسم المنتج كما في المتجر</th><th>الماركة</th></tr></thead><tbody>{''.join(rows)}</tbody></table></div>
+</div>"""
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "رادار السوق",
            "description": "قوائم الأكثر بحثًا والأكثر مشاهدة داخل الموقع، بمصادرها وتاريخ تحديثها.",
            "url": C.SITE_URL + "/radar.html", "inLanguage": "ar"},
@@ -696,13 +722,20 @@ def render_radar(products, pages):
     </div>
     <div>
       <h2>الأكثر مبيعًا</h2>
-      <div class="radar-soon"><b>قيد الجمع — مش منشور بعد.</b><br>
-      القائمة دي محتاجة قائمة «الأكثر مبيعًا» من متجر مصري موثوق، بمصدرها وتاريخ سحبها، وبتتكتب باسم المتجر وليس «السوق كله». مش بننشر ترتيب مبيعات من غير مصدر، ومش بنحوّل «الأكثر بحثًا» لمبيعات.</div>
+      <div class="radar-soon"><b>لسه مش منشور — والسبب مكتوب.</b><br>
+      المتاجر المصرية بتنشر «ترتيب الشعبية» مش أرقام مبيعات. عشان كده إحنا منزلين قائمة الشعبية بمصدرها تحت، ومسمّينها باسمها الصح — ومش بنسمي ترتيب شعبية «مبيعات» ولا بنحوّل «الأكثر بحثًا» لمبيعات.</div>
       <h2 style="margin-top:18px">الأكثر نموًا في الاهتمام</h2>
       <div class="radar-soon"><b>قيد الجمع.</b><br>
       النمو محتاج مقارنة فترتين على نفس المصدر. هنستخدم مؤشر اهتمام البحث (اقتراحات البحث) ونكتبه صريح كـ«مؤشر اهتمام» مش أرقام بحث.</div>
     </div>
   </div>
+</div></section>
+<div class="frieze" aria-hidden="true"></div>
+<section class="section section--tight"><div class="wrap">
+  <div class="section-head"><div><span class="eyebrow">قوائم بمصدرها</span><h2>الأكثر شعبية على المتاجر — بمصدره وتاريخه</h2>
+  <p>اللي تحت مش تقديرات: دي أسماء المنتجات زي ما هي مكتوبة على المتجر، بنفس ترتيب الشعبية اللي المتجر بيعرضه، ومكتوب تاريخ السحب. الأسعار مش منقولة لأنها بتتغير كل يوم.</p></div></div>
+  {lists_html}
+  <p class="hint mt-3">{e(rd.get('note',''))}</p>
 </div></section>
 <div class="frieze" aria-hidden="true"></div>
 <section class="section"><div class="wrap">

@@ -636,3 +636,10 @@ a.sec-card:hover{transform:translateY(-3px);border-color:var(--gold)}
 .radar-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:18px}
 @media (min-width:900px){.radar-grid{grid-template-columns:1fr 1fr}}
 .is-on{border-color:var(--gold)!important}
+
+/* radar: sourced store lists */
+.radar-src{margin-top:16px}
+.radar-src__head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.radar-src__head h3{margin:0;font-size:18px}
+.radar-table .rk{color:var(--gold);font-weight:700;width:34px}
+.radar-table td{font-size:13.5px}

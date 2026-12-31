@@ -1,0 +1,106 @@
+{
+ "captured_at": "2026-12-31",
+ "note": "ترتيب الشعبية كما يعرضه متجر جوميا مصر (sort=popularity) وقت السحب. ده ترتيب متجر واحد، مش مبيعات السوق كله، والأسعار مش منقولة هنا لأنها بتتغير.",
+ "lists": [
+  {
+   "id": "jumia-washers",
+   "category": "washing-machines",
+   "category_name": "غسالات",
+   "source_name": "جوميا مصر",
+   "source_url": "https://www.jumia.com.eg/ar/washers-dryers-washers/?sort=popularity",
+   "why": "ظهور في ترتيب الشعبية لقسم الغسالات على جوميا وقت السحب",
+   "items": [
+    {
+     "title": "Zanussi ZWF8221SL8 – غسالة أوتوماتيك – 8 كجم – 1200 لفة/دقيقة – رقمية – برامج متعددة – فضي – موتور انفرتر – باب عدسة سوداء بحلقة كروم",
+     "brand": "Zanussi"
+    },
+    {
+     "title": "Toshiba غسالة توشيبا TW-BK90GF4EG(MK) - تحميل أمامي 8 كجم (رمادي موراندي) 1400 دورة في الدقيقة - تقنية الموجات العظيمة - واي فاي - بخار - موتور إنفيرتر",
+     "brand": "Toshiba"
+    },
+    {
+     "title": "Zanussi ZWF7221DS7 – غسالة أوتوماتيك – 7 كجم – 1200 لفة/دقيقة – رقمية – برامج متعددة – رمادي غامق – موتور انفرتر – باب أسود بحلقة فضية",
+     "brand": "Zanussi"
+    },
+    {
+     "title": "Midea غسالة مidea Front Load MF110W80B/TT، عاكس، بخار، تصميم نحيف، حوض أكبر 51 سم، غسيل توربو، Power mix، Health Guard، تنظيف الحوض، إضافة الملابس، 8 كجم، رمادي تيتانيوم",
+     "brand": "Midea"
+    },
+    {
+     "title": "TORNADO Washing Machine 8 Kg Pump Silver TWT-TLN08LSL",
+     "brand": "Tornado"
+    },
+    {
+     "title": "Toshiba غسالة توشيبا TW-BK100GF4EG(MK) - 9 كجم (رمادي موراندي)",
+     "brand": "Toshiba"
+    },
+    {
+     "title": "Toshiba TW-BK115GF4EG(MK) - غسالة FL10.5 كجم (رمادي موراندي) 1400 دورة في الدقيقة UFB - موجات رائعة - Wi-FI - بخار - محرك عاكس",
+     "brand": "Toshiba"
+    },
+    {
+     "title": "LG غسالة موديل F4Y2TYGYZ تحميل أمامي بسعة 8 كجم، لون فضي مع محرك مباشر AI وبخار وعناية بالحساسية واتصال ذكي و1400 لفة بالدقيقة",
+     "brand": "LG"
+    },
+    {
+     "title": "Toshiba TWD-BM100GF4EG(MK) - غسالة FL Waher Dryer 9/6 كجم (رمادي موراندي) 1400 دورة في الدقيقة UFB - موجات رائعة - واي فاي - بخار - محرك إنفيرر",
+     "brand": "Toshiba"
+    },
+    {
+     "title": "Zanussi غسالة ملابس زانوسي بيرلاماكس، 8 كجم، فضي (2025) - ZWF8240SV5",
+     "brand": "Zanussi"
+    }
+   ]
+  },
+  {
+   "id": "jumia-fridges",
+   "category": "refrigerators",
+   "category_name": "ثلاجات",
+   "source_name": "جوميا مصر",
+   "source_url": "https://www.jumia.com.eg/ar/mlp-refrigerator/?sort=popularity",
+   "why": "ظهور في ترتيب الشعبية لقسم الثلاجات على جوميا وقت السحب",
+   "items": [
+    {
+     "title": "Unionaire ثلاجة يونيونير RD-320VVA-DASH - سعة 310 لتر - بابان - فضي اللون - مزودة بخاصية إذابة الثلج",
+     "brand": "Unionaire"
+    },
+    {
+     "title": "Unionaire ثلاجة يونيونير غوستولإزالة الصقيع، سعة 380 لترًا، فضية اللون - RD-380VVA-DAH",
+     "brand": "Unionaire"
+    },
+    {
+     "title": "Unionaire ثلاجة يونيون اير ديفروست 350 لتر 2 باب رمادي",
+     "brand": "Unionaire"
+    },
+    {
+     "title": "ARGOSTA ثلاجة 403 لتر صنع في تركيا AR-RF-463-B",
+     "brand": ""
+    },
+    {
+     "title": "Midea MDRB489FGN46 – ثلاجة بفريزر سفلي، 330 لتر، نوفروست، إضاءة LED، شاشة خارجية، أرفف قابلة للتعديل، ستيل",
+     "brand": "Midea"
+    },
+    {
+     "title": "Zanussi 956007247 - ثلاجة زانوسي بابين - نوفروست - فريزر علوي - 535 لتر - تحكم وشاشة ديجيتال - انفرتر - فضي اينوكس",
+     "brand": "Zanussi"
+    },
+    {
+     "title": "Beko ثلاجةبيكو 2باب 420 لتر لون سيلفر RDSG420M20SXBEG",
+     "brand": "Beko"
+    },
+    {
+     "title": "Zanussi ثلاجة زانوسي ZRM3201A-A - باب واحد مزودة بنظام إزالة الثلج - سعة 320 لتر - فضي",
+     "brand": "Zanussi"
+    },
+    {
+     "title": "Zanussi 956007246 - ثلاجة زانوسي بابين - نوفروست - فريزر علوي - 463 لتر - تحكم ديجيتال - انفرتر - فضي اينوكس",
+     "brand": "Zanussi"
+    },
+    {
+     "title": "Midea ثلاجة ميديا MDRB424FGN46 بفريزر سفلي سعة 310 لتر - ستيل برّو",
+     "brand": "Midea"
+    }
+   ]
+  }
+ ]
+}
