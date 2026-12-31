@@ -14,9 +14,9 @@ TZ = "Africa/Cairo"
 # Amazon: leave AFFILIATE_TAG empty until the Associates account is approved.
 # When it is approved, set e.g. AFFILIATE_TAG = "qablmateshtry-21" and every
 # product link gets the tag automatically (see sitegen/render.py:amazon_url).
-ACCOUNTS_ENABLED = False   # flipped to True in phase 4, once Supabase auth is tested
-SUPABASE_URL = ""
-SUPABASE_ANON_KEY = ""
+ACCOUNTS_ENABLED = True
+SUPABASE_URL = "https://kifruxpqyffaerhvzlqu.supabase.co"
+SUPABASE_ANON_KEY = "sb_publishable_VJmPB-aFjlJOo6m7SJGyyw_BQg9UHSa"
 
 AMAZON_DOMAIN = "www.amazon.eg"
 AFFILIATE_TAG = ""

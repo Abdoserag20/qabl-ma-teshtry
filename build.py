@@ -13,6 +13,7 @@ sys.path.insert(0, ROOT)
 from sitegen import config as C
 from sitegen import content as K
 from sitegen import render as R
+from sitegen import render_auth as A
 
 OUT = os.path.join(ROOT, "docs")
 ASSETS = os.path.join(ROOT, "assets")
@@ -56,7 +57,8 @@ def main():
     # generated pages
     for path, doc in [R.render_home(pages, products), R.render_products_index(products),
                       R.render_guides(pages), R.render_search(), R.render_compare(products),
-                      R.render_favorites(products), R.render_404()]:
+                      R.render_favorites(products), R.render_404()] + \
+                     ([A.signup(), A.login(), A.forgot(), A.reset(), A.confirm(), A.account()] if C.ACCOUNTS_ENABLED else []):
         write(path, doc)
         written.append(path)
         if path in ("index.html", "products.html", "guides.html"):
