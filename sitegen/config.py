@@ -41,6 +41,7 @@ CATEGORIES = [
     ("coffee-machines", "ماكينات القهوة", "coffee", "إسبريسو، كبسولات، فلتر"),
     ("water-heaters", "سخانات", "heater", "سعة، قدرة، كهرباء أو غاز"),
     ("fans", "مراوح", "fan", "تبريد اقتصادي للصيف"),
+    ("vacuum-cleaners", "مكانس كهربائية", "vacuum", "نوع، قوة شفط، فلاتر، سلك أو بطارية"),
 ]
 CATEGORY_NAMES = {c[0]: c[1] for c in CATEGORIES}
 
@@ -49,6 +50,7 @@ ARTICLE_CATS = {
     "washing-machine-buying-guide": "washing-machines",
     "washer-8kg-family": "washing-machines",
     "washer-10kg-guide": "washing-machines",
+    "washer-13kg-guide": "washing-machines",
     "washer-automatic-vs-semi": "washing-machines",
     "washer-dryer-vs-separate": "washing-machines",
     "washing-programs-temperature": "washing-machines",

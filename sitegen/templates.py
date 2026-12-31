@@ -34,6 +34,7 @@ ICONS = {
 "kitchen":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="6" width="18" height="12" rx="2.5"/><rect x="6.5" y="9" width="7" height="6" rx="1.4"/><path d="M17 9v6"/></svg>',
 "coffee":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M4 8h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z"/><path d="M17 9h1.8a2.2 2.2 0 0 1 0 4.4H17"/><path d="M4 21h13"/></svg>',
 "heater":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 3.5c3 3.2 5.5 5.7 5.5 9a5.5 5.5 0 0 1-11 0c0-3.3 2.5-5.8 5.5-9Z"/></svg>',
+"vacuum":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="6" cy="17.5" r="3.2"/><path d="M6 14.3V8a3 3 0 0 1 3-3h6"/><rect x="14" y="3" width="6.5" height="6" rx="2"/><path d="M9.2 17.5H19"/></svg>',
 "fan":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="2"/><path d="M12 10c0-3 .6-5.5 3-5.5S18 7 15.5 8.6M14 12c3 0 5.5.6 5.5 3S17 18 15.4 15.5M10 14c0 3-.6 5.5-3 5.5S6 17 8.5 15.4"/></svg>',
 "shield":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M12 3l7.5 3.4v6.2c0 4.2-3.2 7.2-7.5 8.9-4.3-1.7-7.5-4.7-7.5-8.9V6.4L12 3Z"/><path d="M9 12.2l2.2 2.2 4-4.3"/></svg>',
 "mail":'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></svg>',
