@@ -1,0 +1,58 @@
+{
+ "slug": "samsung-ww90t4040cx1as",
+ "name": "غسالة سامسونج WW4000T — ٩ كجم",
+ "brand": "Samsung",
+ "model": "WW90T4040CX1AS",
+ "category": "washing-machines",
+ "order": 5,
+ "summary": "غسالة تحميل أمامي ٩ كجم، محرك Digital Inverter، سرعة عصر ١٤٠٠ لفة/دقيقة، بخار Hygiene Steam، وبرنامج Drum Clean لتنظيف الحوض.",
+ "specs": {
+  "سعة الغسيل": "٩ كجم",
+  "سرعة العصر": "١٤٠٠ لفة/دقيقة",
+  "نوع المحرك": "Digital Inverter",
+  "البخار (Steam)": "نعم",
+  "تنظيف الحوض (Drum Clean)": "نعم",
+  "لوحة الشاشة": "LED",
+  "لون الهيكل": "إينوك (فضي)",
+  "لون الباب": "أسود",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٥٥٠ × ٨٥٠ × ٦٠٠ مم",
+  "الوزن الصافي": "٦٥ كجم",
+  "قفل ضد عبث الأطفال": "نعم",
+  "تأجيل الانتهاء": "نعم",
+  "غسل سريع ١٥ دقيقة": "نعم"
+ },
+ "specs_short": ["٩ كجم", "١٤٠٠ لفة", "Digital Inverter", "بخار"],
+ "pros": [
+  "٩ كجم مناسبة لأسرة ٤–٥ أفراد مع غسيل أسبوعي وأغطية",
+  "سرعة عصر ١٤٠٠ لفة بتقلل وقت النشر والتجفيف",
+  "بخار Hygiene Steam مفيد مع حساسية أو أطفال",
+  "Drum Clean لتنظيف الحوض دوريًا — بيقلل الروائح مع الوقت"
+ ],
+ "cons": [
+  "الباب أسود على هيكل إينوك — التباين مسألة ذوق مش أداء",
+  "مفيش تسخين مسبق للمياه بمستويات متعددة مذكورة في المواصفات الرسمية",
+  "أبعاد العمق ٦٠ سم لازم تتقاس مع خرطوم التصريف قبل التركيب"
+ ],
+ "best_for": "أسرة ٤–٥ أفراد بتغسل بمعدل ٤–٥ مرات في الأسبوع، ومحتاجة بخار لملابس الأطفال أو الحساسية.",
+ "watch_out": "راجع نوع التوصيل الكهربائي والتأريض في دليل المستخدم، وسيب مسافة تهوية حوالين الجهاز زي ما الكتالوج بيطلب.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على سامسونج مصر",
+   "url": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww4000t-front-loading-hygiene-steam-digital-inverter-technology-drum-clean-9kg-platinum-silver-ww90t4040cx1as/",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": ["تحميل أمامي", "بخار", "Digital Inverter", "٩ كجم"],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "samsung-ww90t4040cx1as",
+ "image": "assets/img/products/samsung-ww90t4040cx1as.webp",
+ "image_w": 900,
+ "image_h": 600,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي سامسونج مصر",
+  "page": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww4000t-front-loading-hygiene-steam-digital-inverter-technology-drum-clean-9kg-platinum-silver-ww90t4040cx1as/",
+  "asset": "https://images.samsung.com/is/image/samsung/p6pim/eg/ww90t4040cx1as/gallery/eg-front-loading-washer-ww70t4020cheo-ww90t4040cx1as-551708912",
+  "checked": "2026-12-31"
+ }
+}
