@@ -524,3 +524,26 @@ html.js .reveal.in{animation:fadeUp .6s var(--ease-out) forwards}
   .toc ol{columns:2;column-gap:34px;column-rule:1px solid var(--line)}
   .toc ol li{break-inside:avoid;margin-bottom:6px}
 }
+
+/* ---------- admin dashboard ---------- */
+.admin-sec{margin:34px 0 8px;padding-top:22px;border-top:1px solid var(--line,#2a2a2a)}
+.admin-sec h2{margin:0 0 8px;font-size:22px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:12px}
+.stat{display:flex;flex-direction:column;gap:2px;padding:14px 16px;border:1px solid var(--line,#2a2a2a);border-radius:14px;background:var(--surface,#161616)}
+.stat__n{font-size:26px;font-weight:700;line-height:1}
+.stat__l{font-size:13px;opacity:.7}
+.table-scroll{overflow-x:auto;margin-top:12px;border:1px solid var(--line,#2a2a2a);border-radius:14px}
+.admin-table{width:100%;border-collapse:collapse;font-size:14px;min-width:720px}
+.admin-table th,.admin-table td{padding:10px 12px;text-align:right;vertical-align:top;border-bottom:1px solid var(--line,#2a2a2a)}
+.admin-table th{font-weight:600;background:rgba(255,255,255,.03);white-space:nowrap}
+.admin-table tr:last-child td{border-bottom:0}
+.cell-msg{max-width:420px;white-space:pre-wrap;word-break:break-word}
+.cell-actions{white-space:nowrap}
+.cell-actions .btn{margin:0 0 4px 4px}
+.btn--sm{padding:5px 10px;font-size:13px;border-radius:9px}
+.btn--danger{background:#7f1d1d;color:#fff;border-color:#7f1d1d}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;background:rgba(255,255,255,.08)}
+.pill--new{background:#1e3a8a33}
+.pill--read{background:#33415533}
+.pill--replied{background:#14532d55}
+.pill--spam{background:#7f1d1d55}

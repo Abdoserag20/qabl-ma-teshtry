@@ -140,3 +140,47 @@ def account():
   <p class="small muted mt-2">حذف الحساب نهائي وبيمسح بياناتك (بريد، مفضلة). مش ممكن الرجوع فيه.</p>
 </div></div>"""
     return _shell("account.html", "حسابي", "بيانات حسابك ومفضلتك.", body)
+
+
+def admin():
+    body = """<div class="wrap admin">
+  <h1>لوحة التحكم</h1>
+  <p class="lede">صفحة فريق الموقع: مراجعة رسائل الزوار، إدارة الأعضاء والصلاحيات، وإعلان الموقع. الصلاحيات متطبقة في قاعدة البيانات نفسها — أي حد يفتح الصفحة من غير حساب مشرف مش هيشوف ولا هيقدر يغيّر حاجة.</p>
+  <div class="box warn" data-admin-gate>
+    <h3>الدخول للمشرفين بس</h3>
+    <p data-gate-reason>سجّل الدخول بحساب مشرف.</p>
+    <div class="row mt-2"><a class="btn" href="login.html">تسجيل الدخول</a></div>
+  </div>
+  <div class="hidden" data-admin-app>
+    <section class="admin-sec">
+      <h2>نظرة سريعة</h2>
+      <div class="stats" data-admin-stats></div>
+    </section>
+    <section class="admin-sec">
+      <h2>رسائل الزوار</h2>
+      <p class="muted">بتوصل من فورم التواصل في الموقع. تقدر تعلّمها مقروءة أو تم الرد أو سبام، أو تحذفها.</p>
+      <div class="form-msg" data-inbox-msg role="status" aria-live="polite"></div>
+      <div class="table-scroll"><table class="admin-table">
+        <thead><tr><th>المرسل</th><th>النوع / التاريخ</th><th>الرسالة</th><th>الحالة</th><th>إجراءات</th></tr></thead>
+        <tbody data-msg-rows></tbody>
+      </table></div>
+    </section>
+    <section class="admin-sec">
+      <h2>الأعضاء</h2>
+      <p class="muted">تقدر تخلي عضو مشرف أو تشيله. مش مسموح تغيّر دورك بنفسك — عشان مايتقفلش باب الإدارة بالغلط.</p>
+      <div class="form-msg" data-users-msg role="status" aria-live="polite"></div>
+      <div class="table-scroll"><table class="admin-table">
+        <thead><tr><th>العضو</th><th>الدور</th><th>تاريخ التسجيل</th><th>إجراء</th></tr></thead>
+        <tbody data-user-rows></tbody>
+      </table></div>
+    </section>
+    <section class="admin-sec">
+      <h2>إعلان الموقع</h2>
+      <p class="muted">شريط إعلان يظهر أعلى الصفحات لما يبقى مفعّل. القيمة JSON: <code>{"enabled": true, "text": "..."}</code></p>
+      <textarea class="input" rows="5" data-announcement spellcheck="false"></textarea>
+      <div class="form-msg" data-settings-msg role="status" aria-live="polite"></div>
+      <button class="btn mt-2" type="button" data-save-announcement>حفظ الإعلان</button>
+    </section>
+  </div>
+</div>"""
+    return _shell("admin.html", "لوحة التحكم", "لوحة تحكم فريق قبل ما تشتري.", body, extra_scripts=("auth", "admin"))
