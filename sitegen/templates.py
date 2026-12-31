@@ -123,6 +123,10 @@ def head(title, desc, url, depth, jsonld=None, og_type="website", extra_head="",
     parts.append('<link rel="apple-touch-icon" href="%sassets/img/favicon.svg">' % root)
     parts.append('<link rel="preload" href="%sassets/fonts/plex-arabic-400.woff2" as="font" type="font/woff2" crossorigin>' % root)
     parts.append('<link rel="stylesheet" href="%sassets/css/site.css?v=%s">' % (root, _asset_ver("css/site.css")))
+    if C.ACCOUNTS_ENABLED:
+        import json as _json
+        parts.append('<script>window.QMT_SUPABASE=%s;</script>' % _json.dumps(
+            {"url": C.SUPABASE_URL, "anonKey": C.SUPABASE_ANON_KEY}, ensure_ascii=False))
     parts.append(theme_boot())
     parts.append(extra_head)
     parts.append(ld + "</head>\n<body>")

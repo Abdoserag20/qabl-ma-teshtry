@@ -12,7 +12,7 @@ def _shell(path, title, desc, body, extra_scripts=("auth",), noindex=True):
     ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": C.SITE_URL + "/" + path,
            "inLanguage": "ar"}]
     return path, head("%s | %s" % (title, C.BRAND), desc, path, 0, ld, noindex=noindex) + \
-        header(0, "", True) + _cfg_script() + body + footer(0) + scripts(0, extra_scripts)
+        header(0, "", True) + body + footer(0) + scripts(0, extra_scripts)
 
 def _warn():
     return ('<div class="box warn hidden" data-auth-warning><h3>نظام الحسابات لسه بيتفعّل</h3>'
