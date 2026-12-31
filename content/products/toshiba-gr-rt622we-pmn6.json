@@ -1,0 +1,61 @@
+{
+ "slug": "toshiba-gr-rt622we-pmn6",
+ "name": "ثلاجة توشيبا — ٤٥٠ لتر إنفرتر",
+ "brand": "Toshiba",
+ "model": "GR-RT622WE-PMN(06)",
+ "category": "refrigerators",
+ "order": 4,
+ "summary": "ثلاجة بابين ٤٥٠ لتر بموتور Origin Inverter وتبريد بتساقط الهواء، فلتر Pure BIO، تحكم في الرطوبة، وضمان كامل ١٠ سنوات، صنع في مصر.",
+ "specs": {
+  "السعة الصافية": "٤٥٠ لتر",
+  "اللون": "رمادي غامق",
+  "نوع الموتور": "Origin Inverter",
+  "نظام التبريد": "تبريد بتساقط الهواء",
+  "فلتر Pure BIO": "نعم",
+  "التحكم في الرطوبة": "نعم",
+  "منطقة تبريد": "نعم",
+  "درج خضار كبير": "نعم",
+  "رفوف زجاج آمن": "نعم",
+  "صانع مكعبات ثلج منفصل": "نعم",
+  "درج مستحضرات تجميل": "نعم",
+  "فئة المناخ": "استوائي",
+  "بلد المنشأ": "صنع في مصر",
+  "الأبعاد (عرض × عمق × ارتفاع)": "٧٠٠ × ٦٩١ × ١٨٨٠ مم",
+  "الوزن الصافي": "٧٢ كجم",
+  "الضمان الكامل": "١٠ سنوات"
+ },
+ "specs_short": ["٤٥٠ لتر", "إنفرتر", "Pure BIO", "صنع في مصر"],
+ "pros": [
+  "٤٥٠ لتر بسعة أكبر من موديل ٤١١ بنفس عرض ٧٠ سم تقريبًا",
+  "موتور Origin Inverter وضمان كامل ١٠ سنوات",
+  "فلتر Pure BIO وتحكم في الرطوبة لتمديد عمر الخضار",
+  "فئة مناخ استوائي مناسبة لجو مصر"
+ ],
+ "cons": [
+  "الارتفاع ١٨٨٠ مم — أعلى من المتوسط، قيس المكان وفتحة الباب",
+  "العمق ٦٩١ مم مع الأبعاد الكلية لازم يتقاس مع مسافة التهوية",
+  "مفيش تحكم إلكتروني في الحرارة مذكور في المواصفات"
+ ],
+ "best_for": "أسرة ٥–٧ أفراد أو تخزين أسبوعي كبير، بمكان ارتفاعه ٢ متر تقريبًا.",
+ "watch_out": "سيب مسافة تهوية حوالين الجهاز، وتأكد من عرض المدخل قبل الشراء — الثلاجة بتيجي بعرض الصندوق ٧٥٥ مم.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على توشيبا لايف ستايل مصر",
+   "url": "https://www.toshiba-lifestyle.com/eg/all-refrigerators/refrigerators/toshiba-450-liter-refrigerator-with-inverter-compressor-gr-rt622we-pmn6",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": ["نوفروست", "إنفرتر", "٤٥٠ لتر", "صنع في مصر"],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "toshiba-gr-rt622we-pmn6",
+ "image": "assets/img/products/toshiba-gr-rt622we-pmn6.webp",
+ "image_w": 900,
+ "image_h": 900,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي توشيبا لايف ستايل مصر",
+  "page": "https://www.toshiba-lifestyle.com/eg/all-refrigerators/refrigerators/toshiba-450-liter-refrigerator-with-inverter-compressor-gr-rt622we-pmn6",
+  "asset": "https://web-res.midea.com/content/dam/toshiba-aem/eg/eg-new-assets/all-refrigerators/gr-rt622we-pmn(06)/A-GR-RT622WE-PMN-06-Front-pc-v1.png/jcr:content/renditions/A-GR-RT622WE-PMN-06-Front-pc-v1.webp",
+  "checked": "2026-12-31"
+ }
+}
