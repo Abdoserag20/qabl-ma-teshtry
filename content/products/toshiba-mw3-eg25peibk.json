@@ -1,0 +1,58 @@
+{
+ "slug": "toshiba-mw3-eg25peibk",
+ "name": "ميكروويف توشيبا إنفرتر — ٢٥ لتر",
+ "brand": "Toshiba",
+ "model": "MW3-EG25PEIBK",
+ "category": "microwaves",
+ "order": 2,
+ "summary": "ميكروويف ٢٥ لتر بقدرة ٩٠٠ واط، تقنية Origin Inverter، ٧ برامج، تحكم ديجيتال، وتجويف سهل التنظيف.",
+ "specs": {
+  "السعة الصافية": "٢٥ لتر",
+  "القدرة": "٩٠٠ واط",
+  "تقنية التشغيل": "Origin Inverter",
+  "عدد البرامج": "٧",
+  "نوع التحكم": "ديجيتال",
+  "فك التجميد": "نعم",
+  "طلاء سهل التنظيف": "نعم",
+  "اللون": "أسود مرايا",
+  "الأبعاد (عرض × عمق × ارتفاع)": "٢٨٠ × ٣٧٨ × ٤٧٢ مم",
+  "الوزن الصافي": "٩ كجم",
+  "بلد المنشأ": "الصين",
+  "الضمان الكامل": "سنتان",
+  "ضمان الماجنترون": "١٠ سنوات"
+ },
+ "specs_short": ["٢٥ لتر", "٩٠٠ واط", "إنفرتر", "٧ برامج"],
+ "pros": [
+  "إنفرتر: تسخين أكتر ثباتًا واستهلاك أقل من الميكروويف التقليدي",
+  "٢٥ لتر حجم مناسب لأسرة ٣–٥ أفراد",
+  "ضمان ١٠ سنوات على الماجنترون وسنتان شامل",
+  "طلاء سهل التنظيف و٧ برامج جاهزة"
+ ],
+ "cons": [
+  "مفيش شواية في الموديل ده",
+  "بلد المنشأ الصين — بعض الناس بتفضّل تجميع محلي لأسباب خدمة ما بعد البيع",
+  "السعة ٢٥ لتر أقل من موديلات ٣٢ لتر لو محتاج أطباق كبيرة"
+ ],
+ "best_for": "تسخين يومي وإذابة سريعة لأسرة متوسطة، من غير الحاجة لوظيفة الشواية.",
+ "watch_out": "سيب مسافة تهوية حوالين الجهاز زي الكتالوج، ومتحطش معادن أو فويل في وضع الميكروويف.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على توشيبا لايف ستايل مصر",
+   "url": "https://www.toshiba-lifestyle.com/eg/small-appliances/microwave/toshiba-microwave-25-liter-900-watt-inverter-grill-black-mw3-eg25peibk",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": ["ميكروويف", "٢٥ لتر", "إنفرتر"],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "toshiba-mw3-eg25peibk",
+ "image": "assets/img/products/toshiba-mw3-eg25peibk.webp",
+ "image_w": 900,
+ "image_h": 900,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي توشيبا لايف ستايل مصر",
+  "page": "https://www.toshiba-lifestyle.com/eg/small-appliances/microwave/toshiba-microwave-25-liter-900-watt-inverter-grill-black-mw3-eg25peibk",
+  "asset": "https://web-res.midea.com/content/dam/toshiba-aem/eg/eg-new-assets/small-appliances/microwave/mw3-eg25pei(bk)/product-images/A-MW3-EG25PEI-BK-front.png",
+  "checked": "2026-12-31"
+ }
+}
