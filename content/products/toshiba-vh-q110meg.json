@@ -1,0 +1,52 @@
+{
+ "slug": "toshiba-vh-q110meg",
+ "name": "غسالة توشيبا نصف أوتوماتيك — ١٠ كجم",
+ "brand": "Toshiba",
+ "model": "VH-Q110MEG",
+ "category": "washing-machines",
+ "order": 7,
+ "summary": "غسالة حوضين (نصف أوتوماتيك) سعة ١٠ كجم، لون أبيض، ضمان شامل ٦ سنوات، صنع في مصر.",
+ "specs": {
+  "السعة": "١٠ كجم",
+  "النوع": "حوضين (نصف أوتوماتيك)",
+  "اللون": "أبيض",
+  "الضمان": "٦ سنوات ضمان شامل",
+  "الأبعاد (عرض × عمق × ارتفاع)": "٨٢٧ × ٤٨٥ × ٩٦٥ مم",
+  "الوزن الصافي": "٢٦ كجم",
+  "بلد المنشأ": "صنع في مصر"
+ },
+ "specs_short": ["١٠ كجم", "حوضين", "ضمان ٦ سنوات"],
+ "pros": [
+  "١٠ كجم بسعر أقل من الأوتوماتيك في الغالب",
+  "حوضين: غسل وشطف/عصر منفصلين — تحكم يدوي أكتر في الماء والوقت",
+  "ضمان شامل ٦ سنوات",
+  "صنع في مصر — قطع الغيار والخدمة أسهل عادةً"
+ ],
+ "cons": [
+  "نصف أوتوماتيك: محتاج نقل الغسيل بين الحوضين يدويًا",
+  "الأبعاد ٨٢٧ × ٤٨٥ مم — أعرض من الأوتوماتيك، قيس المكان",
+  "مفيش برامج أوتوماتيك ولا واي فاي"
+ ],
+ "best_for": "أسرة كبيرة بميزانية محدودة، أو مكان فيه مساحة عرض ٨٥ سم تقريبًا، ومحتاجة غسيل كميات كبيرة.",
+ "watch_out": "راجع تعليمات التركيب والتأريض، ومتحمّلش الحوض أكتر من السعة المكتوبة.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على توشيبا لايف ستايل مصر",
+   "url": "https://www.toshiba-lifestyle.com/eg/laundry/twin-tub/toshiba-twin-tub-washing-machinee-vh-q110meg",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": ["نصف أوتوماتيك", "حوضين", "١٠ كجم", "صنع في مصر"],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "toshiba-vh-q110meg",
+ "image": "assets/img/products/toshiba-vh-q110meg.webp",
+ "image_w": 900,
+ "image_h": 900,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي توشيبا لايف ستايل مصر",
+  "page": "https://www.toshiba-lifestyle.com/eg/laundry/twin-tub/toshiba-twin-tub-washing-machinee-vh-q110meg",
+  "asset": "https://web-res.midea.com/content/dam/toshiba-aem/eg/eg-new-assets/laundry/twin-tup/vh-q110meg/A-VH-Q110MEG-SIDE-V1.jpg/jcr:content/renditions/A-VH-Q110MEG-SIDE-V1.webp",
+  "checked": "2026-12-31"
+ }
+}
