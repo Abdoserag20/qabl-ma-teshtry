@@ -23,7 +23,7 @@ def lab_index():
     <a class="sec-card" href="lab/electricity.html"><span class="sec-card__n">٠١</span><h3>حاسبة استهلاك الكهرباء</h3><p>قدرة الجهاز × ساعات التشغيل = استهلاك شهري وسنوي، والتكلفة بسعر الكيلوواط من فاتورتك.</p></a>
     <a class="sec-card" href="lab/air-conditioner.html"><span class="sec-card__n">٠٢</span><h3>حاسبة قدرة التكييف</h3><p>BTU المناسب للمساحة والظروف (شمس، الدور، عدد الأفراد) بجدول جهاز حماية المستهلك.</p></a>
     <a class="sec-card" href="lab/running-cost.html"><span class="sec-card__n">٠٣</span><h3>تكلفة التشغيل طويلة المدى</h3><p>قارن جهازين على ٥ سنين: كهرباء بسعر فاتورتك + صيانة بتكتبها إنت.</p></a>
-    <div class="sec-card sec-card--soon"><span class="sec-card__n">٠٤</span><h3>أي جهاز يناسبك؟</h3><p>أسئلة قصيرة عن استخدامك، والنتيجة فئة مواصفات تناسبك — مش ماركة.</p><span class="soon">قيد الإنشاء</span></div>
+    <a class="sec-card" href="lab/unit-price.html"><span class="sec-card__n">٠٤</span><h3>حاسبة سعر الوحدة</h3><p>عبوة كبيرة ولا صغيرة؟ قارن سعر الكيلو أو اللتر أو القطعة بين اختيارين وتعرف الأوفر فعلًا.</p></a>
   </div>
   <p class="hint mt-4">كل الأدوات بتشتغل جوه المتصفح: مفيش بيانات بتتبعت لأي مكان، ومفيش كوكيز.</p>
 </div></section>"""
@@ -181,4 +181,50 @@ def running_cost():
           crumb_ld([("../index.html", "الرئيسية"), ("../lab.html", "المختبر"), ("", "تكلفة التشغيل")])]
     return _shell("lab/running-cost.html", "حاسبة تكلفة التشغيل طويلة المدى (كهرباء + صيانة) | %s" % C.BRAND,
                   "قارن تكلفة تشغيل جهازين على ٥ سنين: كهرباء بسعر فاتورتك + صيانة بتكتبها إنت — بدون أسعار مفترضة.",
+                  body, ld)
+
+def unit_price():
+    body = """<section class="section section--tight"><div class="wrap">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a> <span>/</span> <a href="../lab.html">المختبر</a> <span>/</span> <span>سعر الوحدة</span></nav>
+  <span class="eyebrow">أداة ٠٤</span>
+  <h1>حاسبة سعر الوحدة</h1>
+  <p class="lede">عبوة كبيرة بسعر أعلى مش معناها إنها أغلى. اكتب السعر والكمية للاختيارين، والحاسبة تطلعلك سعر الكيلو أو اللتر أو القطعة، وتقولك الأوفر بنسبة كام.</p>
+  <div class="calc" data-tool="unit">
+    <div class="calc-grid">
+      <label class="field"><span>وحدة القياس</span><select class="input" data-unit><option value="كجم">كجم</option><option value="لتر">لتر</option><option value="قطعة">قطعة</option><option value="غسلة">غسلة</option><option value="متر">متر</option><option value="١٠٠ جرام">١٠٠ جرام</option></select></label>
+    </div>
+    <div class="calc-grid">
+      <label class="field"><span>الاختيار الأول — اسم (اختياري)</span><input class="input" type="text" data-a-name placeholder="مثال: عبوة ٥ كيلو" maxlength="30"></label>
+      <label class="field"><span>السعر (جنيه)</span><input class="input" type="number" inputmode="decimal" data-a-price min="0" step="0.01" placeholder="مثال: 120"></label>
+      <label class="field"><span>الكمية (بالوحدة)</span><input class="input" type="number" inputmode="decimal" data-a-qty min="0" step="0.01" placeholder="مثال: 5"></label>
+    </div>
+    <div class="calc-grid">
+      <label class="field"><span>الاختيار التاني — اسم (اختياري)</span><input class="input" type="text" data-b-name placeholder="مثال: عبوة ١ كيلو" maxlength="30"></label>
+      <label class="field"><span>السعر (جنيه)</span><input class="input" type="number" inputmode="decimal" data-b-price min="0" step="0.01" placeholder="مثال: 30"></label>
+      <label class="field"><span>الكمية (بالوحدة)</span><input class="input" type="number" inputmode="decimal" data-b-qty min="0" step="0.01" placeholder="مثال: 1"></label>
+    </div>
+    <div class="out" data-out></div>
+    <div class="row mt-3" style="gap:10px;flex-wrap:wrap"><button class="btn btn--ghost btn--sm" type="button" data-share>شارك النتيجة برابط</button></div>
+    <div class="form-msg" data-share-msg role="status" aria-live="polite"></div>
+  </div>
+  <div class="prose mt-4">
+    <h2>طريقة الحساب</h2>
+    <p>سعر الوحدة = السعر ÷ الكمية. الاختيار الأوفر هو اللي سعر وحدته أقل. نسبة الفرق = (الأغلى − الأوفر) ÷ الأغلى × ١٠٠، يعني كام في المية بتوفر لو اخترت الأوفر.</p>
+    <h2>الافتراضات والحدود</h2>
+    <ul>
+      <li>الحساب بيفترض إن الاختيارين <b>نفس المنتج أو نفس الجودة</b> ونفس الوحدة. مقارنة كيلو أرز بكيلو أرز مفيدة؛ كيلو أرز بكيلو مكرونة مش مقارنة.</li>
+      <li>راجع الوزن الصافي (net) مش الوزن بالقشرة أو بالعبوة، خصوصًا في المنظفات والمواد السائلة.</li>
+      <li>الحاسبة مش بتحسب الشحن ولا التوصيل ولا العروض المرتبطة بحد أدنى للشراء. لو في شحن، ضيفه على السعر قبل ما تكتبه.</li>
+      <li>الكمية الكبيرة بتوفر في سعر الوحدة، بس بتكلف فلوس أكتر مرة واحدة وممكن تبوظ قبل ما تخلص — وازن بين الاتنين.</li>
+    </ul>
+    <h2>الخصوصية</h2>
+    <p>الحساب كله جوه متصفحك. لو شاركت الرابط، الأرقام بتكون في الرابط نفسه بس.</p>
+  </div>
+</div></section>"""
+    ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة سعر الوحدة",
+           "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "ar",
+           "url": C.SITE_URL + "/lab/unit-price.html", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}},
+          crumb_ld([("../index.html", "الرئيسية"), ("../lab.html", "المختبر"), ("", "سعر الوحدة")])]
+    return _shell("lab/unit-price.html", "حاسبة سعر الوحدة — عبوة كبيرة ولا صغيرة؟ | %s" % C.BRAND,
+                  "قارن سعر الكيلو أو اللتر أو القطعة بين اختيارين وتعرف الأوفر ونسبة الفرق — حساب جوه المتصفح بدون أسعار مفترضة.",
                   body, ld)

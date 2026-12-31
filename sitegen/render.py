@@ -392,7 +392,7 @@ def render_home(pages, products):
     <a class="sec-card" href="products.html"><span class="sec-card__n">٠١</span><h3>اكتشف المنتجات</h3><p>موديلات حقيقية بمواصفاتها ومصدرها وتاريخ التحقق، بفلترة بالفئة والماركة والمواصفة.</p></a>
     <a class="sec-card" href="radar.html"><span class="sec-card__n">٠٢</span><h3>رادار السوق</h3><p>الأكثر مشاهدة والأكثر بحثًا داخل الموقع بأرقام حقيقية، وقوائم المبيعات لما يبقى ليها مصدر متجر.</p></a>
     <a class="sec-card" href="compare.html"><span class="sec-card__n">٠٣</span><h3>المقارنات والأدلة</h3><p>قارن منتجين لثلاثة جنب بعض، واقرأ دليل الفئة قبل ما تختار.</p></a>
-    <a class="sec-card" href="lab.html"><span class="sec-card__n">٠٤</span><h3>مختبر قبل ما تشتري</h3><p>حاسبات وقرارات تفاعلية: استهلاك الكهرباء والتكلفة، وقدرة التكييف، والاختيار حسب احتياجك.</p></a>
+    <a class="sec-card" href="lab.html"><span class="sec-card__n">٠٤</span><h3>مختبر قبل ما تشتري</h3><p>٤ حاسبات تفاعلية: استهلاك الكهرباء، قدرة التكييف، تكلفة التشغيل على ٥ سنين، وسعر الوحدة بين عبوة كبيرة وصغيرة.</p></a>
     <a class="sec-card" href="appliance-buying-mistakes.html"><span class="sec-card__n">٠٥</span><h3>نصائح وقرارات</h3><p>أخطاء المشترين، الموسمية، وقرارات حسب الحالة — قبل ما تدفع.</p></a>
   </div>
 </div></section>

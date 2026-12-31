@@ -201,4 +201,66 @@
     renderRc();
   }
 
+  /* ---------- unit price comparison ---------- */
+  var un = $("[data-tool=unit]");
+  if (un) {
+    var uout = $("[data-out]", un), umsg = $("[data-share-msg]", un);
+    function uRead() {
+      var g = function (k) { var f = $("[data-" + k + "]", un); return f ? f.value : ""; };
+      return {
+        unit: ($("[data-unit]", un) || {}).value || "كجم",
+        aName: g("a-name") || "الاختيار الأول", bName: g("b-name") || "الاختيار التاني",
+        aPrice: num(g("a-price")), aQty: num(g("a-qty")),
+        bPrice: num(g("b-price")), bQty: num(g("b-qty"))
+      };
+    }
+    function uCalc(v) {
+      if (!(v.aPrice > 0) || !(v.aQty > 0) || !(v.bPrice > 0) || !(v.bQty > 0)) return null;
+      var ua = v.aPrice / v.aQty, ub = v.bPrice / v.bQty;
+      var cheap = ua < ub ? "a" : (ub < ua ? "b" : "same");
+      var hi = Math.max(ua, ub), diff = hi > 0 ? (Math.abs(ua - ub) / hi) * 100 : 0;
+      return { ua: ua, ub: ub, cheap: cheap, diff: diff };
+    }
+    function uRender() {
+      var v = uRead(), r = uCalc(v);
+      if (!r) { uout.innerHTML = '<span class="muted">اكتب السعر والكمية للاختيارين عشان تطلع المقارنة.</span>'; return; }
+      var html = '<div class="lab-out">' +
+        '<div><span class="lab-k">' + esc(v.aName) + ' — سعر ال' + esc(v.unit) + '</span><b>' + fmt(r.ua, 2) + ' جنيه</b></div>' +
+        '<div><span class="lab-k">' + esc(v.bName) + ' — سعر ال' + esc(v.unit) + '</span><b>' + fmt(r.ub, 2) + ' جنيه</b></div>';
+      if (r.cheap === "same") {
+        html += '<div><span class="lab-k">النتيجة</span><b>نفس سعر الوحدة بالظبط</b></div>';
+      } else {
+        var win = r.cheap === "a" ? v.aName : v.bName;
+        html += '<div><span class="lab-k">الأوفر لكل ' + esc(v.unit) + '</span><b>' + esc(win) + '</b></div>' +
+                '<div><span class="lab-k">فرق السعر في الوحدة</span><b>' + fmt(r.diff, 1) + '%</b></div>';
+      }
+      html += "</div>";
+      html += '<p class="hint">المقارنة بتفترض نفس المنتج ونفس الجودة ونفس الوزن الصافي. الشحن والتوصيل مش محسوبين — ضيفهم على السعر قبل الحساب.</p>';
+      uout.innerHTML = html;
+    }
+    un.addEventListener("input", uRender);
+    un.addEventListener("change", uRender);
+    var ushare = $("[data-share]", un);
+    if (ushare) ushare.addEventListener("click", function () {
+      var v = uRead(), q = new URLSearchParams();
+      q.set("unit", v.unit);
+      if (isFinite(v.aPrice)) q.set("a-price", v.aPrice); if (isFinite(v.aQty)) q.set("a-qty", v.aQty);
+      if (isFinite(v.bPrice)) q.set("b-price", v.bPrice); if (isFinite(v.bQty)) q.set("b-qty", v.bQty);
+      q.set("a-name", v.aName); q.set("b-name", v.bName);
+      var url = location.origin + location.pathname + "?" + q.toString();
+      var done = function () { umsg.textContent = "اتنسخ الرابط — شاركه مع أي حد."; umsg.className = "form-msg show ok"; };
+      if (navigator.share) { navigator.share({ title: "حاسبة سعر الوحدة", url: url }).then(done).catch(function () {}); }
+      else if (navigator.clipboard) { navigator.clipboard.writeText(url).then(done).catch(function () { umsg.textContent = url; }); }
+      else { umsg.textContent = url; }
+      if (window.qmtTrack) window.qmtTrack("tool", { tool: "unit-price" });
+    });
+    (function () {
+      var q = new URLSearchParams(location.search);
+      ["unit", "a-price", "a-qty", "b-price", "b-qty", "a-name", "b-name"].forEach(function (k) {
+        var f = $("[data-" + k + "]", un); if (f && q.get(k)) f.value = q.get(k);
+      });
+    })();
+    uRender();
+  }
+
 })();

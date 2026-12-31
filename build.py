@@ -59,10 +59,10 @@ def main():
     for path, doc in [R.render_home(pages, products), R.render_products_index(products),
                       R.render_guides(pages), R.render_search(), R.render_compare(products),
                       R.render_favorites(products), R.render_404()] + \
-                     ([A.signup(), A.login(), A.forgot(), A.reset(), A.confirm(), A.account(), A.admin()] if C.ACCOUNTS_ENABLED else []) + [R.render_radar(products, pages), L.lab_index(), L.electricity(), L.air_conditioner(), L.running_cost()]:
+                     ([A.signup(), A.login(), A.forgot(), A.reset(), A.confirm(), A.account(), A.admin()] if C.ACCOUNTS_ENABLED else []) + [R.render_radar(products, pages), L.lab_index(), L.electricity(), L.air_conditioner(), L.running_cost(), L.unit_price()]:
         write(path, doc)
         written.append(path)
-        if path in ("index.html", "products.html", "guides.html", "radar.html", "lab.html", "lab/electricity.html", "lab/air-conditioner.html", "lab/running-cost.html"):
+        if path in ("index.html", "products.html", "guides.html", "radar.html", "lab.html", "lab/electricity.html", "lab/air-conditioner.html", "lab/running-cost.html", "lab/unit-price.html"):
             urls.append((path, TODAY))
 
     # ---- ready-made comparison pages (same-category pairs from real product data) ----
