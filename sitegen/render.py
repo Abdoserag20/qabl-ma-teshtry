@@ -132,6 +132,15 @@ def render_article(meta, pages, products):
         ld.append({"@context": "https://schema.org", "@type": "FAQPage",
                    "mainEntity": [{"@type": "Question", "name": q["q"],
                                    "acceptedAnswer": {"@type": "Answer", "text": q["a"]}} for q in meta["faq"]]})
+    decision_html = ""
+    if meta.get("decision"):
+        try:
+            items = json.loads(meta["decision"]) if isinstance(meta["decision"], str) else meta["decision"]
+        except Exception:
+            items = []
+        if items:
+            decision_html = ('<div class="box accent decision"><h2 style="font-size:var(--fs-md);margin:0 0 10px">الخلاصة في %d سطور</h2><ul class="clean">%s</ul></div>'
+                             % (len(items), "".join("<li>%s</li>" % e(x) for x in items)))
     toc_html = ""
     if len(toc) >= 3:
         toc_html = '<nav class="toc" aria-label="محتويات الدليل"><b>محتويات الدليل</b><ol>%s</ol></nav>' % \
@@ -140,6 +149,16 @@ def render_article(meta, pages, products):
     if meta.get("faq"):
         faq_html = '<div class="box faq" id="faq"><h2>أسئلة شائعة</h2>%s</div>' % \
             "".join('<h3>%s</h3><p>%s</p>' % (e(q["q"]), e(q["a"])) for q in meta["faq"])
+    prevnext = ""
+    same_cat = [x for x in pages if x["type"] != "page" and x.get("category") == cat_slug]
+    idx = [i for i, x in enumerate(same_cat) if x["slug"] == slug]
+    if idx and len(same_cat) > 1:
+        i = idx[0]
+        nxt = same_cat[(i + 1) % len(same_cat)]
+        prv = same_cat[i - 1]
+        prevnext = ('<nav class="prevnext" aria-label="تنقل بين الأدلة"><a class="card" href="%s"><span class="small muted">الدليل السابق</span><b>%s</b></a>'
+                    '<a class="card" href="%s"><span class="small muted">الدليل التالي</span><b>%s</b></a></nav>'
+                    % (K.url(prv), e(prv["title"]), K.url(nxt), e(nxt["title"])))
     rel_html = ""
     if related:
         rel_html = '<section class="section section--tight"><div class="section-head"><div><span class="eyebrow">كمل قراية</span><h2>أدلة ذات صلة</h2></div></div><div class="grid grid-2">%s</div></section>' % \
@@ -173,6 +192,7 @@ def render_article(meta, pages, products):
 </article>
 <div class="wrap article-layout section section--tight">
   <div>
+    {decision_html}
     {toc_html}
     <div class="prose">{body}</div>
     {faq_html}

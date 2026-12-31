@@ -506,3 +506,21 @@ html.js .reveal.in{animation:fadeUp .6s var(--ease-out) forwards}
 @font-face{font-family:"IBM Plex Sans Arabic";font-style:normal;font-weight:700;font-display:swap;
   src:url("../fonts/plex-arabic-700.woff2") format("woff2");
   unicode-range:U+0600-06FF,U+0750-077F,U+0870-088E,U+0890-0891,U+0898-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+0000-00FF,U+2000-206F,U+20AA,U+20AC,U+2122,U+2190-2193,U+2212,U+2215}
+
+/* ---------- 18. Article extras ---------- */
+.decision{border-color:rgba(55,230,234,.34);background:linear-gradient(165deg,rgba(55,230,234,.10),rgba(139,123,255,.06));margin-top:0}
+.decision ul.clean{list-style:none;margin:0;padding:0}
+.decision ul.clean li{position:relative;padding-inline-start:26px;margin-bottom:8px;color:var(--ink);font-size:15.5px;line-height:1.75}
+.decision ul.clean li::before{content:"";position:absolute;inset-inline-start:0;top:9px;width:14px;height:14px;border-radius:50%;
+  background:radial-gradient(circle,var(--accent) 42%,transparent 46%);box-shadow:0 0 0 1px rgba(55,230,234,.35)}
+.prevnext{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0}
+.prevnext .card{padding:14px 16px;display:flex;flex-direction:column;gap:4px;text-decoration:none}
+.prevnext .card b{font-size:14.5px;color:var(--ink);line-height:1.5;font-weight:600}
+.prevnext a:hover{color:inherit}
+@media (max-width:640px){.prevnext{grid-template-columns:1fr}}
+
+/* TOC: two columns on wide screens so long lists don't leave dead space */
+@media (min-width:760px){
+  .toc ol{columns:2;column-gap:34px;column-rule:1px solid var(--line)}
+  .toc ol li{break-inside:avoid;margin-bottom:6px}
+}
