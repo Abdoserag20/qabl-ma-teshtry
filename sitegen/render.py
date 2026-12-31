@@ -11,6 +11,35 @@ ORG = {"@type": "Organization", "name": C.BRAND, "url": C.SITE_URL + "/",
 # so advertising it as a sitelinks searchbox would point Google at a blocked URL.
 WEBSITE = {"@type": "WebSite", "name": C.BRAND, "url": C.SITE_URL + "/", "inLanguage": "ar"}
 
+def _affiliate():
+    import os
+    path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "affiliate.json")
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except Exception:
+        return {"tag": "", "items": {}}
+
+
+AFF = _affiliate()
+
+
+def aff_button(slug):
+    """Store button for a product page. Renders only when the product has a verified ASIN
+    AND a store tag exists — no dead buttons, no untagged links."""
+    item = (AFF.get("items") or {}).get(slug)
+    tag = (AFF.get("tag") or "").strip()
+    if not item or not item.get("asin") or not tag:
+        return ""
+    url = "https://www.amazon.eg/dp/%s?tag=%s" % (item["asin"], tag)
+    return ('<div class="buy-row"><a class="btn btn--primary" href="%s" target="_blank" '
+            'rel="sponsored nofollow noopener" data-aff="%s" data-aff-slot="product" data-aff-page="%s">'
+            'شوف السعر على أمازون</a>'
+            '<p class="small muted mt-2">رابط تابع: لو اشتريت من خلاله ممكن ناخد عمولة من المتجر '
+            'بدون أي زيادة في سعرك. السعر النهائي عند المتجر.</p></div>'
+            % (url, item["asin"], slug))
+
+
 def crumbs(items, depth):
     root = "../" * depth
     out = []
@@ -520,6 +549,7 @@ def amazon_url(p):
 
 def render_product(p, products, pages):
     depth = 1
+    buy = aff_button(p["slug"])
     cmp_links = ""
     peers = [q for q in products if q.get("category") == p.get("category") and q["slug"] != p["slug"]]
     if peers:
@@ -604,7 +634,7 @@ def render_product(p, products, pages):
     </div>
     <div class="box"><h3>لمين يناسب؟</h3><p>{e(p.get('best_for',''))}</p>
       <h3 class="mt-2">إيه اللي تتأكد منه قبل الشراء؟</h3><p>{e(p.get('watch_out',''))}</p>
-      {cmp_links}</div>
+      {buy}{cmp_links}</div>
     <div class="box"><h3>المصادر وتاريخ التحقق</h3><ul>{sources or '<li>لسه مفيش مصدر مسجل لهذا المنتج.</li>'}</ul>
       <p class="small muted">لو لقيت رقم مختلف على صفحة المصنّع أو أمازون، الصفحة اللي عليها المصدر هي المرجع.</p></div>
   </div>

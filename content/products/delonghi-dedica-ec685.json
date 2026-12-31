@@ -10,10 +10,11 @@
   "نوع الماكينة": "إسبريسو يدوية (يدوي بالفلتر المكبوس)",
   "ضغط المضخة": "١٥ بار",
   "سعة خزان المياه": "١.١ لتر",
-  "القدرة": "١٣٠٠ واط",
+  "القدرة": "١٤٥٠ واط",
   "التردد": "٥٠/٦٠ هرتز",
   "أقصى ارتفاع للكوب": "١٢٠ مم",
-  "تقنية التسخين": "Thermoblock"
+  "تقنية التسخين": "Thermoblock",
+  "الجهد": "٢٢٠–٢٤٠ فولت"
  },
  "specs_short": [
   "١٥ بار",
@@ -43,6 +44,11 @@
   {
    "label": "صورة المنتج — الموقع الرسمي De'Longhi (Dedica EC685.BK)",
    "url": "https://www.delonghi.com/en-eg/p/dedica-manual-espresso-makers-dedica-style-manual-coffee-maker-ec685.bk/EC685.BK.html",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "المواصفات التقنية — الموقع الرسمي De'Longhi (EC685.BK)",
+   "url": "https://www.delonghi.com/en-gb/p/dedica-manual-espresso-makers-dedica-style-manual-coffee-maker-ec685.bk/EC685.BK+EX%3A4.html",
    "checked": "2026-12-31"
   }
  ],

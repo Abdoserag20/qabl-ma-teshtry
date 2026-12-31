@@ -1,0 +1,30 @@
+{
+ "tag": "",
+ "note": "tag فاضي لحد ما يوصل Store ID من صاحب المشروع. ممنوع تشغيل زرار من غير ASIN متحقق.",
+ "items": {
+  "samsung-ww90cgc0edabas": {
+   "asin": "B0CTYBSWY4",
+   "checked": "2026-12-31"
+  },
+  "samsung-ww90t4040cx1as": {
+   "asin": "B09VGXHP6K",
+   "checked": "2026-12-31"
+  },
+  "lg-s4-q12ja3ae": {
+   "asin": "B08Y8YTQGP",
+   "checked": "2026-12-31"
+  },
+  "samsung-mg32j5133am": {
+   "asin": "B08Z75HHVY",
+   "checked": "2026-12-31"
+  },
+  "delonghi-dedica-ec685": {
+   "asin": "B0BFM9FP4N",
+   "checked": "2026-12-31"
+  },
+  "ariston-rubis-pro-50": {
+   "asin": "B0DWT49H2Z",
+   "checked": "2026-12-31"
+  }
+ }
+}

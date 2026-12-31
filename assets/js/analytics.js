@@ -62,4 +62,14 @@
     q = q.trim().slice(0, 60);
     if (q) window.qmtTrack("search", { meta: { q: q } });
   }, true);
+
+  // affiliate clicks: which page, which ASIN, which slot — no personal data
+  document.addEventListener("click", function (ev) {
+    var el = ev.target && ev.target.closest ? ev.target.closest("[data-aff]") : null;
+    if (!el) return;
+    send("affiliate_click", { asin: (el.getAttribute("data-aff") || "").slice(0, 20),
+                              slot: (el.getAttribute("data-aff-slot") || "").slice(0, 20),
+                              page: (el.getAttribute("data-aff-page") || "").slice(0, 120),
+                              meta: {} });
+  }, true);
 })();
