@@ -499,6 +499,14 @@ def amazon_url(p):
 
 def render_product(p, products, pages):
     depth = 1
+    cmp_links = ""
+    peers = [q for q in products if q.get("category") == p.get("category") and q["slug"] != p["slug"]]
+    if peers:
+        links = []
+        for q in peers:
+            a, b = (p, q) if p.get("order", 99) <= q.get("order", 99) else (q, p)
+            links.append('<a class="btn btn--ghost btn--sm" href="../%s">قارن مع %s</a>' % (e(compare_slug(a, b)), e(q["name"])))
+        cmp_links = '<h3 class="mt-3">قارن قبل ما تقرر</h3><div class="row" style="gap:8px;flex-wrap:wrap">%s</div>' % "".join(links)
     root = "../"
     path = K.product_url(p)
     name = p["name"]
@@ -558,7 +566,8 @@ def render_product(p, products, pages):
       <div class="box warn"><h3>خد بالك من</h3><ul>{cons or '<li>لسه بتتجمع من المراجعات الحقيقية.</li>'}</ul></div>
     </div>
     <div class="box"><h3>لمين يناسب؟</h3><p>{e(p.get('best_for',''))}</p>
-      <h3 class="mt-2">إيه اللي تتأكد منه قبل الشراء؟</h3><p>{e(p.get('watch_out',''))}</p></div>
+      <h3 class="mt-2">إيه اللي تتأكد منه قبل الشراء؟</h3><p>{e(p.get('watch_out',''))}</p>
+      {cmp_links}</div>
     <div class="box"><h3>المصادر وتاريخ التحقق</h3><ul>{sources or '<li>لسه مفيش مصدر مسجل لهذا المنتج.</li>'}</ul>
       <p class="small muted">لو لقيت رقم مختلف على صفحة المصنّع أو أمازون، الصفحة اللي عليها المصدر هي المرجع.</p></div>
   </div>
