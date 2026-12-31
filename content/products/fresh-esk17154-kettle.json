@@ -1,0 +1,47 @@
+{
+ "slug": "fresh-esk17154-kettle",
+ "name": "غلاية فريش ستانلس — ١.٧ لتر",
+ "brand": "Fresh",
+ "model": "ESK17154 (500011511)",
+ "category": "kitchen-appliances",
+ "order": 3,
+ "summary": "غلاية مياه ١.٧ لتر بجسم ستانلس ستيل، من فريش.",
+ "specs": {
+  "السعة": "١.٧ لتر",
+  "الخامة": "ستانلس ستيل",
+  "اللون": "ستانلس",
+  "كود الموديل": "500011511"
+ },
+ "specs_short": ["١.٧ لتر", "ستانلس"],
+ "pros": [
+  "١.٧ لتر سعة تكفي عدة أكواب في غلوة واحدة",
+  "جسم ستانلس ستيل — أنضف من البلاستيك للاستخدام اليومي"
+ ],
+ "cons": [
+  "القدرة بالواط غير مذكورة في صفحة المصنّع",
+  "الضمان غير مذكور في الصفحة الرسمية — راجعه في المتجر",
+  "مفيش تفاصيل عن قاعدة التسخين أو مؤشر الإضاءة"
+ ],
+ "best_for": "شاي وقهوة سريعة، ومطبخ صغير.",
+ "watch_out": "راجع القدرة والضمان في المتجر قبل الشراء، ومتستخدمهاش من غير ماء.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على موقع فريش الرسمي",
+   "url": "https://fresh.com.eg/en/products/fresh-kettle-esk17154-1-7-liter-stainless",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": ["غلاية", "١.٧ لتر", "ستانلس"],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-esk17154-kettle",
+ "image": "assets/img/products/fresh-esk17154-kettle.webp",
+ "image_w": 785,
+ "image_h": 900,
+ "image_source": {
+  "label": "صورة المنتج — موقع فريش الرسمي",
+  "page": "https://fresh.com.eg/en/products/fresh-kettle-esk17154-1-7-liter-stainless",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/f/r/fresh_kettle_-_esk17154_-_1.7_liters_stainless.png",
+  "checked": "2026-12-31"
+ }
+}
