@@ -436,6 +436,7 @@ html.js .reveal.in{animation:fadeUp .6s var(--ease-out) forwards}
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   .reveal{opacity:1;transform:none}
+  html.js .reveal{opacity:1!important;transform:none!important;animation:none!important}
   .scan-line{display:none}
 }
 
@@ -643,3 +644,9 @@ a.sec-card:hover{transform:translateY(-3px);border-color:var(--gold)}
 .radar-src__head h3{margin:0;font-size:18px}
 .radar-table .rk{color:var(--gold);font-weight:700;width:34px}
 .radar-table td{font-size:13.5px}
+
+/* category FAQ */
+.faq{display:flex;flex-direction:column;gap:10px}
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:14px 16px}
+.faq-item summary{cursor:pointer;font-weight:600;font-size:15px}
+.faq-a{margin-top:10px;color:var(--muted);font-size:14px;line-height:1.75}

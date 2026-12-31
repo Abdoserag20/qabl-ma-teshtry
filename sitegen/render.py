@@ -426,6 +426,16 @@ def render_products_index(products):
 """ + footer(depth) + scripts(depth, ("products", "compare", "share"))
     return "products.html", doc
 
+
+def _cat_content():
+    import json as _json, os as _os
+    p = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "content", "category-pages.json")
+    try:
+        with open(p, encoding="utf-8") as f:
+            return _json.load(f)
+    except Exception:
+        return {}
+
 def render_category(slug, products, pages):
     depth = 1
     name = C.CATEGORY_NAMES[slug]
@@ -442,6 +452,19 @@ def render_category(slug, products, pages):
     prod = ('<div class="grid grid-3 mt-3" data-products>%s</div>' % "".join(product_card(p, depth) for p in plist)) if plist else \
         '<div class="box"><h3>المنتجات في الفئة دي لسه بتتراجع</h3><p>الأدلة تحت جاهزة ومفيدة من دلوقتي. أول ما نخلص مراجعة موديلات %s هننشرها هنا بمواصفاتها ومصادرها.</p></div>' % e(name)
     guides = ('<div class="grid grid-2 mt-3">%s</div>' % "".join(article_card(a, depth) for a in arts)) if arts else ""
+    cc = _cat_content().get(slug, {})
+    crit = cc.get("criteria", [])
+    criteria_block = '<div class="grid grid-2">%s</div>' % "".join(
+        '<div class="card"><h3>%s</h3><p>%s</p></div>' % (e(c["t"]), e(c["d"])) for c in crit) if crit else ""
+    tool = cc.get("tool")
+    tool_block = ('<div class="box accent"><h3>جرّب الأداة قبل القرار</h3><p>%s</p><a class="btn btn--sm mt-2" href="../%s">افتح الأداة</a></div>' % (e(tool[1]), e(tool[0]))) if tool else ""
+    faq = cc.get("faq", [])
+    faq_block = ""
+    if faq:
+        faq_block = '<div class="wrap section section--tight"><div class="section-head"><div><span class="eyebrow">أسئلة متكررة</span><h2>أسئلة بتتكرر عن %s</h2></div></div><div class="faq">%s</div></div>' % (
+            e(name), "".join('<details class="faq-item"><summary>%s</summary><div class="faq-a">%s</div></details>' % (e(f["q"]), e(f["a"])) for f in faq))
+        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": f["q"], "acceptedAnswer": {"@type": "Answer", "text": f["a"]}} for f in faq]})
     doc = head("%s: مواصفات ومقارنات وأدلة شراء | %s" % (name, C.BRAND),
                "%s — %s. مواصفات حقيقية من المصنّع، مقارنات، ومين يناسبه، بدون أسعار مختلقة." % (name, cat[3]),
                path, depth, ld) + header(depth, "products.html", True) + f"""
@@ -451,10 +474,17 @@ def render_category(slug, products, pages):
   <p class="lede">{e(cat[3])}. بنقارن المواصفات اللي بتفرق في البيت المصري، وبنقولك إيه اللي تاخد بالك منه قبل الشراء.</p>
 </div>
 <div class="wrap section section--tight">
+  <div class="section-head"><div><span class="eyebrow">قبل ما تختار</span><h2>المواصفات اللي بتفرق فعلًا في {e(name)}</h2>
+  <p>دي المعايير اللي بنرتب عليها قرار الشراء — من غير أرقام من عندنا. أي رقم في المواصفات مصدره صفحة المصنّع.</p></div></div>
+  {criteria_block}
+</div>
+<div class="wrap section section--tight">
   <div class="section-head"><div><span class="eyebrow">منتجات</span><h2>موديلات في {e(name)}</h2></div><a class="link-arrow" href="../products.html">كل الفئات {ICONS['arrow']}</a></div>
   {prod}
 </div>
+{tool_block}
 {'<div class="wrap section section--tight"><div class="section-head"><div><span class="eyebrow">أدلة</span><h2>اقرا قبل ما تختار</h2></div></div>' + guides + '</div>' if guides else ''}
+{faq_block}
 {products_data_script(plist)}
 {compare_bar(depth)}
 """ + footer(depth) + scripts(depth, ("products", "compare", "share"))
