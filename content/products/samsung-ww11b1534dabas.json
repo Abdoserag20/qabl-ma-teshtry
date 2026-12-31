@@ -1,0 +1,61 @@
+{
+ "slug": "samsung-ww11b1534dabas",
+ "name": "غسالة سامسونج Bespoke AI — ١١ كجم",
+ "brand": "Samsung",
+ "model": "WW11B1534DABAS",
+ "category": "washing-machines",
+ "order": 8,
+ "summary": "غسالة تحميل أمامي ١١ كجم، تحكم بالذكاء الاصطناعي، توزيع أوتوماتيك للمنظف، سرعة عصر ١٤٠٠ لفة، بخار، وواي فاي SmartThings.",
+ "specs": {
+  "سعة الغسيل": "١١ كجم",
+  "سرعة الدوران": "١٤٠٠ لفة/دقيقة",
+  "نوع المحرك": "DIT (Digital Inverter Technology)",
+  "AI Control": "نعم",
+  "Auto Dispense": "نعم",
+  "تقنية الفقاعات (EcoBubble)": "نعم",
+  "البخار (Steam)": "نعم",
+  "SmartThings (واي فاي)": "نعم",
+  "نوع الحوض": "Swirl",
+  "تنظيف الحوض (Drum Clean)": "نعم",
+  "لون الهيكل": "أسود",
+  "نوع الباب": "باب منحوت أسود",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٦٠٠ × ٨٥٠ × ٦٠٠ مم",
+  "الوزن الصافي": "٧٢ كجم",
+  "قفل ضد عبث الأطفال": "نعم",
+  "غسل سريع ١٥ دقيقة": "نعم"
+ },
+ "specs_short": ["١١ كجم", "١٤٠٠ لفة", "AI Control", "بخار"],
+ "pros": [
+  "١١ كجم أكبر سعة في الفئة المتوسطة — مناسبة لأسر ٦+ أو أغطية ومفارش",
+  "Auto Dispense بيوزّع المنظف أوتوماتيك وبيقلل الهدر",
+  "تحكم AI بيقترح الدورات حسب الاستخدام",
+  "سرعة عصر ١٤٠٠ لفة وبخار وSmartThings في نفس الموديل"
+ ],
+ "cons": [
+  "العمق ٦٠٠ مم — لازم يتقاس المكان مع الخراطيم",
+  "وزن ٧٢ كجم — النقل والتركيب محتاج شخصين",
+  "مفيش ezDispense منفصل — التوزيع هنا Auto Dispense بس"
+ ],
+ "best_for": "أسرة ٦ أفراد أو أكتر، أو بيت بيغسل مفارش وأغطية بانتظام.",
+ "watch_out": "راجع قدرة الدايرة الكهربائية والتأريض في دليل المستخدم، وسيب مسافة تهوية.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على سامسونج مصر",
+   "url": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5300b-front-loading-ecobubble-spacemax-ai-control-11kg-black-ww11b1534dabas/",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": ["تحميل أمامي", "١١ كجم", "AI Control", "بخار"],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "samsung-ww11b1534dabas",
+ "image": "assets/img/products/samsung-ww11b1534dabas.webp",
+ "image_w": 900,
+ "image_h": 600,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي سامسونج مصر",
+  "page": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5300b-front-loading-ecobubble-spacemax-ai-control-11kg-black-ww11b1534dabas/",
+  "asset": "https://images.samsung.com/is/image/samsung/p6pim/eg/ww11b1534dabas/gallery/eg-ww5300b-ww11b1534dabas-551711835",
+  "checked": "2026-12-31"
+ }
+}
