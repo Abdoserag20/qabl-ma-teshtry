@@ -65,6 +65,13 @@ def main():
         if path in ("index.html", "products.html", "guides.html", "radar.html", "lab.html", "lab/electricity.html", "lab/air-conditioner.html"):
             urls.append((path, TODAY))
 
+    # ---- ready-made comparison pages (same-category pairs from real product data) ----
+    cmp_pairs = R.compare_pairs(products)
+    for a, b in cmp_pairs:
+        path, doc = R.render_compare_page(a, b, products)
+        write(path, doc)
+        written.append(path)
+        urls.append((path, TODAY))
     for slug in C.CATEGORY_NAMES:
         path, doc = R.render_category(slug, products, pages)
         write(path, doc)
@@ -98,6 +105,10 @@ def main():
                   ("حاسبة استهلاك الكهرباء", "lab/electricity.html", "احسب استهلاك الجهاز وتكلفته"),
                   ("حاسبة قدرة التكييف", "lab/air-conditioner.html", "BTU المناسب لمساحة المكان")]:
         idx.append({"t": extra[0], "u": extra[1], "k": "g", "s": extra[2], "g": extra[0]})
+    for a, b in R.compare_pairs(products):
+        idx.append({"t": "مقارنة %s و%s" % (a["name"], b["name"]), "u": R.compare_slug(a, b), "k": "g",
+                    "s": "مقارنة مواصفة بمواصفة بين %s و%s" % (a["name"], b["name"]),
+                    "g": "مقارنة " + C.CATEGORY_NAMES.get(a.get("category"), "")})
     write("search-index.json", json.dumps(idx, ensure_ascii=False, separators=(",", ":")))
 
     # ---- products index (for compare/favorites) ----

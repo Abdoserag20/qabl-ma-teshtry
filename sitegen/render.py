@@ -620,6 +620,12 @@ def render_search():
 
 def render_compare(products):
     depth = 0
+    pairs = compare_pairs(products)
+    ready = ""
+    if pairs:
+        ready = '<div class="section-head"><div><span class="eyebrow">جاهزة</span><h2>مقارنات جاهزة</h2><p>مقارنات مبنية على منتجات عندنا فعلاً، مواصفة بمواصفة، بمصادرها.</p></div></div><div class="cmp-ready">%s</div>' % "".join(
+            '<a href="%s"><b>%s</b><small>مقارنة مواصفة بمواصفة</small></a>' % (compare_slug(a, b), e("مقارنة %s و%s" % (a["name"], b["name"])))
+            for a, b in pairs)
     doc = head("المقارنة | %s" % C.BRAND, "قارن بين منتجات الأجهزة المنزلية مواصفة بمواصفة.", "compare.html", depth, [], noindex=True) + \
         header(depth, "compare.html", True) + f"""
 <div class="wrap page-head">
@@ -628,6 +634,7 @@ def render_compare(products):
   <p class="lede">اختار لحد ٤ منتجات من <a href="products.html">صفحة المنتجات</a> واضغط أيقونة المقارنة، وهتلاقيهم هنا جنب بعض مواصفة بمواصفة.</p>
 </div>
 <div class="wrap section section--tight">
+  {ready}
   <div data-compare-table></div>
   <div class="box hidden" data-compare-empty><h3>مفيش منتجات مختارة</h3><p>افتح <a href="products.html">صفحة المنتجات</a> وضيف اللي تحب تقارنه من أيقونة المقارنة في كل بطاقة.</p></div>
 </div>
@@ -781,3 +788,97 @@ def render_radar(products, pages):
                "رادار سوق قبل ما تشتري: الأكثر مشاهدة داخل الموقع، الأكثر بحثًا، وقوائم المبيعات بمصادرها — بدون أرقام مختلقة.",
                "radar.html", depth, ld) + header(depth, "radar.html", True) + body + footer(depth) + scripts(depth, ("radar",))
     return "radar.html", doc
+
+
+def compare_pairs(products):
+    """All same-category pairs we can compare from real product data."""
+    by_cat = {}
+    for p in products:
+        by_cat.setdefault(p.get("category"), []).append(p)
+    pairs = []
+    for cat, items in by_cat.items():
+        items = sorted(items, key=lambda x: x.get("order", 99))
+        for i in range(len(items)):
+            for j in range(i + 1, len(items)):
+                pairs.append((items[i], items[j]))
+    return pairs
+
+
+def compare_slug(a, b):
+    return "compare/%s-vs-%s.html" % (a["slug"], b["slug"])
+
+
+def render_compare_page(a, b, products):
+    depth = 1
+    path = compare_slug(a, b)
+    cat = C.CATEGORY_NAMES.get(a.get("category"), "")
+    keys = []
+    for p in (a, b):
+        for k in (p.get("specs") or {}):
+            if k not in keys:
+                keys.append(k)
+    rows = []
+    diffs = 0
+    for k in keys:
+        va = (a.get("specs") or {}).get(k, "—")
+        vb = (b.get("specs") or {}).get(k, "—")
+        same = va == vb
+        if not same:
+            diffs += 1
+        rows.append('<tr class="%s"><th>%s</th><td>%s</td><td>%s</td></tr>' % (
+            "" if not same else "same", e(k), e(va), e(vb)))
+    def col(p, cls, title):
+        items = p.get(cls) or []
+        if not items:
+            return ""
+        return '<div class="cmp-col"><h3>%s — %s</h3><ul>%s</ul></div>' % (e(title), e(p["name"]), "".join("<li>%s</li>" % e(i) for i in items))
+    sources = []
+    for p in (a, b):
+        for src in (p.get("sources") or []):
+            if isinstance(src, dict):
+                u = src.get("url", "")
+                sources.append('<li><a href="%s" target="_blank" rel="noopener">%s</a> — %s</li>' % (e(u), e(p["name"]), e(src.get("label") or src.get("note") or "صفحة المصنّع")))
+    ld = [{"@context": "https://schema.org", "@type": "WebPage", "name": "مقارنة %s و%s" % (a["name"], b["name"]),
+           "url": K.abs_url(path), "inLanguage": "ar"},
+          dict(crumb_ld([("index.html", "الرئيسية"), ("compare.html", "المقارنة"), (None, "مقارنة %s و%s" % (a["name"], b["name"]))]), **{"@context": "https://schema.org"})]
+    body = f"""<div class="wrap page-head">
+  {crumbs([("index.html", "الرئيسية"), ("compare.html", "المقارنة"), (None, "مقارنة")], depth)}
+  <span class="eyebrow">{e(cat)}</span>
+  <h1>مقارنة {e(a['name'])} و{e(b['name'])}</h1>
+  <p class="lede">مقارنة مواصفة بمواصفة على اللي منشور من المصنّع. الفروق المتاحة: {diffs} مواصفة. مفيش «فايز مطلق» هنا — كل واحد أنسب لحالة استخدام مختلفة، والاختيار بيعتمد على احتياجك إنت.</p>
+  <div class="row" style="gap:10px;flex-wrap:wrap;margin-top:14px">
+    <button class="btn btn--ghost btn--sm" type="button" data-share-compare>شارك المقارنة برابط</button>
+    <a class="btn btn--ghost btn--sm" href="../compare.html">قارن منتجات تانية</a>
+  </div>
+  <div class="form-msg" data-share-msg role="status" aria-live="polite"></div>
+</div>
+<div class="wrap section section--tight">
+  <div class="table-scroll"><table class="cmp-table">
+    <thead><tr><th>المواصفة</th><th><a href="../{e(K.product_url(a))}">{e(a['name'])}</a></th><th><a href="../{e(K.product_url(b))}">{e(b['name'])}</a></th></tr></thead>
+    <tbody>{''.join(rows)}</tbody>
+  </table></div>
+  <p class="hint mt-2">الصفوف اللي فيها اختلاف واضحة، والصفوف المتطابقة باهتة. «—» معناها إن المواصفة مش منشورة على صفحة المصنّع — مش إنها غير موجودة.</p>
+</div>
+<div class="wrap section section--tight">
+  <div class="grid grid-2">
+    {col(a, 'pros', 'مميزات')}
+    {col(a, 'cons', 'خد بالك')}
+    {col(b, 'pros', 'مميزات')}
+    {col(b, 'cons', 'خد بالك')}
+  </div>
+</div>
+<div class="wrap section section--tight">
+  <div class="section-head"><div><span class="eyebrow">القرار</span><h2>مين يناسبه إيه</h2></div></div>
+  <div class="grid grid-2">
+    <div class="card"><h3>{e(a['name'])}</h3><p><b>يناسب:</b> {e(a.get('best_for') or 'مش محدد')}</p><p><b>خد بالك:</b> {e(a.get('watch_out') or 'راجع الأبعاد والضمان قبل الشراء')}</p><a class="link-arrow" href="../{e(K.product_url(a))}">صفحة المنتج {ICONS['arrow']}</a></div>
+    <div class="card"><h3>{e(b['name'])}</h3><p><b>يناسب:</b> {e(b.get('best_for') or 'مش محدد')}</p><p><b>خد بالك:</b> {e(b.get('watch_out') or 'راجع الأبعاد والضمان قبل الشراء')}</p><a class="link-arrow" href="../{e(K.product_url(b))}">صفحة المنتج {ICONS['arrow']}</a></div>
+  </div>
+</div>
+<div class="wrap section section--tight">
+  <div class="section-head"><div><span class="eyebrow">المصادر</span><h2>كل رقم هنا ليه مصدر</h2></div></div>
+  <ul class="src-list">{''.join(sources) or '<li>المواصفات من صفحات المصنّع الرسمية — راجع صفحة كل منتج.</li>'}</ul>
+</div>"""
+    doc = head("مقارنة %s و%s — الفروق والمواصفات | %s" % (a["name"], b["name"], C.BRAND),
+               "مقارنة %s و%s مواصفة بمواصفة: الفروق، المميزات والعيوب، ومين يناسبه كل واحد — بمصادر من صفحة المصنّع." % (a["name"], b["name"]),
+               path, depth, ld) + header(depth, "compare.html", True) + body + footer(depth) + scripts(depth, ("share",))
+    return path, doc

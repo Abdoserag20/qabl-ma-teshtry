@@ -32,4 +32,14 @@
         .catch(function () { toast("مش قادر أنسخ الرابط", "err"); });
     }
   });
+  document.addEventListener("click", function (ev) {
+    var b = ev.target.closest("[data-share-compare]");
+    if (!b) return;
+    var msg = document.querySelector("[data-share-msg]");
+    var url = location.origin + location.pathname;
+    var done = function () { if (msg) { msg.textContent = "اتنسخ الرابط — شاركه مع أي حد."; msg.className = "form-msg show ok"; } if (window.qmtTrack) window.qmtTrack("share", { meta: { what: "compare" } }); };
+    if (navigator.share) { navigator.share({ title: document.title, url: url }).then(done).catch(function () {}); return; }
+    if (navigator.clipboard) navigator.clipboard.writeText(url).then(done).catch(function () { if (msg) msg.textContent = url; });
+    else if (msg) msg.textContent = url;
+  });
 })();

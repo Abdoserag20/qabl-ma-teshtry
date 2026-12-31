@@ -650,3 +650,19 @@ a.sec-card:hover{transform:translateY(-3px);border-color:var(--gold)}
 .faq-item{border:1px solid var(--line);border-radius:14px;background:var(--surface);padding:14px 16px}
 .faq-item summary{cursor:pointer;font-weight:600;font-size:15px}
 .faq-a{margin-top:10px;color:var(--muted);font-size:14px;line-height:1.75}
+
+/* ready-made comparison pages */
+.cmp-table{width:100%;border-collapse:collapse;font-size:14px;min-width:640px}
+.cmp-table th,.cmp-table td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp-table thead th{background:var(--surface-2);font-size:14px;position:sticky;top:0}
+.cmp-table tbody th{font-weight:600;color:var(--ink-soft);width:32%}
+.cmp-table tr.same{opacity:.55}
+.cmp-col{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--surface)}
+.cmp-col h3{margin:0 0 10px;font-size:16px}
+.cmp-col ul{margin:0;padding-inline-start:18px;color:var(--muted);font-size:13.5px;line-height:1.8}
+.src-list{margin:0;padding-inline-start:18px;color:var(--muted);font-size:13.5px;line-height:1.9}
+.src-list a{color:var(--accent)}
+.cmp-ready{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:14px}
+.cmp-ready a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:inherit;background:var(--surface)}
+.cmp-ready a:hover{border-color:var(--gold)}
+.cmp-ready small{display:block;color:var(--muted);margin-top:4px}
