@@ -336,6 +336,9 @@ def render_home(pages, products):
       <span class="eyebrow">منصة شراء مستقلة · مصر</span>
       <h1>قرار الشراء الصح<br>يبدأ <em>قبل ما تدفع</em></h1>
       <p class="lede">بنفكّك مواصفات الأجهزة المنزلية اللي بتفرق فعلًا في الاستخدام اليومي — حمولة الغسالة، سعة الثلاجة، قدرة التكييف — ونقولك مين يناسبه المنتج وإيه اللي لازم تاخد بالك منه. بدون أسعار مختلقة وبدون «جربناه بنفسنا».</p>
+      <div class="hero-search">{search_block(depth)}
+        <div class="hint">اكتب اسم جهاز أو مشكلة («غسالة ٨ كيلو»، «تكييف ٣ حصان») وشوف الدليل والموديلات المرتبطة.</div>
+      </div>
       <div class="hero-actions">
         <a class="btn" href="products.html">{ICONS['search']} تصفح المنتجات</a>
         <a class="btn btn--ghost" href="guides.html">ابدأ من الأدلة</a>
@@ -360,6 +363,19 @@ def render_home(pages, products):
     </aside>
   </div>
 </section>
+<div class="frieze" aria-hidden="true"></div>
+<section class="section section--tight"><div class="wrap">
+  <div class="section-head"><div><span class="eyebrow">خمس أقسام</span><h2>المنصة كلها في خريطة واحدة</h2>
+  <p>كل قسم بيوصل لحاجة مختلفة: تعرف، تقارن، تحسب، وتقرر. اللي لسه بيتفتح مكتوب عليه «قيد الإنشاء» — مش بنعلن حاجة قبل ما تتختبر.</p></div></div>
+  <div class="sections-map">
+    <a class="sec-card" href="products.html"><span class="sec-card__n">٠١</span><h3>اكتشف المنتجات</h3><p>موديلات حقيقية بمواصفاتها ومصدرها وتاريخ التحقق، بفلترة بالفئة والماركة والمواصفة.</p></a>
+    <div class="sec-card sec-card--soon"><span class="sec-card__n">٠٢</span><h3>رادار السوق</h3><p>الأكثر بحثًا، الأكثر مبيعًا، الأكثر نموًا، والأكثر مشاهدة داخل الموقع — كل قائمة بمصدرها.</p><span class="soon">قيد الإنشاء</span></div>
+    <a class="sec-card" href="compare.html"><span class="sec-card__n">٠٣</span><h3>المقارنات والأدلة</h3><p>قارن منتجين لثلاثة جنب بعض، واقرأ دليل الفئة قبل ما تختار.</p></a>
+    <div class="sec-card sec-card--soon"><span class="sec-card__n">٠٤</span><h3>مختبر قبل ما تشتري</h3><p>حاسبات وقرارات تفاعلية: استهلاك الكهرباء، قدرة التكييف، والاختيار حسب احتياجك.</p><span class="soon">قيد الإنشاء</span></div>
+    <a class="sec-card" href="appliance-buying-mistakes.html"><span class="sec-card__n">٠٥</span><h3>نصائح وقرارات</h3><p>أخطاء المشترين، الموسمية، وقرارات حسب الحالة — قبل ما تدفع.</p></a>
+  </div>
+</div></section>
+<div class="frieze" aria-hidden="true"></div>
 <section class="section section--tight"><div class="wrap">
   <div class="section-head"><div><span class="eyebrow">الفئات</span><h2>اختار نوع الجهاز</h2></div></div>
   <div class="grid grid-4">{cats}</div>
