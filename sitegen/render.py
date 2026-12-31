@@ -113,6 +113,7 @@ def add_h2_ids(body):
 def render_article(meta, pages, products):
     slug = meta["slug"]
     depth = 0
+    root = "../" * depth
     path = K.url(meta)
     cat_slug = meta.get("category", "")
     cat_name = C.CATEGORY_NAMES.get(cat_slug, "")
@@ -120,6 +121,9 @@ def render_article(meta, pages, products):
     toc = toc_from(meta["body"])
     by_slug = {p["slug"]: p for p in pages}
     related = [by_slug[s] for s in meta.get("related", []) if s in by_slug][:4]
+    if not related:
+        # fall back to same-category siblings so no article is a dead end
+        related = [x for x in pages if x["type"] != "page" and x.get("category") == meta.get("category") and x["slug"] != slug][:4]
     cat_products = [p for p in products if p.get("category") == cat_slug][:3]
     ld = [{"@context": "https://schema.org", "@type": "Article",
            "headline": meta["title"], "description": meta.get("description", ""),
@@ -144,8 +148,8 @@ def render_article(meta, pages, products):
         except Exception:
             items = []
         if items:
-            decision_html = ('<div class="box accent decision"><h2 style="font-size:var(--fs-md);margin:0 0 10px">الخلاصة في %d سطور</h2><ul class="clean">%s</ul></div>'
-                             % (len(items), "".join("<li>%s</li>" % e(x) for x in items)))
+            decision_html = ('<div class="box accent decision"><h2 style="font-size:var(--fs-md);margin:0 0 10px">الخلاصة في %s سطور</h2><ul class="clean">%s</ul></div>'
+                             % (str(len(items)).translate(str.maketrans('0123456789','٠١٢٣٤٥٦٧٨٩')), "".join("<li>%s</li>" % e(x) for x in items)))
     toc_html = ""
     if len(toc) >= 3:
         toc_html = '<nav class="toc" aria-label="محتويات الدليل"><b>محتويات الدليل</b><ol>%s</ol></nav>' % \
@@ -176,6 +180,21 @@ def render_article(meta, pages, products):
     if related:
         aside_related = '<div class="aside-card"><h4>أدلة ذات صلة</h4><ul>%s</ul></div>' % \
             "".join('<li><a href="%s">%s</a></li>' % (K.url(r), e(r["title"])) for r in related[:5])
+    TOOLS = {"air-conditioners": ("lab/air-conditioner.html", "حاسبة قدرة التكييف"),
+             "washing-machines": ("lab/electricity.html", "حاسبة استهلاك الكهرباء"),
+             "refrigerators": ("lab/electricity.html", "حاسبة استهلاك الكهرباء"),
+             "water-heaters": ("lab/electricity.html", "حاسبة استهلاك الكهرباء"),
+             "kitchen-appliances": ("lab/electricity.html", "حاسبة استهلاك الكهرباء"),
+             "coffee-machines": ("lab/electricity.html", "حاسبة استهلاك الكهرباء"),
+             "vacuum-cleaners": ("lab/electricity.html", "حاسبة استهلاك الكهرباء"),
+             "cookers": ("lab/electricity.html", "حاسبة استهلاك الكهرباء")}
+    tool_link = ""
+    if cat_slug in TOOLS:
+        tpath, tname = TOOLS[cat_slug]
+        tool_link = ('<div class="aside-card"><h4>أداة تساعدك تقرر</h4><p class="small muted">%s — تحسبها بأرقامك إنت.</p>'
+                     '<a class="btn btn--ghost btn--sm" href="%s%s">افتح الأداة</a></div>' % (e(tname), root, tpath))
+    cat_link = ('<div class="aside-card"><h4>صفحة الفئة</h4><p class="small muted">كل موديلات %s بمواصفاتها ومصادرها.</p>'
+                '<a class="btn btn--ghost btn--sm" href="%s%s">تصفح %s</a></div>' % (e(cat_name), root, K.category_url(cat_slug), e(cat_name))) if cat_slug else ""
     share = f"""<div class="row mt-3">
   <button class="btn btn--soft btn--sm" type="button" data-share aria-label="شارك الدليل">{ICONS['external']} شارك</button>
   <a class="btn btn--soft btn--sm" href="https://wa.me/?text={e(meta['title'])}%20{K.abs_url(path)}" target="_blank" rel="noopener">واتساب</a>
@@ -205,6 +224,8 @@ def render_article(meta, pages, products):
     <div class="box warn mt-3"><h3>قبل ما تدفع</h3><p>الأسعار والتوفر بيتغيروا كل يوم، وإحنا مش بنكتب أرقام أسعار في المحتوى عن قصد. افتح صفحة المنتج على المتجر وشوف السعر النهائي والشحن والضمان قبل الشراء.</p></div>
   </div>
   <aside class="article-aside">
+    {tool_link}
+    {cat_link}
     {aside_related}
     <div class="aside-card"><h4>ابدأ من هنا</h4><ul>
       <li><a href="products.html">كل المنتجات المراجعة</a></li>
