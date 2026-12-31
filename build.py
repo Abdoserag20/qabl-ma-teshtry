@@ -138,6 +138,7 @@ def main():
         for p in problems[:40]:
             print("  -", p)
     write_security_txt("docs")
+    write_ads_txt("docs")
     print("QA: ok")
 
 def check():
@@ -182,6 +183,14 @@ def check():
         if len(raw.encode()) > 160 * 1024:
             problems.append("%s: heavy HTML (%d KB)" % (rel, len(raw.encode()) // 1024))
     return problems
+
+
+def write_ads_txt(out):
+    """ads.txt at the site root. Kept honest: no seller lines until an ad network approves us."""
+    import os
+    with open(os.path.join(out, "ads.txt"), "w", encoding="utf-8") as f:
+        f.write("# ads.txt — qabl-ma-teshtry\n")
+        f.write("# No authorised seller yet. Real lines go here only after an ad network approves the publisher.\n")
 
 
 def write_security_txt(out):
