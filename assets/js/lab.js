@@ -2,6 +2,7 @@
 (function () {
   "use strict";
   function $(s, c) { return (c || document).querySelector(s); }
+  function esc(v) { return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) { return ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]; }); }
   function num(v) { var n = parseFloat(String(v).replace(/[^\d.,-]/g, "").replace(",", ".")); return isFinite(n) ? n : NaN; }
   function fmt(n, d) { return (Math.round(n * Math.pow(10, d || 0)) / Math.pow(10, d || 0)).toLocaleString("ar-EG", { maximumFractionDigits: d || 0 }); }
 
@@ -133,6 +134,71 @@
       if (window.qmtTrack) window.qmtTrack("tool", { tool: "ac" });
     });
     fromUrlAc(); renderAc();
+  }
+
+  /* ---------- long-run running cost ---------- */
+  var rc = $("[data-tool=running]");
+  if (rc) {
+    var rout = $("[data-out]", rc), rmsg = $("[data-share-msg]", rc);
+    function val(k) { return num(($("[data-" + k + "]", rc) || {}).value); }
+    function side(p) {
+      var w = val(p + "-w"), h = val(p + "-h"), m = val(p + "-m");
+      var days = val("days"), years = val("years"), price = val("price");
+      if (!(w > 0) || !(h >= 0)) return null;
+      var monthly = (w / 1000) * h * (days > 0 ? days : 30);
+      var yearly = monthly * 12;
+      var costYear = price > 0 ? yearly * price : null;
+      var maint = m > 0 ? m : 0;
+      var total = (costYear != null ? costYear * years : 0) + maint * years;
+      return { kwhYear: yearly, costYear: costYear, maint: maint, total: total, years: years,
+               name: (($("[data-" + p + "-name]", rc) || {}).value || (p === "a" ? "الجهاز الأول" : "الجهاز التاني")) };
+    }
+    function renderRc() {
+      var A = side("a"), B = side("b");
+      if (!A || !B) { rout.innerHTML = '<span class="muted">اكتب قدرة وساعات الجهازين عشان تطلع المقارنة.</span>'; return; }
+      var years = A.years || 5;
+      var yearsAr = String(years).replace(/[0-9]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[d]; });
+      var html = '<div class="lab-out">' +
+        '<div><span class="lab-k">' + esc(A.name) + ' — استهلاك سنوي</span><b>' + fmt(A.kwhYear, 0) + ' ك.و.س</b></div>' +
+        '<div><span class="lab-k">' + esc(B.name) + ' — استهلاك سنوي</span><b>' + fmt(B.kwhYear, 0) + ' ك.و.س</b></div>';
+      if (A.costYear != null && B.costYear != null) {
+        html += '<div><span class="lab-k">كهرباء ' + yearsAr + ' سنين — ' + esc(A.name) + '</span><b>' + fmt(A.costYear * years, 0) + ' جنيه</b></div>' +
+                '<div><span class="lab-k">كهرباء ' + yearsAr + ' سنين — ' + esc(B.name) + '</span><b>' + fmt(B.costYear * years, 0) + ' جنيه</b></div>' +
+                '<div><span class="lab-k">الإجمالي مع الصيانة — ' + esc(A.name) + '</span><b>' + fmt(A.total, 0) + ' جنيه</b></div>' +
+                '<div><span class="lab-k">الإجمالي مع الصيانة — ' + esc(B.name) + '</span><b>' + fmt(B.total, 0) + ' جنيه</b></div>';
+        var diff = A.total - B.total;
+        html += '<div><span class="lab-k">الفرق</span><b>' + (diff === 0 ? "متساوي" : fmt(Math.abs(diff), 0) + " جنيه لصالح " + esc(diff > 0 ? B.name : A.name)) + '</b></div>';
+      } else {
+        html += '<p class="hint">اكتب سعر الكيلوواط من فاتورتك عشان تطلع التكلفة بالجنيه — إحنا مش بنفترض سعر.</p>';
+      }
+      html += "</div>";
+      rout.innerHTML = html;
+    }
+    rc.addEventListener("input", renderRc);
+    rc.addEventListener("change", renderRc);
+    var rshare = $("[data-share]", rc);
+    if (rshare) rshare.addEventListener("click", function () {
+      var q = new URLSearchParams();
+      ["price", "days", "years", "a-w", "a-h", "a-m", "b-w", "b-h", "b-m"].forEach(function (k) {
+        var v = val(k); if (isFinite(v)) q.set(k, v);
+      });
+      ["a-name", "b-name"].forEach(function (k) {
+        var f = $("[data-" + k + "]", rc); if (f && f.value) q.set(k, f.value);
+      });
+      var url = location.origin + location.pathname + "?" + q.toString();
+      var done = function () { rmsg.textContent = "اتنسخ الرابط — شاركه مع أي حد."; rmsg.className = "form-msg show ok"; };
+      if (navigator.share) { navigator.share({ title: "تكلفة التشغيل", url: url }).then(done).catch(function () {}); }
+      else if (navigator.clipboard) { navigator.clipboard.writeText(url).then(done).catch(function () { rmsg.textContent = url; }); }
+      else { rmsg.textContent = url; }
+      if (window.qmtTrack) window.qmtTrack("tool", { tool: "running-cost" });
+    });
+    (function fromUrl() {
+      var q = new URLSearchParams(location.search);
+      ["price", "days", "years", "a-w", "a-h", "a-m", "b-w", "b-h", "b-m", "a-name", "b-name"].forEach(function (k) {
+        var f = $("[data-" + k + "]", rc); if (f && q.get(k)) f.value = q.get(k);
+      });
+    })();
+    renderRc();
   }
 
 })();

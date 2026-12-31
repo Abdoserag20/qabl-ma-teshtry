@@ -22,7 +22,7 @@ def lab_index():
   <div class="sections-map">
     <a class="sec-card" href="lab/electricity.html"><span class="sec-card__n">٠١</span><h3>حاسبة استهلاك الكهرباء</h3><p>قدرة الجهاز × ساعات التشغيل = استهلاك شهري وسنوي، والتكلفة بسعر الكيلوواط من فاتورتك.</p></a>
     <a class="sec-card" href="lab/air-conditioner.html"><span class="sec-card__n">٠٢</span><h3>حاسبة قدرة التكييف</h3><p>BTU المناسب للمساحة والظروف (شمس، الدور، عدد الأفراد) بجدول جهاز حماية المستهلك.</p></a>
-    <div class="sec-card sec-card--soon"><span class="sec-card__n">٠٣</span><h3>تكلفة التشغيل طويلة المدى</h3><p>مقارنة جهازين على ٥ سنين: كهرباء + مياه + صيانة تقديرية.</p><span class="soon">قيد الإنشاء</span></div>
+    <a class="sec-card" href="lab/running-cost.html"><span class="sec-card__n">٠٣</span><h3>تكلفة التشغيل طويلة المدى</h3><p>قارن جهازين على ٥ سنين: كهرباء بسعر فاتورتك + صيانة بتكتبها إنت.</p></a>
     <div class="sec-card sec-card--soon"><span class="sec-card__n">٠٤</span><h3>أي جهاز يناسبك؟</h3><p>أسئلة قصيرة عن استخدامك، والنتيجة فئة مواصفات تناسبك — مش ماركة.</p><span class="soon">قيد الإنشاء</span></div>
   </div>
   <p class="hint mt-4">كل الأدوات بتشتغل جوه المتصفح: مفيش بيانات بتتبعت لأي مكان، ومفيش كوكيز.</p>
@@ -130,4 +130,55 @@ def air_conditioner():
           crumb_ld([("../index.html", "الرئيسية"), ("../lab.html", "المختبر"), ("", "حاسبة التكييف")])]
     return _shell("lab/air-conditioner.html", "حاسبة قدرة التكييف (BTU) حسب المساحة | %s" % C.BRAND,
                   "احسب قدرة التكييف المناسبة لمساحة المكان وظروفه: نطاق BTU وأقرب سعة قياسية، بجدول جهاز حماية المستهلك المصري والحدود مكتوبة.",
+                  body, ld)
+
+
+def running_cost():
+    body = """<section class="section section--tight"><div class="wrap">
+  <nav class="crumbs" aria-label="مسار التنقل"><a href="../index.html">الرئيسية</a> <span>/</span> <a href="../lab.html">المختبر</a> <span>/</span> <span>تكلفة التشغيل</span></nav>
+  <span class="eyebrow">أداة ٠٣</span>
+  <h1>تكلفة التشغيل طويلة المدى</h1>
+  <p class="lede">قارن جهازين على مدى سنين: الكهرباء + الصيانة اللي بتكتبها إنت. كل الأرقام من عندك — إحنا مش بنفترض سعر كيلوواط ولا تكلفة صيانة، لأنها بتختلف من بيت لبيت ومن شريحة لشريحة.</p>
+  <div class="calc" data-tool="running">
+    <div class="calc-grid">
+      <label class="field"><span>سعر الكيلوواط/ساعة (جنيه)</span><input class="input" type="number" inputmode="decimal" data-price min="0" max="50" step="0.01" placeholder="من فاتورتك"></label>
+      <label class="field"><span>عدد أيام الاستخدام في الشهر</span><input class="input" type="number" inputmode="number" data-days min="1" max="31" step="1" value="30"></label>
+      <label class="field"><span>عدد سنين المقارنة</span><input class="input" type="number" inputmode="number" data-years min="1" max="15" step="1" value="5"></label>
+    </div>
+    <div class="calc-grid">
+      <label class="field"><span>الجهاز الأول — اسم</span><input class="input" type="text" data-a-name placeholder="مثال: غسالة أ" maxlength="30"></label>
+      <label class="field"><span>قدرته (واط)</span><input class="input" type="number" inputmode="decimal" data-a-w min="1" max="20000" step="1" placeholder="مثال: 2000"></label>
+      <label class="field"><span>ساعات استخدامه في اليوم</span><input class="input" type="number" inputmode="decimal" data-a-h min="0" max="24" step="0.5" placeholder="مثال: 1.5"></label>
+      <label class="field"><span>صيانة سنوية تقديرية (جنيه)</span><input class="input" type="number" inputmode="decimal" data-a-m min="0" max="100000" step="50" placeholder="اختياري"></label>
+    </div>
+    <div class="calc-grid">
+      <label class="field"><span>الجهاز التاني — اسم</span><input class="input" type="text" data-b-name placeholder="مثال: غسالة ب" maxlength="30"></label>
+      <label class="field"><span>قدرته (واط)</span><input class="input" type="number" inputmode="decimal" data-b-w min="1" max="20000" step="1" placeholder="مثال: 1800"></label>
+      <label class="field"><span>ساعات استخدامه في اليوم</span><input class="input" type="number" inputmode="decimal" data-b-h min="0" max="24" step="0.5" placeholder="مثال: 1.5"></label>
+      <label class="field"><span>صيانة سنوية تقديرية (جنيه)</span><input class="input" type="number" inputmode="decimal" data-b-m min="0" max="100000" step="50" placeholder="اختياري"></label>
+    </div>
+    <div class="out" data-out></div>
+    <div class="row mt-3" style="gap:10px;flex-wrap:wrap"><button class="btn btn--ghost btn--sm" type="button" data-share>شارك النتيجة برابط</button></div>
+    <div class="form-msg" data-share-msg role="status" aria-live="polite"></div>
+  </div>
+  <div class="prose mt-4">
+    <h2>طريقة الحساب</h2>
+    <p>الاستهلاك الشهري (ك.و.س) = القدرة ÷ ١٠٠٠ × ساعات التشغيل × أيام الاستخدام. الاستهلاك السنوي = الشهري × ١٢. تكلفة الكهرباء = الاستهلاك × سعر الكيلوواط. التكلفة الكلية = (كهرباء × عدد السنين) + (صيانة سنوية × عدد السنين).</p>
+    <h2>الافتراضات والحدود</h2>
+    <ul>
+      <li>سعر الكيلوواط وصيانة كل جهاز <b>من عندك</b> — الحاسبة مش بتفترض أي سعر.</li>
+      <li>الحساب بيفترض إن القدرة المكتوبة هي اللي بتتسحب طول مدة التشغيل. في الواقع أجهزة كتير بتسحب أقل أو أعلى حسب البرنامج وطريقة الاستخدام.</li>
+      <li>مش بنحسب سعر شراء الجهاز نفسه، ولا تغيّر سعر الكهرباء في المستقبل، ولا الأعطال الكبيرة خارج الصيانة السنوية.</li>
+      <li>الأرقام للمقارنة بين جهازين، مش للتنبؤ بفاتورتك بالجنيه بالظبط.</li>
+    </ul>
+    <h2>الخصوصية</h2>
+    <p>الحساب كله جوه متصفحك. لو شاركت الرابط، الأرقام بتكون في الرابط نفسه بس.</p>
+  </div>
+</div></section>"""
+    ld = [{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة تكلفة التشغيل طويلة المدى",
+           "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "inLanguage": "ar",
+           "url": C.SITE_URL + "/lab/running-cost.html", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EGP"}},
+          crumb_ld([("../index.html", "الرئيسية"), ("../lab.html", "المختبر"), ("", "تكلفة التشغيل")])]
+    return _shell("lab/running-cost.html", "حاسبة تكلفة التشغيل طويلة المدى (كهرباء + صيانة) | %s" % C.BRAND,
+                  "قارن تكلفة تشغيل جهازين على ٥ سنين: كهرباء بسعر فاتورتك + صيانة بتكتبها إنت — بدون أسعار مفترضة.",
                   body, ld)
