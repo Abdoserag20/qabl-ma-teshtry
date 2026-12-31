@@ -465,7 +465,7 @@ html.js .reveal.in{animation:fadeUp .6s var(--ease-out) forwards}
 }
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr}
-  .hero-panel{order:-1}
+  .hero-panel{order:2} /* headline first on phones: the promise before the checklist */
   .nav{display:none}
   .nav-toggle{display:inline-grid}
   .clock .clock-date{display:none}
