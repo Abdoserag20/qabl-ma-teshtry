@@ -1,0 +1,62 @@
+{
+ "slug": "toshiba-tw-bk100gf4egmk",
+ "name": "غسالة توشيبا تحميل أمامي — ٩ كجم",
+ "brand": "Toshiba",
+ "model": "TW-BK100GF4EG(MK)",
+ "category": "washing-machines",
+ "order": 6,
+ "summary": "غسالة تحميل أمامي ٩ كجم بتقنية Ultra Fine Bubble وموتور Origin Inverter، سرعة عصر ١٤٠٠ لفة، ١٢ برنامج، وواي فاي، صنع في مصر.",
+ "specs": {
+  "السعة": "٩ كجم",
+  "اللون": "رمادي غامق",
+  "عدد البرامج": "١٢",
+  "سرعة الدوران": "١٤٠٠ لفة/دقيقة",
+  "نوع الموتور": "Origin Inverter",
+  "تقنية الفقاعات": "Ultra Fine Bubble + مولد فقاعات هوائية",
+  "البخار": "نعم",
+  "واي فاي": "نعم",
+  "فلتر تنقية المياه": "نعم (مضاد للبكتيريا)",
+  "دورة الغسيل السريع": "١٢ دقيقة",
+  "الأبعاد (عرض × عمق × ارتفاع)": "٥٩٥ × ٦١٥ × ٨٥٠ مم",
+  "الوزن الصافي": "٧١ كجم",
+  "بلد المنشأ": "صنع في مصر",
+  "الضمان (المحرك)": "١٠ سنوات",
+  "الضمان (الحلتان)": "١٠ سنوات",
+  "الضمان الكامل": "٦ سنوات"
+ },
+ "specs_short": ["٩ كجم", "١٤٠٠ لفة", "واي فاي", "بخار"],
+ "pros": [
+  "٩ كجم مناسبة لأسرة ٤–٥ أفراد",
+  "ضمان ١٠ سنوات على المحرك والحلتين — من الأطول في السوق المصري",
+  "واي فاي وبخار وتقنية فقاعات دقيقة في نفس الموديل",
+  "سرعة عصر ١٤٠٠ لفة بتقلل وقت التجفيف",
+  "صنع في مصر — توافر قطع الغيار والخدمة أسهل عادةً"
+ ],
+ "cons": [
+  "العمق ٦١٥ مم — أعمق من المتوسط، قيس المكان قبل الشراء",
+  "١٢ برنامج ممكن يكون أكتر من احتياج الاستخدام اليومي",
+  "اللون رمادي غامق بس — مفيش اختيار أبيض في الموديل ده"
+ ],
+ "best_for": "أسرة ٤–٥ أفراد بتغسل ٤–٥ مرات أسبوعيًا ومحتاجة ضمان طويل وتقنية بخار.",
+ "watch_out": "راجع نوع التوصيل والتأريض في دليل المستخدم، وسيب مسافة تهوية حوالين الجهاز.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على توشيبا لايف ستايل مصر",
+   "url": "https://www.toshiba-lifestyle.com/eg/laundry/front-load-washer/toshiba-front-load-washing-machine-9-kg-ultra-fine-bubble-smart-wi-fi-tw-bk100gf4egmk",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": ["تحميل أمامي", "٩ كجم", "واي فاي", "صنع في مصر"],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "toshiba-tw-bk100gf4egmk",
+ "image": "assets/img/products/toshiba-tw-bk100gf4egmk.webp",
+ "image_w": 900,
+ "image_h": 900,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي توشيبا لايف ستايل مصر",
+  "page": "https://www.toshiba-lifestyle.com/eg/laundry/front-load-washer/toshiba-front-load-washing-machine-9-kg-ultra-fine-bubble-smart-wi-fi-tw-bk100gf4egmk",
+  "asset": "https://web-res.midea.com/content/dam/toshiba-aem/eg/eg-new-assets/laundry/front-load-washer/tw-bk100gf4eg(mk)/product-image/A-TW-BK100GF4EG-MK-Front-pc-v1.png/jcr:content/renditions/A-TW-BK100GF4EG-MK-Front-pc-v1.webp",
+  "checked": "2026-12-31"
+ }
+}

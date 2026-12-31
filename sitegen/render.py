@@ -851,7 +851,10 @@ def compare_pairs(products):
 
 
 def compare_slug(a, b):
-    return "compare/%s-vs-%s.html" % (a["slug"], b["slug"])
+    """Canonical, order-independent compare URL: sort by slug so every link to the same
+    pair resolves to the one generated page (order/ties used to produce two different URLs)."""
+    x, y = sorted([a["slug"], b["slug"]])
+    return "compare/%s-vs-%s.html" % (x, y)
 
 
 def render_compare_page(a, b, products):

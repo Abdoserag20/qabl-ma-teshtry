@@ -72,6 +72,17 @@ def main():
         write(path, doc)
         written.append(path)
         urls.append((path, TODAY))
+        # Old builds emitted the pair in product-order, which could be the reverse of the
+        # canonical (slug-sorted) URL. Keep a redirect stub at the reversed URL so no
+        # previously published compare link 404s. Stubs are not added to the sitemap.
+        rev = "compare/%s-vs-%s.html" % (b["slug"], a["slug"])
+        if rev != path:
+            write(rev, '<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">'
+                       '<title>تحويل</title><link rel="canonical" href="%s">'
+                       '<meta name="robots" content="noindex,follow">'
+                       '<meta http-equiv="refresh" content="0;url=%s"></head>'
+                       '<body><h1>المقارنة اتنقلت</h1><p><a href="%s">المقارنة اتنقلت هنا</a></p></body></html>\n'
+                  % (path.replace("compare/", ""), path.replace("compare/", ""), path.replace("compare/", "")))
     for slug in C.CATEGORY_NAMES:
         path, doc = R.render_category(slug, products, pages)
         write(path, doc)

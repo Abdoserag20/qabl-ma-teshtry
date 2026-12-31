@@ -1,0 +1,63 @@
+{
+ "slug": "toshiba-gr-rt559we-pmn6",
+ "name": "ثلاجة توشيبا — ٤١١ لتر إنفرتر",
+ "brand": "Toshiba",
+ "model": "GR-RT559WE-PMN(06)",
+ "category": "refrigerators",
+ "order": 3,
+ "summary": "ثلاجة بابين ٤١١ لتر بموتور Origin Inverter ونظام تبريد بتساقط الهواء، فلتر Pure BIO، وتحكم في الرطوبة، صنع في مصر.",
+ "specs": {
+  "السعة الصافية": "٤١١ لتر",
+  "اللون": "فضي غامق",
+  "نوع الموتور": "Origin Inverter",
+  "نظام التبريد": "تبريد بتساقط الهواء (Air Fall Cooling)",
+  "فلتر Pure BIO": "نعم",
+  "التحكم في الرطوبة": "نعم (مستويان ٦٠٪–٨٠٪)",
+  "تحكم إلكتروني": "لا",
+  "منطقة تبريد": "نعم",
+  "درج خضار كبير": "نعم",
+  "رفوف زجاج آمن": "نعم",
+  "صانع مكعبات ثلج منفصل": "نعم",
+  "درج مستحضرات تجميل": "نعم",
+  "فئة المناخ": "استوائي",
+  "بلد المنشأ": "صنع في مصر",
+  "الأبعاد (عرض × عمق × ارتفاع)": "٧٠٠ × ٦٩١ × ١٧٢٠ مم",
+  "الوزن الصافي": "٨٠ كجم",
+  "الضمان الكامل": "١٠ سنوات"
+ },
+ "specs_short": ["٤١١ لتر", "إنفرتر", "Pure BIO", "صنع في مصر"],
+ "pros": [
+  "٤١١ لتر بمساحة داخلية كبيرة مع أبعاد عرض ٧٠ سم",
+  "موتور Origin Inverter أهدى وأقل استهلاكًا في التشغيل المستمر",
+  "ضمان كامل ١٠ سنوات — من أطول الضمانات في الفئة",
+  "فئة مناخ استوائي مناسبة لجو مصر",
+  "فلتر Pure BIO وتحكم في الرطوبة لتمديد عمر الخضار"
+ ],
+ "cons": [
+  "مفيش تحكم إلكتروني في الحرارة (تحكم ميكانيكي)",
+  "الارتفاع ١٧٢٠ مم — لازم تتأكد من فتحة الباب وارتفاع مكان التركيب",
+  "نظام تبريد بتساقط الهواء، مش توزيع متعدد الاتجاهات زي موديلات أعلى"
+ ],
+ "best_for": "أسرة ٤–٦ أفراد، ومطبخ بمكان عرضه ٧٥ سم على الأقل، ومحتاج ضمان طويل.",
+ "watch_out": "سيب مسافة تهوية حوالين الجهاز، ومتحطش الثلاجة جنب مصدر حرارة مباشر.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على توشيبا لايف ستايل مصر",
+   "url": "https://www.toshiba-lifestyle.com/eg/all-refrigerators/refrigerators/toshiba-411-liter-refrigerator-with-inverter-compressor-and-air-fall-cooling-system-gr-rt559we-pmn6",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": ["نوفروست", "إنفرتر", "٤١١ لتر", "صنع في مصر"],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "toshiba-gr-rt559we-pmn6",
+ "image": "assets/img/products/toshiba-gr-rt559we-pmn6.webp",
+ "image_w": 900,
+ "image_h": 900,
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي توشيبا لايف ستايل مصر",
+  "page": "https://www.toshiba-lifestyle.com/eg/all-refrigerators/refrigerators/toshiba-411-liter-refrigerator-with-inverter-compressor-and-air-fall-cooling-system-gr-rt559we-pmn6",
+  "asset": "https://web-res.midea.com/content/dam/toshiba-aem/eg/eg-new-assets/all-refrigerators/gr-rt559we-pmn(06)/A-gr-rt559we-pmn-06-1.jpg/jcr:content/renditions/A-gr-rt559we-pmn-06-1.webp",
+  "checked": "2026-12-31"
+ }
+}
