@@ -1,76 +1,72 @@
 {
  "slug": "samsung-ww90cgc0edabas",
- "name": "غسالة سامسونج WW5000C — ٩ كجم",
+ "name": "غسالة سامسونج ٩ كجم تحميل أمامي إيكوبابل — WW90CGC0EDABAS",
  "brand": "Samsung",
  "model": "WW90CGC0EDABAS",
  "category": "washing-machines",
- "order": 1,
- "summary": "غسالة تحميل أمامي ٩ كجم بتقنية EcoBubble ومحرك Digital Inverter بضمان ١٠ سنوات على المحرك، مع دعم SmartThings.",
+ "summary": "غسالة تحميل أمامي ٩ كجم بلون أسود كافيار، سرعة عصر ١٤٠٠ لفة، محرك Digital Inverter بضمان ١٠ سنين، ووظائف Ecobubble AI وSmartThings.",
  "specs": {
   "السعة": "٩ كجم",
   "نوع التحميل": "أمامي",
-  "تقنية الفقاعات (EcoBubble)": "نعم",
-  "المحرك": "Digital Inverter",
-  "ضمان المحرك": "١٠ سنوات على المحرك (الأجزاء)",
-  "الأبعاد (عرض × ارتفاع × عمق)": "600 × 850 × 550 مم",
+  "اللون": "أسود كافيار",
+  "سرعة الدوران": "١٤٠٠ لفة/دقيقة",
+  "المحرك": "Digital Inverter (DIT) — ضمان ١٠ سنين على المحرك",
+  "تصنيف كفاءة الطاقة": "A",
+  "تقنية الفقاعات": "Ecobubble AI",
+  "الاتصال": "SmartThings (واي فاي)",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٦٠٠ × ٨٥٠ × ٥٥٠ مم",
   "الوزن الصافي": "٦٥ كجم",
-  "لون الهيكل": "أسود كافيار",
-  "الباب": "باب منحوت أسود",
-  "لوحة العرض": "LED",
-  "فئة كفاءة الطاقة": "A",
-  "بخار صحي (Hygiene Steam)": "نعم",
-  "قفل ضد عبث الأطفال": "نعم",
-  "تأجيل الانتهاء": "نعم",
-  "تنظيف الحوض (Drum Clean)": "نعم",
-  "الاتصال": "Wi-Fi عبر SmartThings"
+  "قفل الأطفال": "نعم",
+  "تأجيل الانتهاء": "نعم"
  },
  "specs_short": [
   "٩ كجم",
-  "EcoBubble",
+  "١٤٠٠ لفة",
   "Digital Inverter",
-  "Wi-Fi"
+  "SmartThings"
  ],
  "pros": [
-  "سعة ٩ كجم مناسبة لعيلة ٤–٥ أفراد وبطانيات صغيرة",
-  "تقنية الفقاعات بتشتغل بكفاءة على درجات حرارة منخفضة، يعني غسيل على البارد أقل استهلاكًا للكهرباء",
-  "ضمان ١٠ سنوات على محرك Digital Inverter (الأجزاء) — أطول من المعتاد",
-  "بخار صحي معلن إنه بيشيل ٩٩.٩٪ من بكتيريا معينة حسب اختبار Intertek المذكور على صفحة المنتج",
-  "تطبيق SmartThings بيوريك استهلاك الطاقة ويقترح دورات أوفر"
+  "٩ كجم حجم مناسب لأسرة ٤–٥ أفراد",
+  "١٤٠٠ لفة عصر يعني هدوم أنشف وقت أقل",
+  "محرك Digital Inverter بضمان ١٠ سنين (الأجزاء على المحرك)",
+  "Ecobubble بتغسل على حرارة أقل — أوفر في الكهرباء",
+  "واي فاي وSmartThings للمتابعة من الموبايل"
  ],
  "cons": [
-  "الأبعاد ٥٥٠ مم عمق — اتأكد إن باب الحمام أو المطبخ بيفتح معاها",
-  "السعة ٩ كجم أقل من احتياج عيلة كبيرة بتغسل أكتر من مرة في اليوم",
-  "الأرقام التسويقية (توفير ٧٠٪ طاقة) بتتحقق في ظروف معملية محددة ومش مضمونة في كل استخدام"
+  "أسود كافيار بيبان عليه التراب والوبرها أسرع من الفضي",
+  "عمق ٥٥٠ مم — قِس مكان الغسالة قبل الشراء",
+  "ضمان الـ١٠ سنين على المحرك بس، مش على الغسالة كلها"
  ],
- "best_for": "عيلة ٤–٥ أفراد عايزة غسالة أمامية بسعة معقولة، وبتغسل على البارد كتير، ومهتمة بضمان طويل على المحرك.",
- "watch_out": "اتأكد من عمق المكان قبل الشراء (٥٥٠ مم + مسافة للخراطيم)، واسأل عن توفر قطع الغيار ومركز الخدمة في محافظتك.",
- "sources": [
-  {
-   "label": "صفحة المنتج على سامسونج مصر",
-   "url": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5000c-front-loading-eco-bubble-smartthings-ai-energy-mode-less-microfiber-cycle-9kg-black-ww90cgc0edabas/",
-   "checked": "2026-12-31"
-  },
-  {
-   "label": "صورة المنتج — الموقع الرسمي Samsung مصر",
-   "url": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5000c-front-loading-eco-bubble-smartthings-ai-energy-mode-less-microfiber-cycle-9kg-black-ww90cgc0edabas/",
-   "checked": "2026-12-31"
-  }
- ],
+ "best_for": "أسرة ٤–٥ أفراد عايزة غسالة أمامي بحجم كبير وضمان محرك طويل.",
+ "watch_out": "الضمان الطويل المعلن ١٠ سنين بيغطي المحرك فقط — باقي الأجزاء ضمانها أقصر، اسأل البائع عن مدة الضمان الكاملة.",
  "tags": [
   "أمامي",
   "إنفرتر",
-  "واي فاي"
+  "٩ كجم"
  ],
- "added": "2026-12-31",
- "updated": "2026-12-31",
+ "added": "2027-01-01",
+ "updated": "2027-01-01",
  "id": "samsung-ww90cgc0edabas",
  "image": "assets/img/products/samsung-ww90cgc0edabas.webp",
+ "image_source": {
+  "label": "صورة المنتج — سامسونج مصر (الموقع الرسمي)",
+  "page": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5000c-front-loading-eco-bubble-smartthings-ai-energy-mode-less-microfiber-cycle-9kg-black-ww90cgc0edabas/",
+  "asset": "https://images.samsung.com/is/image/samsung/p6pim/eg/ww90cgc0edabas/gallery/eg-ww5000c-ww90cgc0edabas-551708240?$1164_776_PNG$",
+  "checked": "2027-01-01"
+ },
+ "order": 10,
  "image_w": 900,
  "image_h": 600,
- "image_source": {
-  "label": "صورة المنتج — الموقع الرسمي Samsung مصر",
-  "page": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5000c-front-loading-eco-bubble-smartthings-ai-energy-mode-less-microfiber-cycle-9kg-black-ww90cgc0edabas/",
-  "asset": "https://images.samsung.com/is/image/samsung/p6pim/eg/ww90cgc0edabas/gallery/eg-ww5000c-ww90cgc0edabas-539287024?$1164_776_PNG$",
-  "checked": "2026-12-31"
- }
+ "sources": [
+  {
+   "label": "صفحة المنتج على سامسونج مصر (الموقع الرسمي)",
+   "url": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5000c-front-loading-eco-bubble-smartthings-ai-energy-mode-less-microfiber-cycle-9kg-black-ww90cgc0edabas/",
+   "checked": "2027-01-01"
+  },
+  {
+   "label": "صورة المنتج — سامسونج مصر",
+   "url": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5000c-front-loading-eco-bubble-smartthings-ai-energy-mode-less-microfiber-cycle-9kg-black-ww90cgc0edabas/",
+   "checked": "2027-01-01"
+  }
+ ]
 }

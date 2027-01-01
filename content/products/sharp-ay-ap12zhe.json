@@ -1,0 +1,65 @@
+{
+ "slug": "sharp-ay-ap12zhe",
+ "name": "تكييف شارب ١.٥ حصان بارد/ساخن ديجيتال بلازما — AY-AP12ZHE",
+ "brand": "Sharp",
+ "model": "AY-AP12ZHE",
+ "category": "air-conditioners",
+ "summary": "تكييف سبليت شارب ١.٥ حصان بارد وساخن، تبريد ١٢٠٠٠ وحدة/ساعة وتسخين ١٣٣٠٠، بتقنية بلازما كلستر وضمان ٥ سنين شامل.",
+ "specs": {
+  "النوع": "سبليت (Split)",
+  "القدرة": "١.٥ حصان",
+  "سعة التبريد": "١٢٠٠٠ BTU/ساعة",
+  "سعة التسخين": "١٣٣٠٠ BTU/ساعة",
+  "اللون": "أبيض",
+  "تقنية تنقية الهواء": "Plasmacluster",
+  "بلد المنشأ": "مصر",
+  "الضمان": "٥ سنين شامل"
+ },
+ "specs_short": [
+  "١.٥ حصان",
+  "بارد وساخن",
+  "١٢٠٠٠ BTU تبريد",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "١.٥ حصان هو المقاس الأنسب لغرفة ١٢–١٦ م² في مصر",
+  "بارد وساخن، يعني بيشتغل صيف وشتا",
+  "ضمان ٥ سنين شامل من الوكيل",
+  "بلازما كلستر لتنقية الهواء"
+ ],
+ "cons": [
+  "ديجيتال مش إنفرتر، فاستهلاك الكهرباء أعلى من موديل إنفرتر",
+  "الصفحة الرسمية مذكورة إنه غير متوفر وقت الفحص"
+ ],
+ "best_for": "غرفة نوم أو ريسبشن صغير محتاج تبريد وتسخين بسعر أقل من الإنفرتر.",
+ "watch_out": "وقت الفحص (١ يناير ٢٠٢٧) الوكيل كان كاتب «غير متوفر» على الصفحة — راجع التوفر قبل ما تتحرك.",
+ "tags": [
+  "سبليت",
+  "بارد وساخن"
+ ],
+ "added": "2027-01-01",
+ "updated": "2027-01-01",
+ "id": "sharp-ay-ap12zhe",
+ "image": "assets/img/products/sharp-ay-ap12zhe.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/pub/en/sharp-split-air-conditioner-1-5-hp-cool-heat-digital-plasmacluster-white-ay-ap12zhe",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/s/h/sharp-split-air-conditioner-1-5-hp-cool-heat-digital-plasmacluster-white-ay-ap12zhe-front3.jpg",
+  "checked": "2027-01-01"
+ },
+ "order": 11,
+ "image_w": 600,
+ "image_h": 600,
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/sharp-split-air-conditioner-1-5-hp-cool-heat-digital-plasmacluster-white-ay-ap12zhe",
+   "checked": "2027-01-01"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب",
+   "url": "https://www.elarabygroup.com/pub/en/sharp-split-air-conditioner-1-5-hp-cool-heat-digital-plasmacluster-white-ay-ap12zhe",
+   "checked": "2027-01-01"
+  }
+ ]
+}

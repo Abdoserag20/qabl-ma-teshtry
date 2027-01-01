@@ -1,0 +1,72 @@
+{
+ "slug": "sharp-ay-xp12yher",
+ "name": "تكييف شارب ١.٥ حصان إنفرتر أحمر بلازما — AY-XP12YHER",
+ "brand": "Sharp",
+ "model": "AY-XP12YHER",
+ "category": "air-conditioners",
+ "summary": "تكييف سبليت شارب ١.٥ حصان بارد وساخن بتقنية الإنفرتر، تبريد ١٢٩٦٦ وحدة/ساعة، واي فاي، تصنيف كفاءة A+++++ وضمان ٥ سنين شامل.",
+ "specs": {
+  "النوع": "سبليت (Split)",
+  "القدرة": "١.٥ حصان",
+  "سعة التبريد": "١٢٩٦٦ BTU/ساعة (٣٥٥٠–١١٩٤٥)",
+  "سعة التسخين": "١٣٣٠٠ BTU/ساعة (٤٠٠٠–١٧٠٠٠)",
+  "التقنية": "إنفرتر",
+  "اللون": "أحمر",
+  "الواي فاي": "نعم — تطبيق SHARP Air Control",
+  "تصنيف كفاءة الطاقة": "A+++++",
+  "نسبة كفاءة الطاقة (EER)": "١٩.١ BTU/H",
+  "الفريون": "R410a",
+  "أبعاد الوحدة الداخلية": "٨٧٩ × ٢٨٩ × ٢٢٩ مم",
+  "أبعاد الوحدة الخارجية": "٧٦٠ × ٥٤٠ × ٢٧٠ مم",
+  "الضمان": "٥ سنين شامل"
+ },
+ "specs_short": [
+  "١.٥ حصان",
+  "إنفرتر",
+  "واي فاي",
+  "A+++++"
+ ],
+ "pros": [
+  "إنفرتر يعني استهلاك كهرباء أقل من الديجيتال على المدى الطويل",
+  "تصنيف كفاءة A+++++ — أعلى تصنيف في الكتالوج",
+  "واي فاي وتحكم من الموبايل",
+  "ضمان ٥ سنين شامل",
+  "مقاس ١.٥ حصان مناسب لغرفة ١٢–١٦ م²"
+ ],
+ "cons": [
+  "اللون الأحمر مش هيمشي مع كل ديكور",
+  "أغلى من موديلات الديجيتال (السعر على صفحة الوكيل)"
+ ],
+ "best_for": "غرفة نوم أو ريسبشن بتستخدم التكييف ساعات طويلة وعايز فاتورة كهرباء أقل.",
+ "watch_out": "الوحدة الداخلية تصنيع تايلاند والخارجية مصر — لو مهم عندك بلد التصنيع، ده موضح في المواصفات.",
+ "tags": [
+  "سبليت",
+  "إنفرتر",
+  "واي فاي"
+ ],
+ "added": "2027-01-01",
+ "updated": "2027-01-01",
+ "id": "sharp-ay-xp12yher",
+ "image": "assets/img/products/sharp-ay-xp12yher.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/pub/en/sharp-split-air-conditioner-1-5-hp-cool-heat-inverter-plasmacluster-red-color-ay-xp12yher",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/s/h/sharp-split-air-conditioner-1-5-hp-cool-heat-inverter-with-plasmacluster-in-red-color-ay-xp12yher-1.jpg",
+  "checked": "2027-01-01"
+ },
+ "order": 12,
+ "image_w": 600,
+ "image_h": 600,
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/sharp-split-air-conditioner-1-5-hp-cool-heat-inverter-plasmacluster-red-color-ay-xp12yher",
+   "checked": "2027-01-01"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب",
+   "url": "https://www.elarabygroup.com/pub/en/sharp-split-air-conditioner-1-5-hp-cool-heat-inverter-plasmacluster-red-color-ay-xp12yher",
+   "checked": "2027-01-01"
+  }
+ ]
+}
