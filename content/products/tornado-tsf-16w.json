@@ -1,0 +1,69 @@
+{
+ "slug": "tornado-tsf-16w",
+ "name": "مروحة استاند تورنيدو ١٦ بوصة — TSF-16W",
+ "brand": "Tornado",
+ "model": "TSF-16W",
+ "category": "fans",
+ "summary": "مروحة استاند ١٦ بوصة بأربع ريش بلاستيك و٣ سرعات، وزن ٨ كجم، بضمان ٥ سنين.",
+ "specs": {
+  "النوع": "مروحة استاند",
+  "الحجم": "١٦ بوصة",
+  "عدد الريش": "٤ ريش بلاستيك",
+  "السرعات": "٣ سرعات",
+  "ريموت كنترول": "بدون",
+  "المؤقت": "لا يوجد",
+  "الوزن الصافي": "٨ كجم",
+  "الوزن الإجمالي": "٩.١ كجم",
+  "بلد المنشأ": "مصر",
+  "الضمان": "٥ سنين شامل",
+  "اللون": "أسود"
+ },
+ "specs_short": [
+  "استاند",
+  "١٦ بوصة",
+  "٣ سرعات",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "استاند بارتفاع قابل للتعديل — بتوزع الهوا على مستوى الجسم",
+  "ضمان ٥ سنين شامل",
+  "صناعة مصرية",
+  "وزن ٨ كجم — ثبات أعلى من المراوح الخفيفة"
+ ],
+ "cons": [
+  "مفيش ريموت ولا تايمر",
+  "مفيش قدرة وات في جدول المواصفات",
+  "٨ كجم — تقيلة في النقل بين الأوض"
+ ],
+ "best_for": "صالة أو غرفة معيشة محتاجة مروحة أرضية ثابتة.",
+ "watch_out": "لو عايز ريموت، شوف مروحة الحائط EPS-16R بدل دي.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/tornado-stand-fan-16-inch-4-plastic-blades-3-speeds-black-color-tsf-16w",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/tornado-stand-fan-16-inch-4-plastic-blades-3-speeds-black-color-tsf-16w",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "استاند",
+  "١٦ بوصة"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-tsf-16w",
+ "image": "assets/img/products/tornado-tsf-16w.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/pub/en/tornado-stand-fan-16-inch-4-plastic-blades-3-speeds-black-color-tsf-16w",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado-stand-fan-16-inch-4-plastic-blades-3-speeds-black-color-tsf-16w.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 16,
+ "image_w": 600,
+ "image_h": 600
+}

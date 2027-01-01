@@ -1,0 +1,71 @@
+{
+ "slug": "tornado-ttf-65",
+ "name": "مروحة تاور تورنيدو ٦٥ وات بريموت — TTF-65",
+ "brand": "Tornado",
+ "model": "TTF-65",
+ "category": "fans",
+ "summary": "مروحة تاور ٦٥ وات بثلاث سرعات وريموت كنترول وشاشة لمس ومؤقت حتى ٨ ساعات، بضمان سنة.",
+ "specs": {
+  "النوع": "مروحة تاور",
+  "القدرة": "٦٥ وات",
+  "السرعات": "٣ سرعات اختيارية",
+  "التحكم": "شاشة لمس + ريموت كنترول",
+  "المؤقت": "حتى ٨ ساعات",
+  "زاوية الدوران": "حتى ٨٠°",
+  "فلتر داخلي": "نعم",
+  "الجهد": "٢٢٠–٢٣٠ فولت / ٥٠–٦٠ هرتز",
+  "الأبعاد (عرض × طول)": "٢٩٠ × ٩٨٩ مم",
+  "الوزن الصافي": "٤ كجم",
+  "بلد المنشأ": "الصين",
+  "الضمان": "سنة شاملة",
+  "اللون": "أسود"
+ },
+ "specs_short": [
+  "تاور",
+  "٦٥ وات",
+  "ريموت",
+  "مؤقت ٨ ساعات"
+ ],
+ "pros": [
+  "تاور — مساحة أرضية صغيرة وحركة هواء موزعة على ارتفاع",
+  "ريموت كنترول وشاشة لمس ومؤقت حتى ٨ ساعات",
+  "٦٥ وات — استهلاك كهربا منخفض",
+  "فلتر داخلي بيقلل الأتربة"
+ ],
+ "cons": [
+  "ضمان سنة واحدة بس — أقل من مراوح تورنيدو التانية (٥ سنين)",
+  "صناعة صينية",
+  "الأبعاد ٢٩٠ × ٩٨٩ مم — محتاجة ركنة"
+ ],
+ "best_for": "غرفة معيشة أو مكتب عايز مروحة هادية الشكل بمساحة صغيرة.",
+ "watch_out": "قارن مع مروحة الاستاند TSF-16W: التانية ضمانها ٥ سنين بس مفيش ريموت.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-tower-fan-3-speeds-remote-control-black-color-ttf-65",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-tower-fan-3-speeds-remote-control-black-color-ttf-65",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "تاور",
+  "ريموت"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-ttf-65",
+ "image": "assets/img/products/tornado-ttf-65.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/ar/tornado-tower-fan-3-speeds-remote-control-black-color-ttf-65",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado-tower-fan-3-speeds-remote-black-ttf-65-side-left.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 12,
+ "image_w": 600,
+ "image_h": 600
+}

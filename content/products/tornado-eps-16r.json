@@ -1,0 +1,69 @@
+{
+ "slug": "tornado-eps-16r",
+ "name": "مروحة حائط تورنيدو ١٦ بوصة بريموت — EPS-16R",
+ "brand": "Tornado",
+ "model": "EPS-16R",
+ "category": "fans",
+ "summary": "مروحة حائط ١٦ بوصة بأربع ريش بلاستيك و٣ سرعات وريموت وتايمر حتى ٨ ساعات، كفاءة (A)، بضمان ٥ سنين.",
+ "specs": {
+  "النوع": "مروحة حائط",
+  "الحجم": "١٦ بوصة",
+  "عدد الريش": "٤ ريش بلاستيك",
+  "السرعات": "٣ سرعات",
+  "ريموت كنترول": "نعم",
+  "المؤقت": "حتى ٨ ساعات",
+  "مستوى كفاءة الطاقة": "(A)",
+  "الوزن الصافي": "٥ كجم",
+  "الوزن الإجمالي": "٥.٣٦ كجم",
+  "الضمان": "٥ سنين شامل",
+  "اللون": "أسود"
+ },
+ "specs_short": [
+  "حائط",
+  "ريموت",
+  "تايمر ٨ ساعات",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "حائط — مش بتاخد مساحة أرضية، مناسبة للمطابخ والمحلات",
+  "ريموت كنترول وتايمر حتى ٨ ساعات",
+  "كفاءة طاقة (A)",
+  "ضمان ٥ سنين شامل"
+ ],
+ "cons": [
+  "محتاجة تركيب على الحيطة",
+  "مفيش قدرة وات في جدول المواصفات",
+  "١٦ بوصة — مناسبة لغرفة متوسطة مش صالة كبيرة"
+ ],
+ "best_for": "مطبخ أو محل أو غرفة صغيرة عايزة مروحة بعيد عن الأرض.",
+ "watch_out": "اتأكد من مكان التثبيت وارتفاعه قبل الشراء.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/tornado-wall-fan-16-inch-4-plastic-blades-remote-control-black-color-eps-16r",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/tornado-wall-fan-16-inch-4-plastic-blades-remote-control-black-color-eps-16r",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "حائط",
+  "ريموت"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-eps-16r",
+ "image": "assets/img/products/tornado-eps-16r.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/pub/en/tornado-wall-fan-16-inch-4-plastic-blades-remote-control-black-color-eps-16r",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado-wall-fan-16-inch-4-plastic-blades-remote-control-black-color-eps-16r-front_remote.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 14,
+ "image_w": 600,
+ "image_h": 600
+}

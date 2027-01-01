@@ -1,0 +1,68 @@
+{
+ "slug": "tornado-tof-49y",
+ "name": "مروحة كاريوكا تورنيدو ١٦ بوصة — TOF-49Y",
+ "brand": "Tornado",
+ "model": "TOF-49Y",
+ "category": "fans",
+ "summary": "مروحة كاريوكا ١٦ بوصة بأربع ريش بلاستيك و٣ سرعات، كفاءة طاقة (A)، بضمان ٥ سنين.",
+ "specs": {
+  "النوع": "مروحة كاريوكا",
+  "الحجم": "١٦ بوصة",
+  "عدد الريش": "٤ ريش بلاستيك",
+  "السرعات": "٣ سرعات",
+  "ريموت كنترول": "بدون",
+  "مستوى كفاءة الطاقة": "(A) — كفاءة عالية واستهلاك كهربا أقل",
+  "الوزن الصافي": "٤.٩ كجم",
+  "بلد المنشأ": "مصر",
+  "الضمان": "٥ سنين شامل",
+  "اللون": "أبيض"
+ },
+ "specs_short": [
+  "كاريوكا",
+  "١٦ بوصة",
+  "كفاءة (A)",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "كفاءة طاقة (A) — من أعلى الفئات، استهلاك كهربا أقل",
+  "ضمان ٥ سنين شامل",
+  "وزن ٤.٩ كجم — خفيفة وسهلة النقل",
+  "صناعة مصرية"
+ ],
+ "cons": [
+  "مفيش ريموت ولا تايمر",
+  "مفيش قدرة وات مذكورة في جدول المواصفات",
+  "١٦ بوصة — مش هتغطي صالة كبيرة لوحدها"
+ ],
+ "best_for": "غرفة نوم أو غرفة صغيرة محتاجة مروحة اقتصادية بضمان طويل.",
+ "watch_out": "اسأل عن القدرة بالوات من التاجر لأنها مش في الجدول.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/tornado-orbit-fan-16-inch-4-blades-white-tof-49y",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/tornado-orbit-fan-16-inch-4-blades-white-tof-49y",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "كاريوكا",
+  "١٦ بوصة"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-tof-49y",
+ "image": "assets/img/products/tornado-tof-49y.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/pub/en/tornado-orbit-fan-16-inch-4-blades-white-tof-49y",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado-orbit-fan-16-inch-4-blades-white-tof-49y-up-angel.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 13,
+ "image_w": 600,
+ "image_h": 600
+}

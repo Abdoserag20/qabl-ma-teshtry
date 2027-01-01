@@ -1,0 +1,67 @@
+{
+ "slug": "tornado-tvc-160sp",
+ "name": "مكنسة تورنيدو ١٦٠٠ وات فلتر مضاد للبكتيريا — TVC-160SP",
+ "brand": "Tornado",
+ "model": "TVC-160SP",
+ "category": "vacuum-cleaners",
+ "summary": "مكنسة كهربائية ١٦٠٠ وات بسعة ٤ لتر وفلتر مضاد للبكتيريا، وزن ٤.٧ كجم، بضمان سنة.",
+ "specs": {
+  "القدرة": "١٦٠٠ وات",
+  "سعة الأتربة": "٤ لتر",
+  "الفلتر": "مضاد للبكتيريا",
+  "طول السلك": "٤.٥ متر",
+  "مستوى كفاءة الطاقة": "(G)",
+  "الوزن الصافي": "٤.٧ كجم",
+  "بلد المنشأ": "مصر",
+  "الضمان": "سنة شاملة",
+  "اللون": "أسود"
+ },
+ "specs_short": [
+  "١٦٠٠ وات",
+  "٤ لتر",
+  "فلتر مضاد للبكتيريا",
+  "ضمان سنة"
+ ],
+ "pros": [
+  "سعة ٤ لتر — أكبر من المكنسا ٢.٢ و٣.٥ لتر",
+  "فلتر مضاد للبكتيريا",
+  "وزن ٤.٧ كجم",
+  "صناعة مصرية"
+ ],
+ "cons": [
+  "كفاءة الطاقة (G)",
+  "سلك ٤.٥ متر — أقصر من ٥ متر",
+  "مفيش قوة شفط مذكورة في جدول المواصفات"
+ ],
+ "best_for": "بيت متوسط محتاج سعة كبيرة وفلتر صحي بسعر اقتصادي.",
+ "watch_out": "اسأل عن قوة الشفط بالوات من التاجر لأنها مش مذكورة في الجدول.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/tornado-vacuum-cleaner-1600-watt-anti-bacteria-filter-black-tvc-160sp",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/tornado-vacuum-cleaner-1600-watt-anti-bacteria-filter-black-tvc-160sp",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "١٦٠٠ وات",
+  "٤ لتر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-tvc-160sp",
+ "image": "assets/img/products/tornado-tvc-160sp.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/pub/en/tornado-vacuum-cleaner-1600-watt-anti-bacteria-filter-black-tvc-160sp",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado-vacuum-cleaner-1600-watt-anti-bacteria-filter-black-tvc-160sp.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 8,
+ "image_w": 600,
+ "image_h": 600
+}

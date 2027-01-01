@@ -1,0 +1,68 @@
+{
+ "slug": "tornado-tvc-1600mr",
+ "name": "مكنسة تورنيدو ١٦٠٠ وات فلتر HEPA — TVC-1600MR",
+ "brand": "Tornado",
+ "model": "TVC-1600MR",
+ "category": "vacuum-cleaners",
+ "summary": "مكنسة كهربائية ١٦٠٠ وات بسعة ٣.٥ لتر وفلتر HEPA، وزن ٤.٨ كجم، بضمان سنة.",
+ "specs": {
+  "القدرة": "١٦٠٠ وات",
+  "سعة الأتربة": "٣.٥ لتر",
+  "الفلتر": "HEPA",
+  "طول السلك": "٥ متر",
+  "مستوى كفاءة الطاقة": "(E)",
+  "الوزن الصافي": "٤.٨ كجم",
+  "الوزن الإجمالي": "٧.٢ كجم",
+  "بلد المنشأ": "مصر",
+  "الضمان": "سنة شاملة",
+  "اللون": "أسود × أحمر"
+ },
+ "specs_short": [
+  "١٦٠٠ وات",
+  "HEPA",
+  "٣.٥ لتر",
+  "ضمان سنة"
+ ],
+ "pros": [
+  "فلتر HEPA مع ١٦٠٠ وات — توازن بين الشفط والتنقية",
+  "كفاءة طاقة (E) — أعلى من (G) في المكنسا التانية",
+  "سعة ٣.٥ لتر وسط بين ٢.٢ و٤ لتر",
+  "صناعة مصرية"
+ ],
+ "cons": [
+  "ضمان سنة واحدة",
+  "الوزن الإجمالي ٧.٢ كجم مع العلبة",
+  "مفيش قوة شفط في الجدول"
+ ],
+ "best_for": "شقة متوسطة محتاجة فلتر HEPA وقدرة أعلى من ١٤٠٠ وات.",
+ "watch_out": "قارن مع TVC-1400C: نفس الفلتر بس قدرة أعلى وسعة أكبر.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-vacuum-cleaner-1600-watt-hepa-filter-black-x-red-tvc-1600mr",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-vacuum-cleaner-1600-watt-hepa-filter-black-x-red-tvc-1600mr",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "HEPA",
+  "١٦٠٠ وات"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-tvc-1600mr",
+ "image": "assets/img/products/tornado-tvc-1600mr.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/ar/tornado-vacuum-cleaner-1600-watt-hepa-filter-black-x-red-tvc-1600mr",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado-vacuum-cleaner-1600-watt-hepa-filter-black-x-red-tvc-1600mr.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 9,
+ "image_w": 600,
+ "image_h": 600
+}

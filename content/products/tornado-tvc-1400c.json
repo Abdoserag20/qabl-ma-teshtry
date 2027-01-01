@@ -1,0 +1,71 @@
+{
+ "slug": "tornado-tvc-1400c",
+ "name": "مكنسة تورنيدو ١٤٠٠ وات بفلتر HEPA — TVC-1400C",
+ "brand": "Tornado",
+ "model": "TVC-1400C",
+ "category": "vacuum-cleaners",
+ "summary": "مكنسة كهربائية ١٤٠٠ وات بقوة شفط ٢٠٠ وات وسعة ٢.٢ لتر وفلتر HEPA، وزن ٤.٢ كجم، بضمان سنة.",
+ "specs": {
+  "القدرة": "١٤٠٠ وات",
+  "قوة الشفط": "٢٠٠ وات",
+  "سعة وعاء الأتربة": "٢.٢ لتر",
+  "الفلتر": "HEPA (تنقية ٩٩.٩٪)",
+  "طول السلك": "٥ متر",
+  "سحب السلك": "تلقائي (بكرة)",
+  "الجهد": "٢٢٠–٢٤٠ فولت",
+  "مستوى كفاءة الطاقة": "(G)",
+  "الأبعاد (عرض × طول × ارتفاع)": "٣٢٠ × ٢٧٠ × ٤٢٠ مم",
+  "الوزن الصافي": "٤.٢ كجم",
+  "بلد المنشأ": "تركيا",
+  "الضمان": "سنة شاملة",
+  "اللون": "أحمر × أسود"
+ },
+ "specs_short": [
+  "١٤٠٠ وات",
+  "HEPA",
+  "سحب سلك تلقائي",
+  "٤.٢ كجم"
+ ],
+ "pros": [
+  "فلتر HEPA بينقي الهوا الخارج بنسبة ٩٩.٩٪ حسب المصنّع — مهم لو فيه حساسية",
+  "وزن ٤.٢ كجم — خفيفة وسهلة في التنقل",
+  "سحب سلك تلقائي وذراع تليسكوبيك معدني",
+  "صناعة تركية"
+ ],
+ "cons": [
+  "سعة ٢.٢ لتر صغيرة — تفريغ متكرر",
+  "كفاءة الطاقة (G) — من الفئات الأقل كفاءة",
+  "١٤٠٠ وات أضعف من مكنسة ٢٢٠٠ وات"
+ ],
+ "best_for": "شقة صغيرة أو غرفة واحدة، ومحتاج فلتر HEPA للتنفس.",
+ "watch_out": "لو عندك سجاد كتير، ٢٠٠ وات شفط ممكن متكونش كافية — شوف موديل أقوى.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-vacuum-cleaner-cyclone-1400-watt-hepa-filter-red-x-black-tvc-1400c",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-vacuum-cleaner-cyclone-1400-watt-hepa-filter-red-x-black-tvc-1400c",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "HEPA",
+  "١٤٠٠ وات"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-tvc-1400c",
+ "image": "assets/img/products/tornado-tvc-1400c.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/ar/tornado-vacuum-cleaner-cyclone-1400-watt-hepa-filter-red-x-black-tvc-1400c",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado-vacuum-cleaner-1400-watt-hepa-filter-red-x-black-tvc-1400c.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 7,
+ "image_w": 600,
+ "image_h": 600
+}
