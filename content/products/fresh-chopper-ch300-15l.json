@@ -1,0 +1,64 @@
+{
+ "slug": "fresh-chopper-ch300-15l",
+ "name": "فرّامة فريش CH-300 — ٣٠٠ وات ١.٥ لتر",
+ "brand": "Fresh",
+ "model": "CH-300",
+ "category": "kitchen-appliances",
+ "summary": "فرّامة كهربائية ٣٠٠ وات بسعة ١.٥ لتر، بضمان سنة.",
+ "specs": {
+  "السعة": "١.٥ لتر",
+  "القدرة": "٣٠٠ وات",
+  "اللون": "متعدد",
+  "موديل المصنّع": "CH-300",
+  "كود الموديل": "500017231",
+  "الضمان": "سنة"
+ },
+ "specs_short": [
+  "٣٠٠ وات",
+  "١.٥ لتر",
+  "ضمان سنة",
+  "حجم صغير"
+ ],
+ "pros": [
+  "١.٥ لتر — مقاس مناسب لمطبخ صغير",
+  "٣٠٠ وات — استهلاك كهربا أقل من الفرّامات ٦٠٠ وات",
+  "حجم صغير بياخد مساحة قليلة على الرصّة",
+  "ضمان سنة"
+ ],
+ "cons": [
+  "٣٠٠ وات مش هتفرم لحمة كتير بسرعة — مناسبة للبصل والثوم والأعشاب",
+  "مفيش عدد شفرات ولا سرعات في صفحة المنتج",
+  "اللون «متعدد» — مش موضّح اللون الفعلي"
+ ],
+ "best_for": "مطبخ صغير أو استخدام خفيف للفرم السريع.",
+ "watch_out": "لو بتفرم لحمة أو كميات كبيرة، ٣٠٠ وات هتبقى ضعيفة — شوف ٦٠٠ وات.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-chopper-ch-300-1-5-liters-300-w",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-chopper-ch-300-1-5-liters-300-w",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "فرّامة",
+  "١.٥ لتر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-chopper-ch300-15l",
+ "image": "assets/img/products/fresh-chopper-ch300-15l.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-chopper-ch-300-1-5-liters-300-w",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/c/h/chopper-blue.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 9,
+ "image_w": 900,
+ "image_h": 900
+}

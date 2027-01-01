@@ -1,0 +1,65 @@
+{
+ "slug": "delonghi-magnifica-s-smart-ecam25023",
+ "name": "ماكينة قهوة ديلونجي Magnifica S Smart — ECAM250.23.SB",
+ "brand": "De'Longhi",
+ "model": "ECAM250.23.SB",
+ "category": "coffee-machines",
+ "summary": "ماكينة أوتوماتيك من الحبوب بـ٤ مشروبات بلمسة واحدة ومطحنة ستانلس مخروطية قابلة للتعديل، بلون فضي وأسود.",
+ "specs": {
+  "النوع": "أوتوماتيك من الحبوب",
+  "مشروبات بلمسة واحدة": "٤",
+  "المطحنة": "ستانلس مخروطية بدرجة طحن قابلة للتعديل",
+  "الطحن": "قبل التحضير مباشرة",
+  "التحكم في الحرارة": "نعم",
+  "اللون": "فضي × أسود",
+  "الموديل": "ECAM250.23.SB"
+ },
+ "specs_short": [
+  "٤ مشروبات",
+  "مطحنة مخروطية",
+  "ضبط الحرارة",
+  "فضي × أسود"
+ ],
+ "pros": [
+  "مطحنة ستانلس مخروطية — أطول عمرًا وأثبت في درجة الطحن من الشفرات",
+  "درجة الطحن قابلة للتعديل — تقدر تغيّر الطعم حسب نوع البن",
+  "٤ مشروبات بلمسة واحدة",
+  "بتطحن الحبوب لحظة التحضير"
+ ],
+ "cons": [
+  "٤ مشروبات بس — أقل من ECAM290 (٥)",
+  "منفاخ الحليب مش موضّح إنه أوتوماتيك",
+  "مفيش أرقام سعة أو قدرة في صفحة المنتج"
+ ],
+ "best_for": "حد عايز أوتوماتيك بمطحنة كويسة وأقل من موديلات Evo في السعر.",
+ "watch_out": "اسأل التاجر عن منظومة الحليب المرفقة (منفاخ تقليدي ولا أوتوماتيك).",
+ "sources": [
+  {
+   "label": "صفحة المنتج على De'Longhi",
+   "url": "https://www.delonghi.com/en-eg/p/magnifica-s-smart-magnifica-s-smart-automatic-bean-to-cup-coffee-machine-ecam250.23.sb/ECAM250.23.SB.html",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي De'Longhi",
+   "url": "https://www.delonghi.com/en-eg/p/magnifica-s-smart-magnifica-s-smart-automatic-bean-to-cup-coffee-machine-ecam250.23.sb/ECAM250.23.SB.html",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "أوتوماتيك",
+  "مطحنة مخروطية"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "delonghi-magnifica-s-smart-ecam25023",
+ "image": "assets/img/products/delonghi-magnifica-s-smart-ecam25023.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي De'Longhi",
+  "page": "https://www.delonghi.com/en-eg/p/magnifica-s-smart-magnifica-s-smart-automatic-bean-to-cup-coffee-machine-ecam250.23.sb/ECAM250.23.SB.html",
+  "asset": "https://dam.delonghi.com/902x902/assets/130840",
+  "checked": "2026-12-31"
+ },
+ "order": 11,
+ "image_w": 900,
+ "image_h": 900
+}

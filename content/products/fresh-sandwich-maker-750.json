@@ -1,0 +1,66 @@
+{
+ "slug": "fresh-sandwich-maker-750",
+ "name": "صانعة ساندويتش فريش ٣×١ — ٧٥٠ وات",
+ "brand": "Fresh",
+ "model": "Sandwich Maker 750W Matt",
+ "category": "kitchen-appliances",
+ "summary": "صانعة ساندويتش ٣×١ بقدرة ٧٥٠ وات، عرض ٢٢٤ مم وعمق ١٢٥ مم، بضمان سنتين.",
+ "specs": {
+  "القدرة": "٧٥٠ وات",
+  "النوع": "٣ × ١ (قوالب قابلة للتغيير)",
+  "العرض": "٢٢٤ مم",
+  "العمق": "١٢٥ مم",
+  "اللون": "أسود مط",
+  "موديل المصنّع": "Sandwich Maker 750W Matt",
+  "كود الموديل": "500018728",
+  "الضمان": "سنتان"
+ },
+ "specs_short": [
+  "٧٥٠ وات",
+  "٣×١",
+  "أسود مط",
+  "ضمان سنتين"
+ ],
+ "pros": [
+  "٧٥٠ وات — استهلاك أقل من نسخة ١٢٠٠ وات",
+  "٣×١ — أكتر من قالب في جهاز",
+  "مقاس ٢٢٤ × ١٢٥ مم — أصغر، بيوفر مساحة",
+  "ضمان سنتين"
+ ],
+ "cons": [
+  "٧٥٠ وات أبطأ في التسخين من ١٢٠٠ وات",
+  "مش موضّح القوالب المرفقة",
+  "الأسود المط بيبان عليه البصمات"
+ ],
+ "best_for": "مطبخ صغير أو استخدام خفيف لساندويتش واحد أو اتنين.",
+ "watch_out": "قارن ٧٥٠ مع ١٢٠٠ وات: الفرق في سرعة التسخين واستهلاك الكهربا.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-sandwich-maker-3-1-750-watt-black-matt",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-sandwich-maker-3-1-750-watt-black-matt",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "صانعة ساندويتش",
+  "٧٥٠ وات"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-sandwich-maker-750",
+ "image": "assets/img/products/fresh-sandwich-maker-750.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-sandwich-maker-3-1-750-watt-black-matt",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/s/a/sandwich_maker_black_retouched_1_.png",
+  "checked": "2026-12-31"
+ },
+ "order": 11,
+ "image_w": 900,
+ "image_h": 900
+}

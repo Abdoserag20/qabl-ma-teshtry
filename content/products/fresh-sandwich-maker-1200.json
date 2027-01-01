@@ -1,0 +1,66 @@
+{
+ "slug": "fresh-sandwich-maker-1200",
+ "name": "صانعة ساندويتش فريش ٣×١ — ١٢٠٠ وات",
+ "brand": "Fresh",
+ "model": "Sandwich Maker 1200W Black",
+ "category": "kitchen-appliances",
+ "summary": "صانعة ساندويتش ٣×١ بقدرة ١٢٠٠ وات، عرض ٢٨٥ مم وعمق ١٥٢ مم، بضمان سنتين.",
+ "specs": {
+  "القدرة": "١٢٠٠ وات",
+  "النوع": "٣ × ١ (قوالب قابلة للتغيير)",
+  "العرض": "٢٨٥ مم",
+  "العمق": "١٥٢ مم",
+  "اللون": "أسود",
+  "موديل المصنّع": "Sandwich Maker 1200W Black",
+  "كود الموديل": "500022184",
+  "الضمان": "سنتان"
+ },
+ "specs_short": [
+  "١٢٠٠ وات",
+  "٣×١",
+  "أسود",
+  "ضمان سنتين"
+ ],
+ "pros": [
+  "٣×١ — أكتر من قالب في جهاز واحد (ساندويتش + جريل + وافل حسب القوالب)",
+  "١٢٠٠ وات — تسخين سريع وقشرة مقرمشة",
+  "ضمان سنتين",
+  "أسود بمقاس ٢٨٥ × ١٥٢ مم — بياخد مساحة معقولة"
+ ],
+ "cons": [
+  "١٢٠٠ وات بتسحب كهربا — متشغلهاش على مشترك مع أجهزة تانية",
+  "صفحة المنتج مش بتذكر القوالب اللي جوه العلبة",
+  "مفيش مؤشر حرارة أو تنظيم حرارة مذكور"
+ ],
+ "best_for": "أسرة بتحب ساندويتشات مشوية أو جريل في البيت.",
+ "watch_out": "اتأكد من القوالب المرفقة في العلبة قبل الشراء.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-sandwich-maker-3-1-1200-watt-black",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-sandwich-maker-3-1-1200-watt-black",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "صانعة ساندويتش",
+  "٣×١"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-sandwich-maker-1200",
+ "image": "assets/img/products/fresh-sandwich-maker-1200.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-sandwich-maker-3-1-1200-watt-black",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/s/a/sandwich_maker_1200_w_black_2_.png",
+  "checked": "2026-12-31"
+ },
+ "order": 10,
+ "image_w": 900,
+ "image_h": 900
+}

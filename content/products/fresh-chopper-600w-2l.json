@@ -1,0 +1,64 @@
+{
+ "slug": "fresh-chopper-600w-2l",
+ "name": "فرّامة فريش ٦٠٠ وات — ٢ لتر",
+ "brand": "Fresh",
+ "model": "Chopper Black 600W",
+ "category": "kitchen-appliances",
+ "summary": "فرّامة كهربائية ٦٠٠ وات بسعة ٢ لتر، بلون أسود، بضمان سنة.",
+ "specs": {
+  "السعة": "٢ لتر",
+  "القدرة": "٦٠٠ وات",
+  "اللون": "أسود",
+  "موديل المصنّع": "Chopper Black 600W",
+  "كود الموديل": "500017180",
+  "الضمان": "سنة"
+ },
+ "specs_short": [
+  "٦٠٠ وات",
+  "٢ لتر",
+  "أسود",
+  "ضمان سنة"
+ ],
+ "pros": [
+  "٢ لتر — سعة كبيرة تفرم كمية بصل أو لحمة مرة واحدة",
+  "٦٠٠ وات — قدرة كافية للفرم اليومي",
+  "أسود — أقل في إظهار البقع",
+  "سعر اقتصادي"
+ ],
+ "cons": [
+  "ضمان سنة واحدة بس",
+  "صفحة المنتج مش بتذكر عدد الشفرات ولا السرعات",
+  "٦٠٠ وات محتاجة مقبس يتحمل مع أجهزة تانية"
+ ],
+ "best_for": "مطبخ بيحتاج فرم بصل وثوم ولحمة بكميات متوسطة.",
+ "watch_out": "اتأكد من عدد الشفرات والسرعات من التاجر قبل الشراء.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-chopper-black-2-liters-600-w",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-chopper-black-2-liters-600-w",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "فرّامة",
+  "٢ لتر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-chopper-600w-2l",
+ "image": "assets/img/products/fresh-chopper-600w-2l.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-chopper-black-2-liters-600-w",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/_/2/_2.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 8,
+ "image_w": 900,
+ "image_h": 900
+}
