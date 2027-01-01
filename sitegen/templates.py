@@ -83,12 +83,17 @@ def csp():
     Only our own origin, our own fonts, and the Supabase API may be used."""
     g = (" https://www.googletagmanager.com https://www.google-analytics.com"
          " https://pagead2.googlesyndication.com https://partner.googleadservices.com"
-         " https://googleads.g.doubleclick.net https://tpc.googlesyndication.com")
+         " https://googleads.g.doubleclick.net https://tpc.googlesyndication.com"
+         " https://*.googlesyndication.com https://securepubads.g.doubleclick.net"
+         " https://*.doubleclick.net https://adservice.google.com"
+         " https://fundingchoicesmessages.google.com")
     return ("default-src 'self'; base-uri 'self'; object-src 'none'; "
             "img-src 'self' data:" + g + "; font-src 'self'; style-src 'self' 'unsafe-inline'; "
             "script-src 'self' 'unsafe-inline'" + g + "; "
             "connect-src 'self' " + C.SUPABASE_URL.rstrip("/") + g + "; "
             "frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com"
+            " https://*.googlesyndication.com https://securepubads.g.doubleclick.net"
+            " https://*.doubleclick.net https://fundingchoicesmessages.google.com"
             " https://www.google.com; "
             "form-action 'self'; upgrade-insecure-requests")
 

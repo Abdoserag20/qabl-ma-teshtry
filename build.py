@@ -213,11 +213,18 @@ def check():
 
 
 def write_ads_txt(out):
-    """ads.txt at the site root. Kept honest: no seller lines until an ad network approves us."""
+    """ads.txt for this site path. Comments only until the AdSense publisher ID exists.
+
+    Google reads ads.txt from the DOMAIN root (abdoserag20.github.io/ads.txt), which lives in
+    the user's root repository — this copy under /qabl-ma-teshtry/ is informational and must
+    not claim an authorised seller that does not exist yet.
+    """
     import os
     with open(os.path.join(out, "ads.txt"), "w", encoding="utf-8") as f:
         f.write("# ads.txt — qabl-ma-teshtry\n")
-        f.write("# No authorised seller yet. Real lines go here only after an ad network approves the publisher.\n")
+        f.write("# لا يوجد بائع إعلانات معتمد لحد الآن. السطر الحقيقي بيتكتب في جذر الدومين\n")
+        f.write("# https://abdoserag20.github.io/ads.txt بعد ما يظهر Publisher ID في AdSense:\n")
+        f.write("# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0\n")
 
 
 def write_security_txt(out):
