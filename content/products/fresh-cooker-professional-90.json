@@ -1,0 +1,68 @@
+{
+ "slug": "fresh-cooker-professional-90",
+ "name": "بوتاجاز فريش Professional ستانلس ٩٠×٦٠",
+ "brand": "Fresh",
+ "model": "Professional",
+ "category": "cookers",
+ "summary": "بوتاجاز فريش Professional مقاس ٩٠×٦٠×٨٥ سم بلون ستانلس، فرن بمروحة وأمان ودرج تسخين، بضمان ٥ سنين.",
+ "specs": {
+  "المقاس": "٩٠ × ٦٠ سم",
+  "الارتفاع": "٨٥ سم",
+  "الأمان": "نعم",
+  "الفرن": "فرن بمروحة (Oven Fan)",
+  "الشعلات": "شعلات كوب (Cup Burners)",
+  "درج التسخين": "نعم (Warming Drawer)",
+  "اللون": "ستانلس",
+  "موديل المصنّع": "Professional",
+  "كود الموديل": "500000095",
+  "الضمان": "٥ سنين"
+ },
+ "specs_short": [
+  "٩٠×٦٠",
+  "ستانلس",
+  "فرن بمروحة",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "ستانلس ستيل — شكل احترافي وسهل التنظيف",
+  "فرن بمروحة وأمان ودرج تسخين",
+  "٩٠ سم عرض لأسرة كبيرة",
+  "ضمان ٥ سنين"
+ ],
+ "cons": [
+  "مفيش عدد شعلات في الجدول",
+  "ستانلس بيبان عليه البصمات",
+  "محتاج مساحة ٩٠ سم"
+ ],
+ "best_for": "مطبخ واسع بديكور ستانلس.",
+ "watch_out": "قِس فتحة المطبخ واسأل عن عدد الشعلات.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-gas-cooker-professional-stainless-90",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-gas-cooker-professional-stainless-90",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٩٠×٦٠",
+  "ستانلس"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-cooker-professional-90",
+ "image": "assets/img/products/fresh-cooker-professional-90.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-gas-cooker-professional-stainless-90",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/f/r/fresh_gas_cooker_professional_stainless_90.png",
+  "checked": "2026-12-31"
+ },
+ "order": 19,
+ "image_w": 900,
+ "image_h": 900
+}

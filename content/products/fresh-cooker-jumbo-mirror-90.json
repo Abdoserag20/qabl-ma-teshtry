@@ -1,0 +1,68 @@
+{
+ "slug": "fresh-cooker-jumbo-mirror-90",
+ "name": "بوتاجاز فريش Jumbo Mirror Plus ٩٠×٦٠ أسود",
+ "brand": "Fresh",
+ "model": "Jumbo Mirror Plus",
+ "category": "cookers",
+ "summary": "بوتاجاز فريش Jumbo Mirror Plus مقاس ٩٠×٦٠×٨٥ سم بلون أسود، فرن بمروحة وأمان ودرج تسخين، بضمان ٥ سنين.",
+ "specs": {
+  "المقاس": "٩٠ × ٦٠ سم",
+  "الارتفاع": "٨٥ سم",
+  "الأمان": "نعم",
+  "الفرن": "فرن بمروحة (Oven Fan)",
+  "الشعلات": "شعلات كوب (Cup Burners)",
+  "درج التسخين": "نعم (Warming Drawer)",
+  "اللون": "أسود",
+  "موديل المصنّع": "Jumbo Mirror Plus",
+  "كود الموديل": "500012847",
+  "الضمان": "٥ سنين"
+ },
+ "specs_short": [
+  "٩٠×٦٠",
+  "أسود",
+  "فرن بمروحة",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "٩٠ سم عرض — سطح طبخ واسع",
+  "أسود — بيستحمل البقع أحسن من الستانلس",
+  "فرن بمروحة وأمان ودرج تسخين",
+  "ضمان ٥ سنين"
+ ],
+ "cons": [
+  "٩٠ سم محتاج مساحة مطبخ",
+  "مفيش عدد شعلات مذكور في الجدول",
+  "الأسود بيبان عليه الغبار"
+ ],
+ "best_for": "أسرة كبيرة عايزة بوتاجاز ٩٠ سم بلون غامق.",
+ "watch_out": "اسأل عن عدد الشعلات وقِس فتحة المطبخ قبل الشراء.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-gas-cooker-jumbo-mirror-plus-90-60",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-gas-cooker-jumbo-mirror-plus-90-60",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٩٠×٦٠",
+  "أسود"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-cooker-jumbo-mirror-90",
+ "image": "assets/img/products/fresh-cooker-jumbo-mirror-90.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-gas-cooker-jumbo-mirror-plus-90-60",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/f/r/fresh_gas_cooker_jumbo_mirror_90x60_digital_touch_2.png",
+  "checked": "2026-12-31"
+ },
+ "order": 18,
+ "image_w": 609,
+ "image_h": 900
+}

@@ -1,0 +1,67 @@
+{
+ "slug": "sharp-r340gri-bs2",
+ "name": "ميكروويف شارب ٣٤ لتر إنفرتر جريل — R-340GRI-BS2",
+ "brand": "Sharp",
+ "model": "R-340GRI-BS2",
+ "category": "microwaves",
+ "summary": "ميكروويف شارب سعة ٣٤ لتر بقدرة ١١٠٠ وات بتقنية الإنفرتر وشواية و٢٣ برنامج، بضمان سنتين.",
+ "specs": {
+  "السعة": "٣٤ لتر",
+  "القدرة": "١١٠٠ وات",
+  "التقنية": "إنفرتر + شواية (Inverter Grill)",
+  "عدد البرامج": "٢٣ برنامج",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٥٢٠ × ٣١٥ × ٤١٨ مم",
+  "الوزن الصافي": "١٥ كجم",
+  "بلد المنشأ": "مصر",
+  "الضمان": "سنتان شامل",
+  "اللون": "أسود"
+ },
+ "specs_short": [
+  "٣٤ لتر",
+  "١١٠٠ وات",
+  "إنفرتر جريل",
+  "٢٣ برنامج"
+ ],
+ "pros": [
+  "٣٤ لتر — من أكبر سعات الميكروويف في الكتالوج",
+  "إنفرتر + شواية في نفس الجهاز",
+  "٢٣ برنامج جاهز — أوسع تشكيلة برامج عندنا",
+  "ضمان سنتين وصناعة مصرية"
+ ],
+ "cons": [
+  "عرض ٥٢٠ مم × عمق ٤١٨ مم — محتاج رصّة كبيرة",
+  "١١٠٠ وات استهلاك كهربا أعلى من ٩٠٠ وات",
+  "الوزن ١٥ كجم — تقيل في النقل"
+ ],
+ "best_for": "أسرة كبيرة أو حد بيستخدم الشواية في الميكروويف كتير.",
+ "watch_out": "قِس الرصّة قبل الشراء (٥٢٠ مم عرض) — مش هيدخل في كل مطبخ.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/sharp-microwave-inverter-grill-34-liter-1100-watt-23-menus-black-r-340gri-bs2",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/sharp-microwave-inverter-grill-34-liter-1100-watt-23-menus-black-r-340gri-bs2",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٣٤ لتر",
+  "إنفرتر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "sharp-r340gri-bs2",
+ "image": "assets/img/products/sharp-r340gri-bs2.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/pub/en/sharp-microwave-inverter-grill-34-liter-1100-watt-23-menus-black-r-340gri-bs2",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/s/h/sharp-microwave-inverter-grill-34-liter-1100-watt-23-menus-black-r-340gri-bs2-side1.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 9,
+ "image_w": 600,
+ "image_h": 600
+}
