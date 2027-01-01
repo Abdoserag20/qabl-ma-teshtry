@@ -257,7 +257,7 @@ def render_article(meta, pages, products):
             for x in meta["sources"] if x.get("url"))
         if lis:
             sources_html = ('<div class="box mt-3" id="sources"><h3>المصادر وتاريخ الفحص</h3>'
-                            '<p class="small muted">الأرقام والمواصفات في الدليل ده متاخدة من المصادر دي، وكل مصدر اتفتح واتفحص في التاريخ المكتوب جنبه.</p>'
+                            '<p class="small muted">مواصفات الموديلات والأرقام المنقولة في الدليل متاخدة من المصادر دي، وكل مصدر اتفتح واتفحص في التاريخ المكتوب جنبه. أي تقدير عملي مننا معلَّم بكلمة «تقدير عملي».</p>'
                             '<ul class="clean">%s</ul></div>' % lis)
     prevnext = ""
     same_cat = [x for x in pages if x["type"] != "page" and x.get("category") == cat_slug]
