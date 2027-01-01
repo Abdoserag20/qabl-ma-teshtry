@@ -700,7 +700,7 @@ def render_compare(products):
     ready = ""
     if pairs:
         ready = '<div class="section-head"><div><span class="eyebrow">جاهزة</span><h2>مقارنات جاهزة</h2><p>مقارنات مبنية على منتجات عندنا فعلاً، مواصفة بمواصفة، بمصادرها.</p></div></div><div class="cmp-ready">%s</div>' % "".join(
-            '<a href="%s"><b>%s</b><small>مقارنة مواصفة بمواصفة</small></a>' % (compare_slug(a, b), e("مقارنة %s و%s" % (a["name"], b["name"])))
+            '<a href="%s"><b>%s</b><small>مقارنة مواصفة بمواصفة</small></a>' % (compare_slug(a, b), e("%s ↔ %s" % (a["name"], b["name"])))
             for a, b in pairs)
     doc = head("المقارنة | %s" % C.BRAND, "قارن بين منتجات الأجهزة المنزلية مواصفة بمواصفة.", "compare.html", depth, [], noindex=True) + \
         header(depth, "compare.html", True) + f"""
