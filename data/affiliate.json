@@ -3,7 +3,8 @@
  "generated_at": "2026-12-31",
  "note": "ملف واحد لكل روابط أمازون. الزرار بيتعرض بس لو buy_enabled=true (ASIN متحقق وكود الموديل ظاهر حرفيًا في عنوان إعلان أمازون). ممنوع سعر أو «أرخص سعر» أو خصم في أي صفحة.",
  "counts": {
-  "buy_enabled": 9,
+  "buy_enabled": 7,
+  "out_of_stock": 2,
   "total": 16
  },
  "items": [
@@ -16,10 +17,13 @@
    "tag": "beforeyoub07f-21",
    "url": "https://www.amazon.eg/dp/B0CTYBSWY4?tag=beforeyoub07f-21",
    "verified_at": "2026-12-31",
-   "buy_enabled": true,
+   "buy_enabled": false,
    "status": "verified",
    "slot": "buy-primary",
-   "evidence": "عنوان أمازون فيه الكود: Samsung Front Loading Washer 9 KG 1400 RPM ... WW90CGC0EDABAS"
+   "evidence": "عنوان أمازون فيه الكود: Samsung Front Loading Washer 9 KG 1400 RPM ... WW90CGC0EDABAS",
+   "asin_verified": true,
+   "available": false,
+   "availability_checked_at": "2027-01-01"
   },
   {
    "page": "products/samsung-ww90t4040cx1as.html",
@@ -33,7 +37,10 @@
    "buy_enabled": true,
    "status": "verified",
    "slot": "buy-primary",
-   "evidence": "عنوان أمازون: SAMSUNG WASHING MACHINE 9KG 1400RPM ... WW90T4040CX1AS"
+   "evidence": "عنوان أمازون: SAMSUNG WASHING MACHINE 9KG 1400RPM ... WW90T4040CX1AS",
+   "asin_verified": true,
+   "available": true,
+   "availability_checked_at": "2027-01-01"
   },
   {
    "page": "products/lg-s4-q12ja3ae.html",
@@ -47,7 +54,10 @@
    "buy_enabled": true,
    "status": "verified",
    "slot": "buy-primary",
-   "evidence": "عنوان أمازون: LG 1.5HP Inverter Cool Only Split S4-Q12JA3AE + نسخة عربية بنفس الـASIN"
+   "evidence": "عنوان أمازون: LG 1.5HP Inverter Cool Only Split S4-Q12JA3AE + نسخة عربية بنفس الـASIN",
+   "asin_verified": true,
+   "available": true,
+   "availability_checked_at": "2027-01-01"
   },
   {
    "page": "products/samsung-mg32j5133am.html",
@@ -58,10 +68,13 @@
    "tag": "beforeyoub07f-21",
    "url": "https://www.amazon.eg/dp/B08Z75HHVY?tag=beforeyoub07f-21",
    "verified_at": "2026-12-31",
-   "buy_enabled": true,
+   "buy_enabled": false,
    "status": "verified",
    "slot": "buy-primary",
-   "evidence": "عنوان أمازون: Samsung MG32J5133AM/GY Black Microwave with Grill 32L"
+   "evidence": "عنوان أمازون: Samsung MG32J5133AM/GY Black Microwave with Grill 32L",
+   "asin_verified": true,
+   "available": false,
+   "availability_checked_at": "2027-01-01"
   },
   {
    "page": "best-5-washing-machines.html",
@@ -75,7 +88,10 @@
    "buy_enabled": true,
    "status": "verified",
    "slot": "buy-primary",
-   "evidence": "عنوان أمازون: LG Front Load Washing Machine 8kg, 1400 RPM, Dark Graphite, Model F4Y2TYG6X"
+   "evidence": "عنوان أمازون: LG Front Load Washing Machine 8kg, 1400 RPM, Dark Graphite, Model F4Y2TYG6X",
+   "asin_verified": true,
+   "available": true,
+   "availability_checked_at": "2027-01-01"
   },
   {
    "page": "best-5-washing-machines.html",
@@ -89,7 +105,10 @@
    "buy_enabled": true,
    "status": "verified",
    "slot": "buy-primary",
-   "evidence": "عنوان أمازون: Haier 8 KG ... 525 mm Super Drum, BLDC Inverter ... HW80-BP14929AS6"
+   "evidence": "عنوان أمازون: Haier 8 KG ... 525 mm Super Drum, BLDC Inverter ... HW80-BP14929AS6",
+   "asin_verified": true,
+   "available": true,
+   "availability_checked_at": "2027-01-01"
   },
   {
    "page": "best-5-washing-machines.html",
@@ -103,7 +122,10 @@
    "buy_enabled": true,
    "status": "verified",
    "slot": "buy-primary",
-   "evidence": "عنوان أمازون: Haier 10 KG ... 1400 RPM Dark Silver, HW100-BP14337S8"
+   "evidence": "عنوان أمازون: Haier 10 KG ... 1400 RPM Dark Silver, HW100-BP14337S8",
+   "asin_verified": true,
+   "available": true,
+   "availability_checked_at": "2027-01-01"
   },
   {
    "page": "products/delonghi-dedica-ec685.html",
@@ -117,7 +139,10 @@
    "buy_enabled": true,
    "status": "verified",
    "slot": "buy-primary",
-   "evidence": "عنوان أمازون: DeLonghi Dedica EC685.BK Adjustable Black Espresso Maker — نفس نسخة BK المذكورة كمصدر لصورة الصفحة"
+   "evidence": "عنوان أمازون: DeLonghi Dedica EC685.BK Adjustable Black Espresso Maker — نفس نسخة BK المذكورة كمصدر لصورة الصفحة",
+   "asin_verified": true,
+   "available": true,
+   "availability_checked_at": "2027-01-01"
   },
   {
    "page": "products/ariston-rubis-pro-50.html",
@@ -131,7 +156,10 @@
    "buy_enabled": true,
    "status": "verified",
    "slot": "buy-primary",
-   "evidence": "عنوان أمازون: Ariston Electric Water Heater, 50 Liters, White - RUBIS PRO 50 V EG"
+   "evidence": "عنوان أمازون: Ariston Electric Water Heater, 50 Liters, White - RUBIS PRO 50 V EG",
+   "asin_verified": true,
+   "available": true,
+   "availability_checked_at": "2027-01-01"
   },
   {
    "page": "products/lg-f4r5tyg0w.html",
@@ -145,7 +173,9 @@
    "buy_enabled": false,
    "status": "needs_check",
    "slot": "buy-primary",
-   "evidence": ""
+   "evidence": "",
+   "asin_verified": false,
+   "available": null
   },
   {
    "page": "products/toshiba-gr-rt558we.html",
@@ -159,7 +189,9 @@
    "buy_enabled": false,
    "status": "needs_check",
    "slot": "buy-primary",
-   "evidence": ""
+   "evidence": "",
+   "asin_verified": false,
+   "available": null
   },
   {
    "page": "products/lg-ms2535gis.html",
@@ -173,7 +205,9 @@
    "buy_enabled": false,
    "status": "needs_check",
    "slot": "buy-primary",
-   "evidence": ""
+   "evidence": "",
+   "asin_verified": false,
+   "available": null
   },
   {
    "page": "products/toshiba-f-dsd70egw.html",
@@ -187,7 +221,9 @@
    "buy_enabled": false,
    "status": "needs_check",
    "slot": "buy-primary",
-   "evidence": ""
+   "evidence": "",
+   "asin_verified": false,
+   "available": null
   },
   {
    "page": "best-5-washing-machines.html",
@@ -201,7 +237,9 @@
    "buy_enabled": false,
    "status": "needs_check",
    "slot": "buy-primary",
-   "evidence": ""
+   "evidence": "",
+   "asin_verified": false,
+   "available": null
   },
   {
    "page": "products/fresh-professional-plus-90.html",
@@ -215,7 +253,9 @@
    "buy_enabled": false,
    "status": "empty",
    "slot": "buy-primary",
-   "evidence": ""
+   "evidence": "",
+   "asin_verified": false,
+   "available": null
   },
   {
    "page": "best-5-washing-machines.html",
@@ -229,7 +269,10 @@
    "buy_enabled": false,
    "status": "empty",
    "slot": "buy-primary",
-   "evidence": ""
+   "evidence": "",
+   "asin_verified": false,
+   "available": null
   }
- ]
+ ],
+ "availability_checked_at": "2027-01-01"
 }

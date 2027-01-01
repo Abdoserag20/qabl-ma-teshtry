@@ -722,3 +722,4 @@ a.sec-card:hover{transform:translateY(-3px);border-color:var(--gold)}
 .qmt-buy:focus-visible{outline:3px solid #111;outline-offset:2px}
 .aff-note{margin:6px 0 18px;line-height:1.7}
 .aff-note a{text-decoration:underline}
+.aff-oos{margin:14px 0 6px;padding:10px 14px;border:1px dashed currentColor;border-radius:10px;display:inline-block;opacity:.85}

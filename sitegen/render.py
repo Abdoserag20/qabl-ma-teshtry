@@ -31,9 +31,23 @@ AFF = _affiliate()
 
 
 def aff_items(page):
-    """Enabled affiliate items for a page path such as 'products/<slug>.html'."""
+    """Buy-button items for a page path such as 'products/<slug>.html'."""
     return [x for x in (AFF.get("items") or [])
             if x.get("page") == page and x.get("buy_enabled") and x.get("asin") and x.get("url")]
+
+
+def aff_unavailable(page):
+    """Items whose ASIN is verified but the listing is currently out of stock.
+
+    They render a one-line note instead of a button. Products with no verified ASIN
+    never reach this list, so they keep showing nothing at all.
+    """
+    return [x for x in (AFF.get("items") or [])
+            if x.get("page") == page and x.get("asin_verified") and x.get("available") is False]
+
+
+def aff_oos_note():
+    return '<p class="aff-oos small muted">مش متوفر على أمازون مصر دلوقتي</p>'
 
 
 def aff_button(item, slot="buy-primary", depth=1):
@@ -55,9 +69,11 @@ def aff_for_slug(slug, depth=1):
     """(button_html, disclosure_html) for a product page slug."""
     page = "products/%s.html" % slug
     items = aff_items(page)
-    if not items:
-        return "", ""
-    return aff_button(items[0], "buy-primary", depth), aff_disclosure(depth)
+    if items:
+        return aff_button(items[0], "buy-primary", depth), aff_disclosure(depth)
+    if aff_unavailable(page):
+        return aff_oos_note(), aff_disclosure(depth)
+    return "", ""
 
 
 def aff_inject(body, page, depth=1):
@@ -67,15 +83,19 @@ def aff_inject(body, page, depth=1):
     replaced with an empty string so no placeholder ever reaches the published page.
     """
     items = {x.get("model"): x for x in aff_items(page)}
+    oos = {x.get("model") for x in aff_unavailable(page)}
     used = []
 
     def rep(m):
         model = m.group(1).strip()
         item = items.get(model)
-        if not item:
-            return ""
-        used.append(item)
-        return aff_button(item, "best5-card", depth)
+        if item:
+            used.append(item)
+            return aff_button(item, "best5-card", depth)
+        if model in oos:
+            used.append(model)
+            return aff_oos_note()
+        return ""
 
     body = re.sub(r"\{\{aff:([^}]+)\}\}", rep, body)
     return body, (aff_disclosure(depth) if used else "")
@@ -696,7 +716,7 @@ def render_product(p, products, pages):
   <aside class="article-aside">
     {('<div class="aside-card"><h4>منتجات تقارنها</h4><ul>' + ''.join('<li><a href="%s%s">%s</a></li>' % (root, K.product_url(x), e(x['name'])) for x in related) + '</ul></div>') if related else ''}
     {('<div class="aside-card"><h4>أدلة مرتبطة</h4><ul>' + ''.join('<li><a href="%s%s">%s</a></li>' % (root, K.url(a), e(a['title'])) for a in guides) + '</ul></div>') if guides else ''}
-    <div class="aside-card"><h4>الإفصاح</h4><p class="small muted">روابط المتجر هنا بتفتح صفحة المنتج على أمازون. لو الحساب التسويقي اتفعّل، الرابط ممكن يكون رابط عمولة بدون أي زيادة في سعرك.</p><p class="small"><a href="{root}pages/disclosure.html">اقرا الإفصاح كامل</a></p></div>
+    <div class="aside-card"><h4>الإفصاح</h4><p class="small muted">الموقع مشارك في برنامج أمازون مصر للتسويق بالعمولة. زرار «شوف السعر على أمازون» رابط عمولة — بناخد عمولة من أمازون لو اشتريت، والسعر اللي بتدفعه مش بيتغير.</p><p class="small"><a href="{root}pages/disclosure.html">اقرا الإفصاح كامل</a></p></div>
   </aside>
 </div>
 {('<section class="section section--tight"><div class="wrap"><div class="section-head"><div><span class="eyebrow">في نفس الفئة</span><h2>موديلات تانية</h2></div></div><div class="grid grid-3">' + ''.join(product_card(x, depth) for x in related) + '</div></div></section>') if related else ''}
