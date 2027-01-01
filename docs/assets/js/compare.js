@@ -70,6 +70,13 @@
     load().then(function (list) { paintBar(list); paintTable(list); paintFavs(list); if (window.qmt && window.qmt.reveal) window.qmt.reveal(); });
   }
   document.addEventListener("click", function (e) {
+    var more = e.target.closest("[data-cmp-more]");
+    if (more) {
+      var box = document.getElementById("cmp-more");
+      if (box) box.removeAttribute("hidden");
+      more.parentNode.remove();
+      return;
+    }
     var r = e.target.closest("[data-remove]");
     if (r) { window.qmt.store.toggleCmp(r.getAttribute("data-remove")); refresh(); return; }
     var rf = e.target.closest("[data-remove-fav]");

@@ -677,6 +677,7 @@ a.sec-card:hover{transform:translateY(-3px);border-color:var(--gold)}
 .cmp-ready a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:inherit;background:var(--surface)}
 .cmp-ready a:hover{border-color:var(--gold)}
 .cmp-ready small{display:block;color:var(--muted);margin-top:4px}
+.cmp-ready-more{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:12px}
 
 /* ==========================================================================
    Brand identity v4 (2026-12-31) — supplied brand kit.

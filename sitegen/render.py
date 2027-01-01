@@ -699,9 +699,16 @@ def render_compare(products):
     pairs = compare_pairs(products)
     ready = ""
     if pairs:
-        ready = '<div class="section-head"><div><span class="eyebrow">جاهزة</span><h2>مقارنات جاهزة</h2><p>مقارنات مبنية على منتجات عندنا فعلاً، مواصفة بمواصفة، بمصادرها.</p></div></div><div class="cmp-ready">%s</div>' % "".join(
-            '<a href="%s"><b>%s</b><small>مقارنة مواصفة بمواصفة</small></a>' % (compare_slug(a, b), e("%s ↔ %s" % (a["name"], b["name"])))
-            for a, b in pairs)
+        _links = ['<a href="%s"><b>%s</b><small>مقارنة مواصفة بمواصفة</small></a>' % (compare_slug(a, b), e("%s ↔ %s" % (a["name"], b["name"])))
+                  for a, b in pairs]
+        _first, _rest = _links[:20], _links[20:]
+        _body = "".join(_first)
+        if _rest:
+            # كل الروابط تفضل في الـHTML (زواحف جوجل تشوفها)، والمخفي بيظهر بزرار
+            _body += ('<div class="cmp-ready-more" id="cmp-more" hidden>%s</div>'
+                      '<div class="row mt-2" style="justify-content:center"><button class="btn btn--ghost" type="button" data-cmp-more>شوف المزيد (%d)</button></div>'
+                      % ("".join(_rest), len(_rest)))
+        ready = '<div class="section-head"><div><span class="eyebrow">جاهزة</span><h2>مقارنات جاهزة</h2><p>مقارنات مبنية على منتجات عندنا فعلاً، مواصفة بمواصفة، بمصادرها.</p></div></div><div class="cmp-ready">%s</div>' % _body
     doc = head("المقارنة | %s" % C.BRAND, "قارن بين منتجات الأجهزة المنزلية مواصفة بمواصفة.", "compare.html", depth, [], noindex=True) + \
         header(depth, "compare.html", True) + f"""
 <div class="wrap page-head">
