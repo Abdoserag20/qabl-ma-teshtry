@@ -86,7 +86,7 @@ def csp():
          " https://googleads.g.doubleclick.net https://tpc.googlesyndication.com"
          " https://*.googlesyndication.com https://securepubads.g.doubleclick.net"
          " https://*.doubleclick.net https://adservice.google.com"
-         " https://fundingchoicesmessages.google.com")
+         " https://fundingchoicesmessages.google.com https://*.adtrafficquality.google")
     return ("default-src 'self'; base-uri 'self'; object-src 'none'; "
             "img-src 'self' data:" + g + "; font-src 'self'; style-src 'self' 'unsafe-inline'; "
             "script-src 'self' 'unsafe-inline'" + g + "; "
@@ -94,6 +94,7 @@ def csp():
             "frame-src https://googleads.g.doubleclick.net https://tpc.googlesyndication.com"
             " https://*.googlesyndication.com https://securepubads.g.doubleclick.net"
             " https://*.doubleclick.net https://fundingchoicesmessages.google.com"
+            " https://*.adtrafficquality.google"
             " https://www.google.com; "
             "form-action 'self'; upgrade-insecure-requests")
 
