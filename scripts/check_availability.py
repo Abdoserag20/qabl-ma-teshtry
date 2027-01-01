@@ -57,6 +57,8 @@ def main():
     tag = data.get("tag", "")
     today = datetime.date.today().isoformat()
     changed, failed = [], []
+    # one HTTP request per ASIN: the same listing can back several pages (product page + guides)
+    cache = {}
     for it in data["items"]:
         verified = it.get("status") == "verified" and bool(it.get("asin"))
         it["asin_verified"] = verified
@@ -64,12 +66,16 @@ def main():
             it["available"] = None
             it["buy_enabled"] = False
             continue
-        try:
-            html = fetch(it["asin"], tag)
-        except Exception as e:
-            failed.append((it["asin"], str(e)[:60]))
+        if it["asin"] not in cache:
+            try:
+                cache[it["asin"]] = ("ok", parse_available(fetch(it["asin"], tag)))
+            except Exception as e:
+                cache[it["asin"]] = ("err", str(e)[:60])
+        state, payload = cache[it["asin"]]
+        if state == "err":
+            failed.append((it["asin"], payload))
             continue
-        available = parse_available(html)
+        available = payload
         before = it.get("available")
         it["available"] = available
         it["availability_checked_at"] = today
