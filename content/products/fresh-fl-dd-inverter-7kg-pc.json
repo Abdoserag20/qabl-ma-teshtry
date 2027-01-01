@@ -1,0 +1,69 @@
+{
+ "slug": "fresh-fl-dd-inverter-7kg-pc",
+ "name": "غسالة فريش ٧ كجم إنفرتر دفع مباشر — FL-DD Inverter 07Kgs PC-OBS",
+ "brand": "Fresh",
+ "model": "FL–DD Inverter–07Kgs -PC-OBS",
+ "category": "washing-machines",
+ "summary": "غسالة تحميل أمامي فريش ٧ كجم بمحرك إنفرتر دفع مباشر وبخار وعصر ١٢٠٠ لفة، أبعادها ٥٩٥ × ٨٥٠ × ٦٠٠ مم وضمانها ٥ سنين داخلي وخارجي.",
+ "specs": {
+  "السعة": "٧ كجم",
+  "نوع التحميل": "أمامي",
+  "المحرك": "إنفرتر دفع مباشر (Direct Drive)",
+  "سرعة الدوران": "١٢٠٠ لفة/دقيقة",
+  "بخار (Steam Wash)": "نعم",
+  "تصنيف كفاءة الطاقة": "A",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٥٩٥ × ٨٥٠ × ٦٠٠ مم",
+  "كود الموديل": "500021729",
+  "الضمان": "٥ سنين داخلي و٥ سنين خارجي",
+  "اللون": "متعدد (Multiple)"
+ },
+ "specs_short": [
+  "٧ كجم",
+  "١٢٠٠ لفة",
+  "إنفرتر دفع مباشر",
+  "بخار"
+ ],
+ "pros": [
+  "٧ كجم حجم مناسب لأسرة صغيرة (٢–٣ أفراد)",
+  "محرك إنفرتر دفع مباشر — أهدأ وأوفر",
+  "بخار في الغسيل",
+  "ضمان ٥ سنين داخلي وخارجي",
+  "أرخص من موديلات ٩–١٠ كجم"
+ ],
+ "cons": [
+  "١٢٠٠ لفة بس — العصر أبطأ من موديلات ١٤٠٠",
+  "اللون مكتوب «متعدد» على الصفحة الرسمية — مش موضح بالظبط"
+ ],
+ "best_for": "أسرة صغيرة أو شقة جديدة محتاجة غسالة أمامي بحجم صغير وضمان طويل.",
+ "watch_out": "سرعة العصر ١٢٠٠ لفة مش ١٤٠٠ — لو محتاج هدوم تنشف أسرع، شوف موديل ١٤٠٠ لفة.",
+ "tags": [
+  "أمامي",
+  "إنفرتر",
+  "٧ كجم"
+ ],
+ "added": "2027-01-01",
+ "updated": "2027-01-01",
+ "id": "fresh-fl-dd-inverter-7kg-pc",
+ "image": "assets/img/products/fresh-fl-dd-inverter-7kg-pc.webp",
+ "image_source": {
+  "label": "صورة المنتج — فريش مصر (الموقع الرسمي)",
+  "page": "https://fresh.com.eg/en/products/fresh-washing-machine-07-kgs-inverter-direct-drive-pc-obs",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/6fdb9282313a7e48374fe05a5418029a/w/8/w8dd1255pc-obs_png_hd_668976.jpg",
+  "checked": "2027-01-01"
+ },
+ "order": 14,
+ "image_w": 899,
+ "image_h": 900,
+ "sources": [
+  {
+   "label": "صفحة المنتج على فريش مصر (الموقع الرسمي)",
+   "url": "https://fresh.com.eg/en/products/fresh-washing-machine-07-kgs-inverter-direct-drive-pc-obs",
+   "checked": "2027-01-01"
+  },
+  {
+   "label": "صورة المنتج — فريش مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-washing-machine-07-kgs-inverter-direct-drive-pc-obs",
+   "checked": "2027-01-01"
+  }
+ ]
+}
