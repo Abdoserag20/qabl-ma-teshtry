@@ -12,32 +12,73 @@ ORG = {"@type": "Organization", "name": C.BRAND, "url": C.SITE_URL + "/",
 WEBSITE = {"@type": "WebSite", "name": C.BRAND, "url": C.SITE_URL + "/", "inLanguage": "ar"}
 
 def _affiliate():
+    """Single source of truth for Amazon affiliate links (data/affiliate.json).
+
+    Each item carries page, slug, model, asin, tag, url, verified_at and buy_enabled.
+    A button renders only when buy_enabled is true AND the item has an asin and a url —
+    so a product without a verified ASIN never gets a dead or untagged link.
+    """
     import os
     path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "affiliate.json")
     try:
         with open(path, encoding="utf-8") as f:
             return json.load(f)
     except Exception:
-        return {"tag": "", "items": {}}
+        return {"tag": "", "items": []}
 
 
 AFF = _affiliate()
 
 
-def aff_button(slug):
-    """Store button for a product page. Renders only when the product has a verified ASIN
-    AND a store tag exists — no dead buttons, no untagged links."""
-    item = (AFF.get("items") or {}).get(slug)
-    tag = (AFF.get("tag") or "").strip()
-    if not item or not item.get("asin") or not tag:
-        return ""
-    url = "https://www.amazon.eg/dp/%s?tag=%s" % (item["asin"], tag)
-    return ('<div class="buy-row"><a class="btn btn--primary" href="%s" target="_blank" '
-            'rel="sponsored nofollow noopener" data-aff="%s" data-aff-slot="product" data-aff-page="%s">'
-            'شوف السعر على أمازون</a>'
-            '<p class="small muted mt-2">رابط تابع: لو اشتريت من خلاله ممكن ناخد عمولة من المتجر '
-            'بدون أي زيادة في سعرك. السعر النهائي عند المتجر.</p></div>'
-            % (url, item["asin"], slug))
+def aff_items(page):
+    """Enabled affiliate items for a page path such as 'products/<slug>.html'."""
+    return [x for x in (AFF.get("items") or [])
+            if x.get("page") == page and x.get("buy_enabled") and x.get("asin") and x.get("url")]
+
+
+def aff_button(item, slot="buy-primary", depth=1):
+    """Amazon buy button. Markup and attributes are fixed by the affiliate spec."""
+    root = "../" * depth
+    return ('<a class="qmt-buy" href="%s" rel="sponsored nofollow noopener" target="_blank" '
+            'data-asin="%s" data-slot="%s">شوف السعر على أمازون</a>'
+            % (e(item["url"]), e(item["asin"]), e(slot)))
+
+
+def aff_disclosure(depth=1):
+    """One commission line per page, with a link to the disclosure page."""
+    root = "../" * depth
+    return ('<p class="aff-note small muted">الروابط دي روابط عمولة: لو اشتريت من خلالها بناخد عمولة من أمازون، '
+            'والسعر اللي بتدفعه مش بيتغير. <a href="%spages/disclosure.html">تفاصيل الإفصاح</a></p>' % root)
+
+
+def aff_for_slug(slug, depth=1):
+    """(button_html, disclosure_html) for a product page slug."""
+    page = "products/%s.html" % slug
+    items = aff_items(page)
+    if not items:
+        return "", ""
+    return aff_button(items[0], "buy-primary", depth), aff_disclosure(depth)
+
+
+def aff_inject(body, page, depth=1):
+    """Replace {{aff:MODEL}} placeholders in an article body with buy buttons.
+
+    Returns (body, disclosure_html). Placeholders whose model has no enabled ASIN are
+    replaced with an empty string so no placeholder ever reaches the published page.
+    """
+    items = {x.get("model"): x for x in aff_items(page)}
+    used = []
+
+    def rep(m):
+        model = m.group(1).strip()
+        item = items.get(model)
+        if not item:
+            return ""
+        used.append(item)
+        return aff_button(item, "best5-card", depth)
+
+    body = re.sub(r"\{\{aff:([^}]+)\}\}", rep, body)
+    return body, (aff_disclosure(depth) if used else "")
 
 
 def crumbs(items, depth):
@@ -147,6 +188,7 @@ def render_article(meta, pages, products):
     cat_slug = meta.get("category", "")
     cat_name = C.CATEGORY_NAMES.get(cat_slug, "")
     body = add_h2_ids(meta["body"])
+    body, aff_note = aff_inject(body, K.url(meta), depth)
     toc = toc_from(meta["body"])
     by_slug = {p["slug"]: p for p in pages}
     related = [by_slug[s] for s in meta.get("related", []) if s in by_slug][:4]
@@ -258,6 +300,7 @@ def render_article(meta, pages, products):
     {decision_html}
     {toc_html}
     <div class="prose">{body}</div>
+    {aff_note}
     {faq_html}
     {sources_html}
     {share}
@@ -560,7 +603,7 @@ def amazon_url(p):
 
 def render_product(p, products, pages):
     depth = 1
-    buy = aff_button(p["slug"])
+    buy, buy_note = aff_for_slug(p["slug"], depth)
     cmp_links = ""
     peers = [q for q in products if q.get("category") == p.get("category") and q["slug"] != p["slug"]]
     if peers:
@@ -645,7 +688,8 @@ def render_product(p, products, pages):
     </div>
     <div class="box"><h3>لمين يناسب؟</h3><p>{e(p.get('best_for',''))}</p>
       <h3 class="mt-2">إيه اللي تتأكد منه قبل الشراء؟</h3><p>{e(p.get('watch_out',''))}</p>
-      {buy}{cmp_links}</div>
+      {buy}{cmp_links}
+      {buy_note}</div>
     <div class="box"><h3>المصادر وتاريخ التحقق</h3><ul>{sources or '<li>لسه مفيش مصدر مسجل لهذا المنتج.</li>'}</ul>
       <p class="small muted">لو لقيت رقم مختلف على صفحة المصنّع أو أمازون، الصفحة اللي عليها المصدر هي المرجع.</p></div>
   </div>

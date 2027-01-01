@@ -1,30 +1,235 @@
 {
- "tag": "",
- "note": "tag فاضي لحد ما يوصل Store ID من صاحب المشروع. ممنوع تشغيل زرار من غير ASIN متحقق.",
- "items": {
-  "samsung-ww90cgc0edabas": {
+ "tag": "beforeyoub07f-21",
+ "generated_at": "2026-12-31",
+ "note": "ملف واحد لكل روابط أمازون. الزرار بيتعرض بس لو buy_enabled=true (ASIN متحقق وكود الموديل ظاهر حرفيًا في عنوان إعلان أمازون). ممنوع سعر أو «أرخص سعر» أو خصم في أي صفحة.",
+ "counts": {
+  "buy_enabled": 9,
+  "total": 16
+ },
+ "items": [
+  {
+   "page": "products/samsung-ww90cgc0edabas.html",
+   "slug": "samsung-ww90cgc0edabas",
+   "brand": "Samsung",
+   "model": "WW90CGC0EDABAS",
    "asin": "B0CTYBSWY4",
-   "checked": "2026-12-31"
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B0CTYBSWY4?tag=beforeyoub07f-21",
+   "verified_at": "2026-12-31",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان أمازون فيه الكود: Samsung Front Loading Washer 9 KG 1400 RPM ... WW90CGC0EDABAS"
   },
-  "samsung-ww90t4040cx1as": {
+  {
+   "page": "products/samsung-ww90t4040cx1as.html",
+   "slug": "samsung-ww90t4040cx1as",
+   "brand": "Samsung",
+   "model": "WW90T4040CX1AS",
    "asin": "B09VGXHP6K",
-   "checked": "2026-12-31"
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B09VGXHP6K?tag=beforeyoub07f-21",
+   "verified_at": "2026-12-31",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان أمازون: SAMSUNG WASHING MACHINE 9KG 1400RPM ... WW90T4040CX1AS"
   },
-  "lg-s4-q12ja3ae": {
+  {
+   "page": "products/lg-s4-q12ja3ae.html",
+   "slug": "lg-s4-q12ja3ae",
+   "brand": "LG",
+   "model": "S4-Q12JA3AE",
    "asin": "B08Y8YTQGP",
-   "checked": "2026-12-31"
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B08Y8YTQGP?tag=beforeyoub07f-21",
+   "verified_at": "2026-12-31",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان أمازون: LG 1.5HP Inverter Cool Only Split S4-Q12JA3AE + نسخة عربية بنفس الـASIN"
   },
-  "samsung-mg32j5133am": {
+  {
+   "page": "products/samsung-mg32j5133am.html",
+   "slug": "samsung-mg32j5133am",
+   "brand": "Samsung",
+   "model": "MG32J5133AM/GY",
    "asin": "B08Z75HHVY",
-   "checked": "2026-12-31"
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B08Z75HHVY?tag=beforeyoub07f-21",
+   "verified_at": "2026-12-31",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان أمازون: Samsung MG32J5133AM/GY Black Microwave with Grill 32L"
   },
-  "delonghi-dedica-ec685": {
+  {
+   "page": "best-5-washing-machines.html",
+   "slug": "best-5-washing-machines",
+   "brand": "LG",
+   "model": "F4Y2TYG6X",
+   "asin": "B0FTMJJQB8",
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B0FTMJJQB8?tag=beforeyoub07f-21",
+   "verified_at": "2026-12-31",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان أمازون: LG Front Load Washing Machine 8kg, 1400 RPM, Dark Graphite, Model F4Y2TYG6X"
+  },
+  {
+   "page": "best-5-washing-machines.html",
+   "slug": "best-5-washing-machines",
+   "brand": "Haier",
+   "model": "HW80-BP14929AS6",
+   "asin": "B0D9YP55PL",
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B0D9YP55PL?tag=beforeyoub07f-21",
+   "verified_at": "2026-12-31",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان أمازون: Haier 8 KG ... 525 mm Super Drum, BLDC Inverter ... HW80-BP14929AS6"
+  },
+  {
+   "page": "best-5-washing-machines.html",
+   "slug": "best-5-washing-machines",
+   "brand": "Haier",
+   "model": "HW100-BP14337S8",
+   "asin": "B0HJ6DHTW7",
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B0HJ6DHTW7?tag=beforeyoub07f-21",
+   "verified_at": "2026-12-31",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان أمازون: Haier 10 KG ... 1400 RPM Dark Silver, HW100-BP14337S8"
+  },
+  {
+   "page": "products/delonghi-dedica-ec685.html",
+   "slug": "delonghi-dedica-ec685",
+   "brand": "De'Longhi",
+   "model": "EC685.BK",
    "asin": "B0BFM9FP4N",
-   "checked": "2026-12-31"
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B0BFM9FP4N?tag=beforeyoub07f-21",
+   "verified_at": "2026-12-31",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان أمازون: DeLonghi Dedica EC685.BK Adjustable Black Espresso Maker — نفس نسخة BK المذكورة كمصدر لصورة الصفحة"
   },
-  "ariston-rubis-pro-50": {
+  {
+   "page": "products/ariston-rubis-pro-50.html",
+   "slug": "ariston-rubis-pro-50",
+   "brand": "Ariston",
+   "model": "RUBIS PRO 50 V EG",
    "asin": "B0DWT49H2Z",
-   "checked": "2026-12-31"
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B0DWT49H2Z?tag=beforeyoub07f-21",
+   "verified_at": "2026-12-31",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان أمازون: Ariston Electric Water Heater, 50 Liters, White - RUBIS PRO 50 V EG"
+  },
+  {
+   "page": "products/lg-f4r5tyg0w.html",
+   "slug": "lg-f4r5tyg0w",
+   "brand": "LG",
+   "model": "F4R5TYG0W",
+   "asin": "",
+   "tag": "",
+   "url": "",
+   "verified_at": "",
+   "buy_enabled": false,
+   "status": "needs_check",
+   "slot": "buy-primary",
+   "evidence": ""
+  },
+  {
+   "page": "products/toshiba-gr-rt558we.html",
+   "slug": "toshiba-gr-rt558we",
+   "brand": "Toshiba",
+   "model": "GR-RT558WE",
+   "asin": "",
+   "tag": "",
+   "url": "",
+   "verified_at": "",
+   "buy_enabled": false,
+   "status": "needs_check",
+   "slot": "buy-primary",
+   "evidence": ""
+  },
+  {
+   "page": "products/lg-ms2535gis.html",
+   "slug": "lg-ms2535gis",
+   "brand": "LG",
+   "model": "MS2535GIS",
+   "asin": "",
+   "tag": "",
+   "url": "",
+   "verified_at": "",
+   "buy_enabled": false,
+   "status": "needs_check",
+   "slot": "buy-primary",
+   "evidence": ""
+  },
+  {
+   "page": "products/toshiba-f-dsd70egw.html",
+   "slug": "toshiba-f-dsd70egw",
+   "brand": "Toshiba",
+   "model": "F-DSD70EG(W)",
+   "asin": "",
+   "tag": "",
+   "url": "",
+   "verified_at": "",
+   "buy_enabled": false,
+   "status": "needs_check",
+   "slot": "buy-primary",
+   "evidence": ""
+  },
+  {
+   "page": "best-5-washing-machines.html",
+   "slug": "best-5-washing-machines",
+   "brand": "Toshiba",
+   "model": "TW-T21BU95UWEG",
+   "asin": "",
+   "tag": "",
+   "url": "",
+   "verified_at": "",
+   "buy_enabled": false,
+   "status": "needs_check",
+   "slot": "buy-primary",
+   "evidence": ""
+  },
+  {
+   "page": "products/fresh-professional-plus-90.html",
+   "slug": "fresh-professional-plus-90",
+   "brand": "Fresh",
+   "model": "Professional Plus 90×60 (5 شعلة)",
+   "asin": "",
+   "tag": "",
+   "url": "",
+   "verified_at": "",
+   "buy_enabled": false,
+   "status": "empty",
+   "slot": "buy-primary",
+   "evidence": ""
+  },
+  {
+   "page": "best-5-washing-machines.html",
+   "slug": "best-5-washing-machines",
+   "brand": "Fresh",
+   "model": "FTM-8S",
+   "asin": "",
+   "tag": "",
+   "url": "",
+   "verified_at": "",
+   "buy_enabled": false,
+   "status": "empty",
+   "slot": "buy-primary",
+   "evidence": ""
   }
- }
+ ]
 }
