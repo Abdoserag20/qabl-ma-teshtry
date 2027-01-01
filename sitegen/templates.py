@@ -116,6 +116,9 @@ def head(title, desc, url, depth, jsonld=None, og_type="website", extra_head="",
     parts.append('<link rel="canonical" href="%s">' % abs_url)
     parts.append(robots)
     parts.append('<meta name="theme-color" content="#040A24">')
+    if getattr(C, "ADSENSE_CLIENT", ""):
+        parts.append('<meta name="google-adsense-account" content="%s">' % C.ADSENSE_CLIENT)
+        parts.append('<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=%s" crossorigin="anonymous"></script>' % C.ADSENSE_CLIENT)
     parts.append('<meta name="referrer" content="strict-origin-when-cross-origin">')
     parts.append('<meta http-equiv="Content-Security-Policy" content="%s">' % csp())
     parts.append('<meta property="og:type" content="%s">' % og_type)

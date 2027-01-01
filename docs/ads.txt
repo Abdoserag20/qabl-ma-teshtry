@@ -1,4 +1,1 @@
-# ads.txt — qabl-ma-teshtry
-# لا يوجد بائع إعلانات معتمد لحد الآن. السطر الحقيقي بيتكتب في جذر الدومين
-# https://abdoserag20.github.io/ads.txt بعد ما يظهر Publisher ID في AdSense:
-# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# ads.txt الحقيقي في جذر الدومين: https://abdoserag20.github.io/ads.txt

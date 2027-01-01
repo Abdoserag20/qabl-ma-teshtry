@@ -23,6 +23,10 @@ SUPABASE_ANON_KEY = "sb_publishable_VJmPB-aFjlJOo6m7SJGyyw_BQg9UHSa"
 AMAZON_DOMAIN = "www.amazon.eg"
 AFFILIATE_TAG = ""
 
+# Google AdSense: publisher client id used for the site-verification script + meta tag.
+# Ad units are NOT placed yet — this only proves site ownership and prepares the account.
+ADSENSE_CLIENT = "ca-pub-8844162648081093"
+
 NAV = [
     ("index.html", "الرئيسية"),
     ("products.html", "المنتجات"),
