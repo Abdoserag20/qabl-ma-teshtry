@@ -1,0 +1,66 @@
+{
+ "slug": "sharp-ay-ap18zhe",
+ "name": "تكييف شارب ٢.٢٥ حصان بارد/ساخن ديجيتال بلازما — AY-AP18ZHE",
+ "brand": "Sharp",
+ "model": "AY-AP18ZHE",
+ "category": "air-conditioners",
+ "summary": "تكييف سبليت شارب ٢.٢٥ حصان بارد وساخن، تبريد ١٨٠٠٠ وحدة/ساعة وتسخين ١٩٨٠٠، بتقنية بلازما كلستر وضمان ٥ سنين شامل.",
+ "specs": {
+  "النوع": "سبليت (Split)",
+  "القدرة": "٢.٢٥ حصان",
+  "سعة التبريد": "١٨٠٠٠ BTU/ساعة",
+  "سعة التسخين": "١٩٨٠٠ BTU/ساعة",
+  "اللون": "أبيض",
+  "تقنية تنقية الهواء": "Plasmacluster",
+  "بلد المنشأ": "مصر",
+  "الضمان": "٥ سنين شامل"
+ },
+ "specs_short": [
+  "٢.٢٥ حصان",
+  "بارد وساخن",
+  "١٨٠٠٠ BTU تبريد",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "٢.٢٥ حصان يكفي ريسبشن أو غرفة كبيرة (١٨–٢٤ م²)",
+  "بارد وساخن — شغال طول السنة",
+  "ضمان ٥ سنين شامل من الوكيل",
+  "بلازما كلستر لتنقية الهواء"
+ ],
+ "cons": [
+  "ديجيتال مش إنفرتر — استهلاك كهرباء أعلى من الإنفرتر",
+  "الصفحة الرسمية كاتبة إنه غير متوفر وقت الفحص"
+ ],
+ "best_for": "ريسبشن أو غرفة كبيرة محتاجة تبريد وتسخين بقدرة أعلى من ١.٥ حصان.",
+ "watch_out": "وقت الفحص (١ يناير ٢٠٢٧) الوكيل كان كاتب «غير متوفر» على الصفحة — راجع التوفر قبل ما تتحرك.",
+ "tags": [
+  "سبليت",
+  "بارد وساخن",
+  "٢.٢٥ حصان"
+ ],
+ "added": "2027-01-01",
+ "updated": "2027-01-01",
+ "id": "sharp-ay-ap18zhe",
+ "image": "assets/img/products/sharp-ay-ap18zhe.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/pub/en/sharp-split-air-conditioner-2-25-hp-cool-heat-digital-plasmacluster-white-ay-ap18zhe",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/s/h/sharp-split-air-conditioner-2-25-hp-cool-heat-digital-plasmacluster-ay-ap18zhe-dig1.jpg",
+  "checked": "2027-01-01"
+ },
+ "order": 13,
+ "image_w": 600,
+ "image_h": 600,
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/sharp-split-air-conditioner-2-25-hp-cool-heat-digital-plasmacluster-white-ay-ap18zhe",
+   "checked": "2027-01-01"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب",
+   "url": "https://www.elarabygroup.com/pub/en/sharp-split-air-conditioner-2-25-hp-cool-heat-digital-plasmacluster-white-ay-ap18zhe",
+   "checked": "2027-01-01"
+  }
+ ]
+}
