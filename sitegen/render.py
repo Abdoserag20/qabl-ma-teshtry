@@ -471,6 +471,7 @@ def render_products_index(products):
   <div class="box hidden" data-products-empty>مفيش منتجات مطابقة للفلاتر دي. جرّب تشيل فلتر أو تدوّر باسم تاني.</div>
   <noscript><div class="box warn">الفلاتر والبحث التفاعلي محتاجين JavaScript. لو مشغّلوش، <a href="guides.html">الأدلة</a> كلها متاحة كنصوص كاملة.</div></noscript>
 </div>
+{products_data_script(products)}
 {compare_bar(depth)}
 """ + footer(depth) + scripts(depth, ("products", "compare", "share"))
     return "products.html", doc
