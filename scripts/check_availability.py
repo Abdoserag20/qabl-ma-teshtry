@@ -11,7 +11,7 @@ Usage:
   python3 scripts/check_availability.py            # update the file
   python3 scripts/check_availability.py --dry-run  # report only
 """
-import datetime, json, os, re, sys, urllib.request, urllib.error
+import datetime, json, os, re, sys, time, urllib.request, urllib.error
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data", "affiliate.json")
@@ -67,6 +67,7 @@ def main():
             it["buy_enabled"] = False
             continue
         if it["asin"] not in cache:
+            time.sleep(1.5)  # pace requests: Amazon starts returning 503 on bursts
             try:
                 cache[it["asin"]] = ("ok", parse_available(fetch(it["asin"], tag)))
             except Exception as e:
