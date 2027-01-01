@@ -1,61 +1,70 @@
 {
  "slug": "samsung-ww80cgc0edabas",
- "name": "غسالة سامسونج WW5000C — ٨ كجم",
+ "name": "غسالة سامسونج ٨ كجم تحميل أمامي إيكوبابل — WW80CGC0EDABAS",
  "brand": "Samsung",
  "model": "WW80CGC0EDABAS",
  "category": "washing-machines",
- "order": 9,
- "summary": "غسالة تحميل أمامي ٨ كجم، موتور DIT، EcoBubble، سرعة عصر ١٤٠٠ لفة، SmartThings، وكفاءة طاقة A.",
+ "summary": "غسالة تحميل أمامي ٨ كجم بلون أسود كافيار، سرعة عصر ١٤٠٠ لفة، محرك Digital Inverter بضمان ١٠ سنين على المحرك، ووظائف Ecobubble AI وSmartThings.",
  "specs": {
-  "سعة الغسيل": "٨ كجم",
+  "السعة": "٨ كجم",
+  "نوع التحميل": "أمامي",
+  "اللون": "أسود كافيار",
   "سرعة الدوران": "١٤٠٠ لفة/دقيقة",
-  "نوع المحرك": "DIT (Digital Inverter Technology)",
-  "تقنية الفقاعات (EcoBubble)": "نعم",
-  "خاصية النقع (Bubble Soak)": "نعم",
-  "SmartThings (واي فاي)": "نعم",
-  "فئة كفاءة الطاقة": "A",
-  "لوحة الشاشة": "LED",
-  "لون الهيكل": "أسود كافيار",
-  "نوع الحوض": "حلة ماسية ثانية",
-  "تنظيف الحوض (Drum Clean)": "نعم",
-  "سهولة الكي": "نعم",
-  "قفل ضد عبث الأطفال": "نعم",
-  "تأجيل الانتهاء": "نعم",
+  "المحرك": "Digital Inverter (DIT) — ضمان ١٠ سنين على المحرك",
+  "تصنيف كفاءة الطاقة": "A",
+  "تقنية الفقاعات": "Ecobubble AI",
+  "الاتصال": "SmartThings (واي فاي)",
   "الأبعاد (عرض × ارتفاع × عمق)": "٦٠٠ × ٨٥٠ × ٥٥٠ مم",
   "الوزن الصافي": "٦٥ كجم"
  },
- "specs_short": ["٨ كجم", "١٤٠٠ لفة", "EcoBubble", "SmartThings"],
+ "specs_short": [
+  "٨ كجم",
+  "١٤٠٠ لفة",
+  "Digital Inverter",
+  "SmartThings"
+ ],
  "pros": [
-  "٨ كجم مناسبة لأسرة ٣–٤ أفراد",
-  "كفاءة طاقة A بتقلل تكلفة التشغيل على المدى الطويل",
-  "EcoBubble بيحل المنظف أسرع في الماء البارد",
-  "SmartThings وتشخيص ذكي — متابعة الغسيل من الموبايل"
+  "٨ كجم مناسب لأسرة ٣–٤ أفراد",
+  "١٤٠٠ لفة عصر — هدوم أنشف في وقت أقل",
+  "محرك Digital Inverter بضمان ١٠ سنين على المحرك",
+  "Ecobubble بتغسل على حرارة أقل",
+  "واي فاي وSmartThings"
  ],
  "cons": [
-  "مفيش خاصية Aqua Hose في الموديل ده",
-  "اللون أسود كافيار بس",
-  "السعة ٨ كجم أقل من موديلات ٩–١١ كجم لو البيت كبير"
+  "أسود بيبان عليه الوبر والتراب أسرع",
+  "عمق ٥٥٠ مم — قِس المكان قبل الشراء",
+  "ضمان الـ١٠ سنين على المحرك بس مش الغسالة كلها"
  ],
- "best_for": "أسرة ٣–٤ أفراد، شقة متوسطة، واستخدام ٣–٤ مرات أسبوعيًا.",
- "watch_out": "راجع التوصيل الكهربائي والتأريض في دليل المستخدم، وسيب مسافة تهوية حوالين الجهاز.",
- "sources": [
-  {
-   "label": "صفحة المنتج على سامسونج مصر",
-   "url": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5000c-front-loading-eco-bubble-smartthings-ai-energy-mode-less-microfiber-cycle-8kg-black-ww80cgc0edabas/",
-   "checked": "2026-12-31"
-  }
+ "best_for": "أسرة ٣–٤ أفراد عايزة غسالة أمامي ٨ كجم بسرعة عصر عالية.",
+ "watch_out": "الضمان الطويل المعلن ١٠ سنين بيغطي المحرك فقط — اسأل البائع عن مدة ضمان باقي الأجزاء.",
+ "tags": [
+  "أمامي",
+  "إنفرتر",
+  "٨ كجم"
  ],
- "tags": ["تحميل أمامي", "٨ كجم", "EcoBubble", "SmartThings"],
- "added": "2026-12-31",
- "updated": "2026-12-31",
+ "added": "2027-01-01",
+ "updated": "2027-01-01",
  "id": "samsung-ww80cgc0edabas",
  "image": "assets/img/products/samsung-ww80cgc0edabas.webp",
+ "image_source": {
+  "label": "صورة المنتج — سامسونج مصر (الموقع الرسمي)",
+  "page": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5000c-front-loading-eco-bubble-smartthings-ai-energy-mode-less-microfiber-cycle-8kg-black-ww80cgc0edabas/",
+  "asset": "https://images.samsung.com/is/image/samsung/p6pim/eg/ww80cgc0edabas/gallery/eg-ww5000c-ww80cgc0edabas-551739791_10159309084810?$1164_776_PNG$",
+  "checked": "2027-01-01"
+ },
+ "order": 11,
  "image_w": 900,
  "image_h": 600,
- "image_source": {
-  "label": "صورة المنتج — الموقع الرسمي سامسونج مصر",
-  "page": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5000c-front-loading-eco-bubble-smartthings-ai-energy-mode-less-microfiber-cycle-8kg-black-ww80cgc0edabas/",
-  "asset": "https://images.samsung.com/is/image/samsung/p6pim/eg/ww80cgc0edabas/gallery/eg-ww5000c-ww80cgc0edabas-551739791_10159309084810",
-  "checked": "2026-12-31"
- }
+ "sources": [
+  {
+   "label": "صفحة المنتج على سامسونج مصر (الموقع الرسمي)",
+   "url": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5000c-front-loading-eco-bubble-smartthings-ai-energy-mode-less-microfiber-cycle-8kg-black-ww80cgc0edabas/",
+   "checked": "2027-01-01"
+  },
+  {
+   "label": "صورة المنتج — سامسونج مصر",
+   "url": "https://www.samsung.com/eg/washers-and-dryers/washing-machines/ww5000c-front-loading-eco-bubble-smartthings-ai-energy-mode-less-microfiber-cycle-8kg-black-ww80cgc0edabas/",
+   "checked": "2027-01-01"
+  }
+ ]
 }

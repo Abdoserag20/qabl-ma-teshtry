@@ -1,0 +1,68 @@
+{
+ "slug": "fresh-fl-dd-inverter-9kg-g2",
+ "name": "غسالة فريش ٩ كجم إنفرتر دفع مباشر — FL-DD Inverter 09Kgs G2-CG",
+ "brand": "Fresh",
+ "model": "FL–DD Inverter–09Kgs -G2-CG",
+ "category": "washing-machines",
+ "summary": "غسالة تحميل أمامي فريش ٩ كجم بمحرك إنفرتر دفع مباشر وباب زجاج وبرنامج غسيل سريع ١٥ دقيقة، بلون رمادي غامق وضمان ٥ سنين داخلي وخارجي.",
+ "specs": {
+  "السعة": "٩ كجم",
+  "نوع التحميل": "أمامي",
+  "المحرك": "إنفرتر دفع مباشر (Direct Drive)",
+  "اللون": "رمادي غامق",
+  "الباب": "زجاج",
+  "دورة الغسيل السريع": "١٥ دقيقة",
+  "الضمان": "٥ سنين داخلي و٥ سنين خارجي",
+  "سرعة الدوران": "مش متوفر على صفحة المنتج",
+  "الأبعاد": "مش متوفر على صفحة المنتج"
+ },
+ "specs_short": [
+  "٩ كجم",
+  "إنفرتر دفع مباشر",
+  "ضمان ٥ سنين",
+  "باب زجاج"
+ ],
+ "pros": [
+  "٩ كجم سعة كبيرة لأسرة ٤–٥ أفراد",
+  "محرك إنفرتر دفع مباشر — أهدأ وأوفر من المحرك العادي",
+  "ضمان ٥ سنين داخلي وخارجي",
+  "دورة سريعة ١٥ دقيقة للغسيل الخفيف",
+  "باب زجاج وشكل حديث"
+ ],
+ "cons": [
+  "سرعة الدوران والأبعاد مش منشورة على صفحة المنتج — لازم تتأكد من البائع",
+  "اللون الرمادي الغامق بيبان عليه التراب أكتر من الفضي"
+ ],
+ "best_for": "أسرة ٤–٥ أفراد عايزة سعة ٩ كجم بضمان طويل وسعر أقل من الماركات المستوردة.",
+ "watch_out": "سرعة العصر والأبعاد مش مذكورة على الصفحة الرسمية — اسأل البائع عنهم قبل الشراء عشان تتأكد إنها هتدخل مكانها.",
+ "tags": [
+  "أمامي",
+  "إنفرتر",
+  "٩ كجم"
+ ],
+ "added": "2027-01-01",
+ "updated": "2027-01-01",
+ "id": "fresh-fl-dd-inverter-9kg-g2",
+ "image": "assets/img/products/fresh-fl-dd-inverter-9kg-g2.webp",
+ "image_source": {
+  "label": "صورة المنتج — فريش مصر (الموقع الرسمي)",
+  "page": "https://fresh.com.eg/ar/products/fresh-washing-machine-09-kgs-inverter-direct-drive-g2-cg",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/9/k/9k-cg-g2_1_.jpg",
+  "checked": "2027-01-01"
+ },
+ "order": 12,
+ "image_w": 899,
+ "image_h": 900,
+ "sources": [
+  {
+   "label": "صفحة المنتج على فريش مصر (الموقع الرسمي)",
+   "url": "https://fresh.com.eg/ar/products/fresh-washing-machine-09-kgs-inverter-direct-drive-g2-cg",
+   "checked": "2027-01-01"
+  },
+  {
+   "label": "صورة المنتج — فريش مصر",
+   "url": "https://fresh.com.eg/ar/products/fresh-washing-machine-09-kgs-inverter-direct-drive-g2-cg",
+   "checked": "2027-01-01"
+  }
+ ]
+}
