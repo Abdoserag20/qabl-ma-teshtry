@@ -1,0 +1,68 @@
+{
+ "slug": "tornado-eha-65tsd-f",
+ "name": "سخان تورنيدو ٦٥ لتر بشاشة ديجيتال — EHA-65TSD-F",
+ "brand": "Tornado",
+ "model": "EHA-65TSD-F",
+ "category": "water-heaters",
+ "summary": "سخان تخزين كهربائي ٦٥ لتر بشاشة ديجيتال ولمبات LED و٢ ثرموستات، كفاءة (A)، بضمان ١٠ سنين.",
+ "specs": {
+  "السعة": "٦٥ لتر",
+  "الشاشة": "ديجيتال",
+  "مؤشر التسخين": "لمبات LED",
+  "عدد الثرموستات": "٢",
+  "مستوى كفاءة الطاقة": "(A)",
+  "الأبعاد": "ارتفاع ٧٢٧ مم × قطر ٤٢٠ مم",
+  "الوزن الصافي": "١١.٥ كجم",
+  "بلد المنشأ": "مصر",
+  "الضمان": "١٠ سنين شامل",
+  "اللون": "أوف وايت"
+ },
+ "specs_short": [
+  "٦٥ لتر",
+  "ديجيتال",
+  "ضمان ١٠ سنين",
+  "كفاءة (A)"
+ ],
+ "pros": [
+  "٦٥ لتر — أكبر سعة في السخانات اللي عندنا",
+  "ضمان ١٠ سنين شامل",
+  "شاشة ديجيتال و٢ ثرموستات وكفاءة (A)",
+  "قطر ٤٢٠ مم — أرفع من موديلات ٦٠ لتر"
+ ],
+ "cons": [
+  "صفحة المنتج مش بتذكر القدرة بالوات — لازم تتأكد من التاجر",
+  "الارتفاع ٧٢٧ مم محتاج مساحة رأسية",
+  "سخان تخزين باستهلاك حفظ حرارة"
+ ],
+ "best_for": "أسرة كبيرة محتاجة مياه ساخنة أكتر مع ضمان طويل.",
+ "watch_out": "اسأل التاجر عن القدرة بالوات (مش مذكورة في صفحة المصنّع).",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-electric-water-heater-65-litre-with-digital-screen-in-off-white-color-eha-65tsd-f",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-electric-water-heater-65-litre-with-digital-screen-in-off-white-color-eha-65tsd-f",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "كهربائي",
+  "٦٥ لتر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-eha-65tsd-f",
+ "image": "assets/img/products/tornado-eha-65tsd-f.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/ar/tornado-electric-water-heater-65-litre-with-digital-screen-in-off-white-color-eha-65tsd-f",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado-electric-water-heater-65-litre-with-digital-screen-in-off-white-color-eha-65tsd-f-zoom.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 13,
+ "image_w": 600,
+ "image_h": 480
+}

@@ -1,0 +1,70 @@
+{
+ "slug": "tornado-tsf-18mb",
+ "name": "مروحة استاند تورنيدو ١٨ بوصة — TSF-18MB",
+ "brand": "Tornado",
+ "model": "TSF-18MB",
+ "category": "fans",
+ "summary": "مروحة استاند ١٨ بوصة بأربع ريش بلاستيك و٣ سرعات، كفاءة (A)، وزن ١١ كجم، بضمان ٥ سنين.",
+ "specs": {
+  "النوع": "مروحة استاند",
+  "الحجم": "١٨ بوصة",
+  "عدد الريش": "٤ ريش بلاستيك",
+  "السرعات": "٣ سرعات",
+  "ريموت كنترول": "بدون",
+  "المؤقت": "لا يوجد",
+  "مستوى كفاءة الطاقة": "(A)",
+  "الوزن الصافي": "١١ كجم",
+  "الوزن الإجمالي": "١٢.٥ كجم",
+  "بلد المنشأ": "مصر",
+  "الضمان": "٥ سنين شامل",
+  "اللون": "أسود × أحمر"
+ },
+ "specs_short": [
+  "١٨ بوصة",
+  "٣ سرعات",
+  "كفاءة (A)",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "١٨ بوصة — أكبر من ١٦ بوصة، تدفق هواء أقوى للصالات",
+  "كفاءة طاقة (A) وضمان ٥ سنين شامل",
+  "وزن ١١ كجم — ثبات عالي مش بتتحرك",
+  "صناعة مصرية"
+ ],
+ "cons": [
+  "مفيش ريموت ولا تايمر",
+  "١١ كجم — تقيلة في النقل بين الأوض",
+  "مفيش قدرة وات في جدول المواصفات"
+ ],
+ "best_for": "صالة أو غرفة معيشة كبيرة محتاجة مروحة أرضية ثابتة.",
+ "watch_out": "قارن مع TSF-16W: ١٦ بوصة أخف (٨ كجم) بس تدفق أقل.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/tornado-stand-fan-18-inch-4-plastic-blades-3-speeds-black-x-red-color-tsf-18mb",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/tornado-stand-fan-18-inch-4-plastic-blades-3-speeds-black-x-red-color-tsf-18mb",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "استاند",
+  "١٨ بوصة"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-tsf-18mb",
+ "image": "assets/img/products/tornado-tsf-18mb.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/pub/en/tornado-stand-fan-18-inch-4-plastic-blades-3-speeds-black-x-red-color-tsf-18mb",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado-stand-fan-18-inch-4-plastic-blades-3-speeds-black-x-red-color-tsf-18mb-front.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 17,
+ "image_w": 600,
+ "image_h": 600
+}

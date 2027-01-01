@@ -1,0 +1,71 @@
+{
+ "slug": "tornado-pi604gafg",
+ "name": "مسطح طبخ تورنيدو بلت إن ٦٠ سم ٤ شعلات — PI604GAFG-1",
+ "brand": "Tornado",
+ "model": "PI604GAFG-1",
+ "category": "cookers",
+ "summary": "مسطح بلت إن زجاج أسود مقوى ٦٠ سم بأربع شعلات غاز وإشعال إلكتروني وحمالات حديد زهر، كفاءة (A)، بضمان ٣ سنين.",
+ "specs": {
+  "المقاس": "٦٠ × ٦٠ سم",
+  "عدد الشعلات": "٤ شعلات غاز + شعلة ثلاثية",
+  "السطح": "زجاج أسود مقوى",
+  "الإشعال": "إلكتروني",
+  "الأمان": "أمان كامل للشعلات",
+  "الحمالات": "حديد زهر",
+  "التحكم": "أمامي",
+  "مستوى كفاءة الطاقة": "(A)",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٦٠٠ × ٥١٠ × ١١٢ مم",
+  "الوزن الصافي": "١٢.٥ كجم",
+  "بلد المنشأ": "مصر",
+  "الضمان": "٣ سنين شامل",
+  "اللون": "أسود"
+ },
+ "specs_short": [
+  "بلت إن",
+  "٤ شعلات",
+  "إشعال إلكتروني",
+  "ضمان ٣ سنين"
+ ],
+ "pros": [
+  "بلت إن زجاج أسود — شكل مودرن وسهل التنظيف",
+  "٤ شعلات + شعلة ثلاثية، وحمالات حديد زهر بتستحمل القدور التقيلة",
+  "إشعال إلكتروني وأمان كامل للشعلات",
+  "كفاءة طاقة (A) وضمان ٣ سنين"
+ ],
+ "cons": [
+  "بلت إن محتاج قص رخامة وفني — تكلفة إضافية",
+  "مش موضّح في الصفحة إذا كان بيشتغل بالغاز الطبيعي ولا الأنبوبة",
+  "الزجاج بيتأثر بالحرارة المفاجئة"
+ ],
+ "best_for": "مطبخ مودرن أو تجديد مطبخ بسطح طبخ مسطّح.",
+ "watch_out": "اتأكد من نوع الغاز (طبيعي/أنبوبة) ومن مقاس فتحة الرخامة قبل الشراء.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-built-in-hob-gas-cooker-60cm-4-burners-black-glass-tempered-pi604gafg-1",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-built-in-hob-gas-cooker-60cm-4-burners-black-glass-tempered-pi604gafg-1",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "بلت إن",
+  "٤ شعلات"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-pi604gafg",
+ "image": "assets/img/products/tornado-pi604gafg.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/ar/tornado-built-in-hob-gas-cooker-60cm-4-burners-black-glass-tempered-pi604gafg-1",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado-built-in-hob-gas-cooker-60cm-4-burners-black-glass-pi604gafg-1.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 13,
+ "image_w": 600,
+ "image_h": 600
+}

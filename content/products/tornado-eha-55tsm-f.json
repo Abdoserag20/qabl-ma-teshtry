@@ -1,0 +1,70 @@
+{
+ "slug": "tornado-eha-55tsm-f",
+ "name": "سخان تورنيدو كهرباء ٥٥ لتر — EHA-55TSM-F",
+ "brand": "Tornado",
+ "model": "EHA-55TSM-F",
+ "category": "water-heaters",
+ "summary": "سخان تخزين كهربائي ٥٥ لتر بقدرة ١٨٠٠ وات، عنصر تسخين استانلس و٢ ثرموستات ولمبة LED، كفاءة (A)، بضمان ١٠ سنين.",
+ "specs": {
+  "السعة": "٥٥ لتر",
+  "القدرة": "١٨٠٠ وات",
+  "مستوى كفاءة الطاقة": "(A)",
+  "عنصر التسخين": "استانلس ستيل",
+  "عدد الثرموستات": "٢",
+  "مؤشر الحرارة": "لمبة LED (أحمر تسخين / أخضر جاهز)",
+  "الحماية من الترسبات": "الأجزاء الخارجية معالجة",
+  "الأبعاد (طول × عرض × ارتفاع)": "٤٢٠ × ٤٢٠ × ٦٢٣ مم",
+  "الوزن الصافي": "٩.٧ كجم",
+  "بلد المنشأ": "مصر",
+  "الضمان": "١٠ سنين شامل",
+  "اللون": "أوف وايت"
+ },
+ "specs_short": [
+  "٥٥ لتر",
+  "١٨٠٠ وات",
+  "ضمان ١٠ سنين",
+  "كفاءة (A)"
+ ],
+ "pros": [
+  "ضمان ١٠ سنين — أطول ضمان سخان في الكتالوج",
+  "كفاءة طاقة (A) — من أعلى الفئات",
+  "٢ ثرموستات للتحكم في الحرارة ولمبة LED بتوضّح حالة التسخين",
+  "عنصر استانلس وأجزاء معالجة ضد ترسب الأملاح"
+ ],
+ "cons": [
+  "سخان تخزين: استهلاك مستمر في حفظ الحرارة",
+  "الوزن ٩.٧ كجم — محتاج تثبيت قوي",
+  "التركيب مش داخل الضمان"
+ ],
+ "best_for": "أسرة ٣–٤ أفراد عايزة سخان بضمان طويل وكفاءة عالية.",
+ "watch_out": "اتأكد من تحمل الحيطة للوزن، واسأل عن سعر التركيب.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-electric-water-heater-55-litre-led-lamp-indicator-off-white-color-eha-55tsm-f",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-electric-water-heater-55-litre-led-lamp-indicator-off-white-color-eha-55tsm-f",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "كهربائي",
+  "٥٥ لتر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-eha-55tsm-f",
+ "image": "assets/img/products/tornado-eha-55tsm-f.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/ar/tornado-electric-water-heater-55-litre-led-lamp-indicator-off-white-color-eha-55tsm-f",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado-electric-water-heater-55-l-led-lamp-off-white-eha-55tsm-f.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 11,
+ "image_w": 600,
+ "image_h": 600
+}

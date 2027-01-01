@@ -1,0 +1,71 @@
+{
+ "slug": "tornado-tvc-180sg",
+ "name": "مكنسة تورنيدو ١٨٠٠ وات فلتر مضاد للبكتيريا — TVC-180SG",
+ "brand": "Tornado",
+ "model": "TVC-180SG",
+ "category": "vacuum-cleaners",
+ "summary": "مكنسة كهربائية ١٨٠٠ وات بقوة شفط ٣٢٠ وات وكيس قماش ٤ لتر وفلتر مضاد للبكتيريا، بضمان سنة.",
+ "specs": {
+  "القدرة": "١٨٠٠ وات",
+  "قوة الشفط": "٣٢٠ وات",
+  "سعة كيس الأتربة": "٤ لتر",
+  "نوع الكيس": "قماش سهل التنظيف",
+  "الفلتر": "مضاد للبكتيريا",
+  "طول السلك": "٥ متر",
+  "سحب السلك": "تلقائي (بكرة)",
+  "مستوى كفاءة الطاقة": "(C)",
+  "الأبعاد (عرض × طول × ارتفاع)": "٣٠٠ × ٤٥٦ × ٢٢٠ مم",
+  "الوزن الصافي": "٤.٧ كجم",
+  "بلد المنشأ": "مصر",
+  "الضمان": "سنة شاملة",
+  "اللون": "رمادي × أسود"
+ },
+ "specs_short": [
+  "١٨٠٠ وات",
+  "٣٢٠ وات شفط",
+  "كيس قماش",
+  "فلتر مضاد للبكتيريا"
+ ],
+ "pros": [
+  "٣٢٠ وات شفط مع ١٨٠٠ وات — من أقوى المكانس في الكتالوج",
+  "كيس قماش قابل للغسل — مش محتاج أكياس تتباع كل شوية",
+  "فلتر مضاد للبكتيريا وسحب سلك تلقائي",
+  "وزن ٤.٧ كجم — أخف من مكنسة ٢٢٠٠ وات"
+ ],
+ "cons": [
+  "ضمان سنة واحدة",
+  "كفاءة طاقة (C) — متوسطة",
+  "كيس القماش محتاج تنظيف بعد كل استخدام"
+ ],
+ "best_for": "بيت فيه سجاد ومحتاج شفط قوي من غير مصاريف أكياس.",
+ "watch_out": "اسأل عن توفر قطع الغيار والفرش في مصر.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-vacuum-cleaner-1800-watt-anti-bacteria-filter-grey-x-black-tvc-180sg",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-vacuum-cleaner-1800-watt-anti-bacteria-filter-grey-x-black-tvc-180sg",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "١٨٠٠ وات",
+  "كيس قماش"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-tvc-180sg",
+ "image": "assets/img/products/tornado-tvc-180sg.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/ar/tornado-vacuum-cleaner-1800-watt-anti-bacteria-filter-grey-x-black-tvc-180sg",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado-vacuum-cleaner-1800-watt-anti-bacteria-filter-grey-tvc-180sg.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 10,
+ "image_w": 600,
+ "image_h": 600
+}

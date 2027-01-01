@@ -1,0 +1,63 @@
+{
+ "slug": "tornado-bl-600t",
+ "name": "خلاط تورنيدو ٦٠٠ وات ١.٥ لتر — BL-600T",
+ "brand": "Tornado",
+ "model": "BL-600T",
+ "category": "kitchen-appliances",
+ "summary": "خلاط كهربائي ٦٠٠ وات بسعة ١.٥ لتر و٣ سرعات، بلون سيلفر، بضمان سنة.",
+ "specs": {
+  "السعة": "١.٥ لتر",
+  "القدرة": "٦٠٠ وات",
+  "السرعات": "٣",
+  "اللون": "سيلفر",
+  "الضمان": "سنة شاملة"
+ },
+ "specs_short": [
+  "٦٠٠ وات",
+  "١.٥ لتر",
+  "٣ سرعات",
+  "سيلفر"
+ ],
+ "pros": [
+  "١.٥ لتر — سعة كافية لعصير أسرة صغيرة",
+  "٦٠٠ وات و٣ سرعات",
+  "سيلفر — بيبان نضيف",
+  "سعر اقتصادي"
+ ],
+ "cons": [
+  "ضمان سنة واحدة",
+  "صفحة المنتج مش بتذكر عدد الشفرات ولا وجود مطحنة",
+  "مفيش أرقام عن سرعة الدوران"
+ ],
+ "best_for": "مطبخ بيحتاج خلاط للعصائر اليومية.",
+ "watch_out": "اسأل التاجر إن كان معاه مطحنة/كبة ولا لأ.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-electric-blender-600-watt-1-5-liter-3-speeds-control-silver-color-bl-600t",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-electric-blender-600-watt-1-5-liter-3-speeds-control-silver-color-bl-600t",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "خلاط",
+  "٦٠٠ وات"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-bl-600t",
+ "image": "assets/img/products/tornado-bl-600t.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/ar/tornado-electric-blender-600-watt-1-5-liter-3-speeds-control-silver-color-bl-600t",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado-electric-blender-600-watt-1-5-liter-3-speeds-silver-bl-600t.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 12,
+ "image_w": 600,
+ "image_h": 600
+}
