@@ -1,0 +1,65 @@
+{
+ "slug": "toshiba-dr200acme",
+ "name": "مكنسة توشيبا برميلية ٢٠٠٠ وات بوظيفة بلاور",
+ "brand": "Toshiba",
+ "model": "DR200ACME(B)",
+ "category": "vacuum-cleaners",
+ "summary": "مكنسة برميلية ٢٠٠٠ وات بقوة شفط ٢٨٠ وات ووظيفة طرد (بلاور) لتنظيف الأماكن الضيقة، وزن ٧.٤ كجم، بضمان سنة.",
+ "specs": {
+  "القدرة": "٢٠٠٠ وات",
+  "قوة الشفط": "٢٨٠ وات",
+  "وظيفة إضافية": "طرد هواء (بلاور)",
+  "الوزن الصافي": "٧.٤ كجم",
+  "الأبعاد": "٤١١ × ٣٦١ × ٦٤٥ مم",
+  "اللون": "أزرق × أسود",
+  "الضمان": "سنة شاملة"
+ },
+ "specs_short": [
+  "٢٠٠٠ وات",
+  "بلاور",
+  "٢٨٠ وات شفط",
+  "٧.٤ كجم"
+ ],
+ "pros": [
+  "وظيفة البلاور — بتنفخ الهوا لتنظيف الشرفات والزوايا والحدائق",
+  "٢٠٠٠ وات و٢٨٠ وات شفط",
+  "برميلية بسعة كبيرة (الأبعاد ٦٤٥ مم ارتفاع)",
+  "لون أزرق × أسود"
+ ],
+ "cons": [
+  "٧.٤ كجم — تقيلة في النقل بين الأدوار",
+  "ضمان سنة واحدة",
+  "مفيش سعة أتربة أو نوع فلتر مذكورين في صفحة المنتج"
+ ],
+ "best_for": "بيت فيه شرفة أو حديقة صغيرة محتاجة شفط ونفخ في نفس الجهاز.",
+ "watch_out": "اتأكد من توفر أكياس/فلتر الموديل ده في السوق المصري قبل الشراء.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Toshiba",
+   "url": "https://www.toshiba-lifestyle.com/eg/small-appliances/vacuum-cleaner/toshiba-pail-can-vacuum-cleaner-2000watt--blower",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Toshiba",
+   "url": "https://www.toshiba-lifestyle.com/eg/small-appliances/vacuum-cleaner/toshiba-pail-can-vacuum-cleaner-2000watt--blower",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٢٠٠٠ وات",
+  "بلاور"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "toshiba-dr200acme",
+ "image": "assets/img/products/toshiba-dr200acme.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Toshiba",
+  "page": "https://www.toshiba-lifestyle.com/eg/small-appliances/vacuum-cleaner/toshiba-pail-can-vacuum-cleaner-2000watt--blower",
+  "asset": "https://web-res.midea.com/content/dam/toshiba-aem/eg/eg-new-assets/vc/200ac/dr200acme1.png/jcr:content/renditions/dr200acme1.webp",
+  "checked": "2026-12-31"
+ },
+ "order": 5,
+ "image_w": 900,
+ "image_h": 900
+}

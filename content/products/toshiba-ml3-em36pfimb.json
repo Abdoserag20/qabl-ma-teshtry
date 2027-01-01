@@ -1,0 +1,68 @@
+{
+ "slug": "toshiba-ml3-em36pfimb",
+ "name": "ميكروويف توشيبا ٣٦ لتر ١٢٠٠ وات إنفرتر",
+ "brand": "Toshiba",
+ "model": "ML3-EM36PFI(MB)",
+ "category": "microwaves",
+ "summary": "ميكروويف ٣٦ لتر بقدرة ١٢٠٠ وات وتقنية الإنفرتر ومستشعر ذكي و٨ برامج، بضمان سنتين و١٠ سنين على الماجنترون.",
+ "specs": {
+  "السعة الصافية": "٣٦ لتر",
+  "القدرة": "١٢٠٠ وات",
+  "تقنية التسخين": "Origin Inverter",
+  "عدد البرامج": "٨ برامج",
+  "مستشعر ذكي": "نعم",
+  "التحكم": "إلكتروني",
+  "فك التجميد": "نعم",
+  "الأبعاد (عرض × عمق × ارتفاع)": "٥١٩ × ٤٠٧ × ٣١٧.٥ مم",
+  "الضمان": "سنتان شامل + ١٠ سنين ماجنترون",
+  "اللون": "أسود"
+ },
+ "specs_short": [
+  "٣٦ لتر",
+  "١٢٠٠ وات",
+  "إنفرتر",
+  "مستشعر ذكي"
+ ],
+ "pros": [
+  "٣٦ لتر و١٢٠٠ وات — أكبر وأقوى من ميكروويف ٢٥ لتر",
+  "مستشعر ذكي بيعدّل وقت التسخين حسب الأكل",
+  "إنفرتر لحرارة متساوية",
+  "١٠ سنين ضمان على الماجنترون"
+ ],
+ "cons": [
+  "عرض ٥١٩ مم — محتاج رصّة أوسع",
+  "مفيش شواية مذكورة",
+  "١٢٠٠ وات بيسحب كهربا أكتر من ٩٠٠ وات"
+ ],
+ "best_for": "أسرة كبيرة أو حد بيسخّن أطباق كبيرة بسرعة.",
+ "watch_out": "قِس الرصّة (٥١٩ × ٤٠٧ مم) قبل الشراء.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Toshiba",
+   "url": "https://www.toshiba-lifestyle.com/eg/small-appliances/microwave/toshiba-microwave-36-l-1200-w-inverter-black-ml3-em36pfimb",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Toshiba",
+   "url": "https://www.toshiba-lifestyle.com/eg/small-appliances/microwave/toshiba-microwave-36-l-1200-w-inverter-black-ml3-em36pfimb",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٣٦ لتر",
+  "١٢٠٠ وات"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "toshiba-ml3-em36pfimb",
+ "image": "assets/img/products/toshiba-ml3-em36pfimb.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Toshiba",
+  "page": "https://www.toshiba-lifestyle.com/eg/small-appliances/microwave/toshiba-microwave-36-l-1200-w-inverter-black-ml3-em36pfimb",
+  "asset": "https://web-res.midea.com/content/dam/toshiba-aem/eg/eg-new-assets/small-appliances/microwave/ml3-em36pfi(mb)/product-images/A-ML3-EM36PFI-MB-front-v1.png/jcr:content/renditions/A-ML3-EM36PFI-MB-front-v1.webp",
+  "checked": "2026-12-31"
+ },
+ "order": 8,
+ "image_w": 900,
+ "image_h": 900
+}

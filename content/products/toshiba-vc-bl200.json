@@ -1,0 +1,65 @@
+{
+ "slug": "toshiba-vc-bl200",
+ "name": "مكنسة توشيبا ٢٠٠٠ وات بفلتر HEPA",
+ "brand": "Toshiba",
+ "model": "VC-BL200(B)",
+ "category": "vacuum-cleaners",
+ "summary": "مكنسة كهربائية ٢٠٠٠ وات بقوة شفط ٢٨٠ وات وفلتر HEPA لتنقية الهواء، وزن ٦.٣ كجم، بضمان سنة.",
+ "specs": {
+  "القدرة": "٢٠٠٠ وات",
+  "قوة الشفط": "٢٨٠ وات",
+  "الفلتر": "HEPA",
+  "الوزن الصافي": "٦.٣ كجم",
+  "الأبعاد": "٥٧٧ × ٣٣٣ × ٣٠٠ مم",
+  "اللون": "أسود × أحمر",
+  "الضمان": "سنة شاملة"
+ },
+ "specs_short": [
+  "٢٠٠٠ وات",
+  "فلتر HEPA",
+  "٢٨٠ وات شفط",
+  "٦.٣ كجم"
+ ],
+ "pros": [
+  "٢٠٠٠ وات و٢٨٠ وات شفط — قدرة عالية للتنضيف العميق",
+  "فلتر HEPA — بيحتجز حبيبات صغيرة أكتر من الفلاتر العادية",
+  "وزن ٦.٣ كجم — أخف من مكنسة سامسونج ١٨٠٠ وات اللي عندنا (٤.٦ كجم للوحدة بس)",
+  "سعرها عادة أقل من الكانستر بدون كيس"
+ ],
+ "cons": [
+  "ضمان سنة واحدة بس",
+  "مفيش سعة أتربة أو نوع الكيس مذكورين في صفحة المنتج",
+  "الأبعاد المذكورة مش موضّح إذا كانت للجهاز ولا للعلبة"
+ ],
+ "best_for": "بيت فيه سجاد ومحتاج شفط قوي بسعر اقتصادي.",
+ "watch_out": "اسأل عن نوع الأكياس وتوفرها قبل الشراء — الأكياس مصروف متكرر.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Toshiba",
+   "url": "https://www.toshiba-lifestyle.com/eg/small-appliances/vacuum-cleaner/toshibavacuumcleaner2000watt",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Toshiba",
+   "url": "https://www.toshiba-lifestyle.com/eg/small-appliances/vacuum-cleaner/toshibavacuumcleaner2000watt",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٢٠٠٠ وات",
+  "HEPA"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "toshiba-vc-bl200",
+ "image": "assets/img/products/toshiba-vc-bl200.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Toshiba",
+  "page": "https://www.toshiba-lifestyle.com/eg/small-appliances/vacuum-cleaner/toshibavacuumcleaner2000watt",
+  "asset": "https://web-res.midea.com/content/dam/toshiba-aem/eg/eg-new-assets/vc/bl200/98972f4bbd6271643531717ce25bd7b2.jpg/jcr:content/renditions/98972f4bbd6271643531717ce25bd7b2.webp",
+  "checked": "2026-12-31"
+ },
+ "order": 4,
+ "image_w": 900,
+ "image_h": 900
+}

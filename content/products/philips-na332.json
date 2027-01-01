@@ -1,0 +1,64 @@
+{
+ "slug": "philips-na332",
+ "name": "قلاية هوائية فيليبس 3000 Series — ٦.٢ لتر",
+ "brand": "Philips",
+ "model": "NA332/00",
+ "category": "kitchen-appliances",
+ "summary": "قلاية هوائية ٦.٢ لتر بتقنية RapidAir Plus و١٦ وظيفة طهي ونافذة لمتابعة الأكل أثناء الطهي.",
+ "specs": {
+  "السعة": "٦.٢ لتر",
+  "عدد الوظائف": "١٦ وظيفة",
+  "تقنية الطهي": "RapidAir Plus",
+  "نافذة متابعة": "نعم",
+  "الموديل": "NA332/00",
+  "الماركة": "Philips"
+ },
+ "specs_short": [
+  "٦.٢ لتر",
+  "١٦ وظيفة",
+  "RapidAir Plus",
+  "نافذة طهي"
+ ],
+ "pros": [
+  "١٦ وظيفة — من الخبز السريع للطهي البطيء، مش قلي بس",
+  "تقنية RapidAir Plus بتوزّع الهوا السخن حوالين الأكل وفي وسطه",
+  "نافذة في الدرج — بتشوف الأكل من غير ما تفتح",
+  "٦.٢ لتر — مقاس متوسط بينفع لأسرة ٣–٤"
+ ],
+ "cons": [
+  "صفحة المنتج مش بتذكر القدرة بالواط ولا مدى الحرارة",
+  "النافذة والتصميم بيخلّوا التنظيف أطول شوية",
+  "مفيش أبعاد مذكورة — لازم تتأكد من مساحة الرصّة"
+ ],
+ "best_for": "أسرة صغيرة أو متوسطة عايزة قلاية هوائية بوظائف متعددة.",
+ "watch_out": "اسأل التاجر عن القدرة بالواط والأبعاد قبل الشراء.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Philips",
+   "url": "https://www.philips.com.eg/c-p/NA332_00/3000-series-airfryer-6.2l",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Philips",
+   "url": "https://www.philips.com.eg/c-p/NA332_00/3000-series-airfryer-6.2l",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٦.٢ لتر",
+  "قلاية هوائية"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "philips-na332",
+ "image": "assets/img/products/philips-na332.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Philips",
+  "page": "https://www.philips.com.eg/c-p/NA332_00/3000-series-airfryer-6.2l",
+  "asset": "https://images.philips.com/is/image/philipsconsumer/vrs_705e8cff_a18b_45a1_af6908a4c845721f?$png$&wid=1000&hei=1000&fit=constrain",
+  "checked": "2026-12-31"
+ },
+ "order": 7,
+ "image_w": 900,
+ "image_h": 900
+}

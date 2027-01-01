@@ -1,0 +1,67 @@
+{
+ "slug": "toshiba-f-ase50egk",
+ "name": "مروحة توشيبا استاند ١٨ بوصة بتايمر",
+ "brand": "Toshiba",
+ "model": "F-ASE50EG(K)",
+ "category": "fans",
+ "summary": "مروحة استاند ١٨ بوصة بخمس ريش و٣ سرعات وتايمر، محرك نحاس يصل إلى ١٣٠٠ لفة/دقيقة وتدفق هواء حتى ٢٠ متر، بضمان ٥ سنين.",
+ "specs": {
+  "الحجم": "١٨ بوصة",
+  "عدد الريش": "٥",
+  "السرعات": "٣",
+  "التايمر": "نعم",
+  "تدفق الهواء": "حتى ٢٠ متر",
+  "المحرك": "نحاس ١٠٠٪ — حتى ١٣٠٠ لفة/دقيقة",
+  "الأبعاد (عرض × عمق × ارتفاع)": "٤٥٢ × ٤٠٠ × ١٣٧٠ مم",
+  "الضمان": "٥ سنين شامل",
+  "اللون": "أسود"
+ },
+ "specs_short": [
+  "١٨ بوصة",
+  "٥ ريش",
+  "تايمر",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "١٨ بوصة بخمس ريش — تدفق هواء أقوى من المراوح ثلاثية الريش",
+  "محرك نحاس ١٠٠٪ برولمان بلي — احتكاك واهتزاز أقل وعمر أطول",
+  "تايمر — بتقفل لوحدها بعد المدة اللي تحددها",
+  "ضمان ٥ سنين شامل، أطول من المعتاد في المراوح"
+ ],
+ "cons": [
+  "التحكم ميكانيكي مش ديجيتال، ومفيش ريموت في الموديل ده",
+  "مستوى الصوت مش مذكور في صفحة المنتج",
+  "الارتفاع ١٣٧ سم محتاج مساحة"
+ ],
+ "best_for": "صالة أو غرفة معيشة محتاجة مروحة قوية بتايمر تشتغل بالليل.",
+ "watch_out": "قارن مع F-ASE60EG(K) لو عايز ريموت وشاشة ديجيتال.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Toshiba",
+   "url": "https://www.toshiba-lifestyle.com/eg/small-appliances/fans/toshiba-stand-fan-18-inch-black-remote-control-f-ase50eg-k",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Toshiba",
+   "url": "https://www.toshiba-lifestyle.com/eg/small-appliances/fans/toshiba-stand-fan-18-inch-black-remote-control-f-ase50eg-k",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "١٨ بوصة",
+  "تايمر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "toshiba-f-ase50egk",
+ "image": "assets/img/products/toshiba-f-ase50egk.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Toshiba",
+  "page": "https://www.toshiba-lifestyle.com/eg/small-appliances/fans/toshiba-stand-fan-18-inch-black-remote-control-f-ase50eg-k",
+  "asset": "https://web-res.midea.com/content/dam/toshiba-aem/eg/eg-new-assets/small-appliances/fans/f-ase50eg(k)/product-image/A-F-ASE50EG-K-front-v1.jpg/jcr:content/renditions/A-F-ASE50EG-K-front-v1.webp",
+  "checked": "2026-12-31"
+ },
+ "order": 9,
+ "image_w": 900,
+ "image_h": 900
+}

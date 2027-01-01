@@ -1,0 +1,68 @@
+{
+ "slug": "toshiba-mw3-em25peibk",
+ "name": "ميكروويف توشيبا ٢٥ لتر ٩٠٠ وات إنفرتر",
+ "brand": "Toshiba",
+ "model": "MW3-EM25PEI(BK)",
+ "category": "microwaves",
+ "summary": "ميكروويف ٢٥ لتر بقدرة ٩٠٠ وات وتقنية الإنفرتر و٧ برامج وتحكم ديجيتال، بضمان سنتين و١٠ سنين على الماجنترون.",
+ "specs": {
+  "السعة الصافية": "٢٥ لتر",
+  "القدرة": "٩٠٠ وات",
+  "تقنية التسخين": "Origin Inverter",
+  "عدد البرامج": "٧ برامج",
+  "التحكم": "ديجيتال",
+  "فك التجميد": "نعم",
+  "الأبعاد (عرض × عمق × ارتفاع)": "٢٨٠ × ٣٧٨ × ٤٧٢ مم",
+  "الوزن الصافي": "٨.٤ كجم",
+  "الضمان": "سنتان شامل + ١٠ سنين ماجنترون",
+  "اللون": "أسود"
+ },
+ "specs_short": [
+  "٢٥ لتر",
+  "٩٠٠ وات",
+  "إنفرتر",
+  "١٠ سنين ماجنترون"
+ ],
+ "pros": [
+  "إنفرتر — حرارة متساوية بدل التشغيل/الإيقاف، وده بيمنع إن الأكل يسخن من برة ويفضل بارد من جوة",
+  "١٠ سنين ضمان على الماجنترون (الجزء اللي بيبوظ أكتر في الميكروويف)",
+  "٧ برامج وفك تجميد تلقائي",
+  "طلاء Easy Max Clean ضد التصاق الدهون"
+ ],
+ "cons": [
+  "٢٥ لتر — مش هيشيل صينية كبيرة",
+  "الأبعاد المذكورة ٢٨٠×٣٧٨×٤٧٢ مش واضح ترتيبها في صفحة المنتج (العرض عادة أكبر من ٢٨٠)",
+  "مفيش قدرة شواية — تسخين بس"
+ ],
+ "best_for": "مطبخ أسرة صغيرة أو متوسط محتاج ميكروويف بإنفرتر وضمان طويل.",
+ "watch_out": "قِس الرصّة قبل الشراء؛ واتأكد من الأبعاد بالترتيب الصح من التاجر.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Toshiba",
+   "url": "https://www.toshiba-lifestyle.com/eg/small-appliances/microwave/toshiba-microwave-25-liter-900-watt-inverter-black-mw3-em25peibk",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Toshiba",
+   "url": "https://www.toshiba-lifestyle.com/eg/small-appliances/microwave/toshiba-microwave-25-liter-900-watt-inverter-black-mw3-em25peibk",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٢٥ لتر",
+  "إنفرتر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "toshiba-mw3-em25peibk",
+ "image": "assets/img/products/toshiba-mw3-em25peibk.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Toshiba",
+  "page": "https://www.toshiba-lifestyle.com/eg/small-appliances/microwave/toshiba-microwave-25-liter-900-watt-inverter-black-mw3-em25peibk",
+  "asset": "https://web-res.midea.com/content/dam/toshiba-aem/eg/eg-new-assets/small-appliances/microwave/mw3-em25pei(bk)/product-images/A-MW3-EM25PEI-BK-front-v1.png/jcr:content/renditions/A-MW3-EM25PEI-BK-front-v1.webp",
+  "checked": "2026-12-31"
+ },
+ "order": 7,
+ "image_w": 900,
+ "image_h": 900
+}

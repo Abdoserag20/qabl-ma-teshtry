@@ -1,0 +1,67 @@
+{
+ "slug": "toshiba-af-74cp1",
+ "name": "قلاية هوائية توشيبا ٧.٤ لتر Menu IQ",
+ "brand": "Toshiba",
+ "model": "AF-74CP1VREG(H)",
+ "category": "kitchen-appliances",
+ "summary": "قلاية هوائية ٧.٤ لتر بقدرة ١٨٥٠ وات و١٢ برنامج ومستشعر ذكي ووظيفة Menu IQ، بضمان سنتين.",
+ "specs": {
+  "السعة الصافية": "٧.٤ لتر",
+  "القدرة": "١٨٥٠ وات",
+  "عدد البرامج": "١٢ برنامج",
+  "مستشعر ذكي": "نعم",
+  "التحكم": "ديجيتال + بكرة تحكم",
+  "الأبعاد (عرض × عمق × ارتفاع)": "٤١١ × ٣٥٢ × ٣٤٤ مم",
+  "الوزن الصافي": "٥.٦ كجم",
+  "الضمان": "سنتان شامل",
+  "اللون": "أسود"
+ },
+ "specs_short": [
+  "٧.٤ لتر",
+  "١٨٥٠ وات",
+  "١٢ برنامج",
+  "سنتين ضمان"
+ ],
+ "pros": [
+  "٧.٤ لتر — من أكبر السعات، بتشيل دجاجة كاملة أو كمية لأسرة",
+  "١٢ برنامج + مستشعر ذكي",
+  "بكرة تحكم مع شاشة ديجيتال — أسهل في التعديل من اللمس بس",
+  "سنتان ضمان"
+ ],
+ "cons": [
+  "٧.٤ لتر كبيرة — محتاجة مساحة على الرصّة",
+  "القدرة ١٨٥٠ وات عالية، محتاجة مقبس يتحمل",
+  "مفيش أرقام عن مدى الحرارة في صفحة المنتج"
+ ],
+ "best_for": "أسرة من ٤ لـ٦ أفراد عايزة قلاية هوائية بحجم كبير وبرامج جاهزة.",
+ "watch_out": "قِس مساحة المطبخ قبل الشراء، واتأكد من مقبس مستقل.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Toshiba",
+   "url": "https://www.toshiba-lifestyle.com/eg/small-appliances/air-fryer/toshiba-air-fryer-7-4-with-menu-iq-function-af-74cp1vregh",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Toshiba",
+   "url": "https://www.toshiba-lifestyle.com/eg/small-appliances/air-fryer/toshiba-air-fryer-7-4-with-menu-iq-function-af-74cp1vregh",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٧.٤ لتر",
+  "قلاية هوائية"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "toshiba-af-74cp1",
+ "image": "assets/img/products/toshiba-af-74cp1.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Toshiba",
+  "page": "https://www.toshiba-lifestyle.com/eg/small-appliances/air-fryer/toshiba-air-fryer-7-4-with-menu-iq-function-af-74cp1vregh",
+  "asset": "https://web-res.midea.com/content/dam/toshiba-aem/eg/eg-new-assets/small-appliances/air-fryer/af-74cp1vreg(h)/product-image/A-AF-74CP1VREG-H-3000%C3%973000-pc-front-v1.png/jcr:content/renditions/A-AF-74CP1VREG-H-3000%C3%973000-pc-front-v1.webp",
+  "checked": "2026-12-31"
+ },
+ "order": 6,
+ "image_w": 900,
+ "image_h": 900
+}
