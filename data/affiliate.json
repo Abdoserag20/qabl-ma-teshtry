@@ -3,7 +3,7 @@
  "generated_at": "2026-12-31",
  "note": "ملف واحد لكل روابط أمازون. الزرار بيتعرض بس لو buy_enabled=true (ASIN متحقق وكود الموديل ظاهر حرفيًا في عنوان إعلان أمازون). ممنوع سعر أو «أرخص سعر» أو خصم في أي صفحة.",
  "counts": {
-  "buy_enabled": 7,
+  "buy_enabled": 8,
   "out_of_stock": 2,
   "total": 16
  },
@@ -182,16 +182,17 @@
    "slug": "toshiba-gr-rt558we",
    "brand": "Toshiba",
    "model": "GR-RT558WE",
-   "asin": "",
-   "tag": "",
-   "url": "",
-   "verified_at": "",
-   "buy_enabled": false,
-   "status": "needs_check",
+   "asin": "B0FPG6HGXP",
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B0FPG6HGXP?tag=beforeyoub07f-21",
+   "verified_at": "2027-01-01",
+   "buy_enabled": true,
+   "status": "verified",
    "slot": "buy-primary",
-   "evidence": "",
-   "asin_verified": false,
-   "available": null
+   "evidence": "عنوان إعلان أمازون فيه الكود حرفيًا: Toshiba refrigerator GR-RT558WE-PMN(57), Origin inverter, Tropical — والصفحة متوفرة وقت الفحص 2027-01-01",
+   "asin_verified": true,
+   "available": true,
+   "availability_checked_at": "2027-01-01"
   },
   {
    "page": "products/lg-ms2535gis.html",
