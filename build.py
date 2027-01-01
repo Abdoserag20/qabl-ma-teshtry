@@ -20,6 +20,7 @@ OUT = os.path.join(ROOT, "docs")
 ASSETS = os.path.join(ROOT, "assets")
 PRODUCT_REDIRECTS = {
     "fresh-microwave-25l-silver": "../category/microwaves.html",
+    "fresh-cooker-hummer-90": "../category/cookers.html",
 }
 
 TODAY = datetime.date.today().isoformat()
