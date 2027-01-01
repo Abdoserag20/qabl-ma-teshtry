@@ -50,12 +50,19 @@ def aff_oos_note():
     return '<p class="aff-oos small muted">مش متوفر على أمازون مصر دلوقتي</p>'
 
 
-def aff_button(item, slot="buy-primary", depth=1):
-    """Amazon buy button. Markup and attributes are fixed by the affiliate spec."""
+def aff_button(item, slot="buy-primary", depth=1, label=""):
+    """Amazon buy button. Markup and attributes are fixed by the affiliate spec.
+
+    `label` prints the model above the button so two buttons next to each other stay
+    distinguishable (the button text itself never changes).
+    """
     root = "../" * depth
-    return ('<a class="qmt-buy" href="%s" rel="sponsored nofollow noopener" target="_blank" '
-            'data-asin="%s" data-slot="%s">شوف السعر على أمازون</a>'
-            % (e(item["url"]), e(item["asin"]), e(slot)))
+    btn = ('<a class="qmt-buy" href="%s" rel="sponsored nofollow noopener" target="_blank" '
+           'data-asin="%s" data-slot="%s">شوف السعر على أمازون</a>'
+           % (e(item["url"]), e(item["asin"]), e(slot)))
+    if label:
+        return '<div class="qmt-buy-item"><span class="qmt-buy-label">%s</span>%s</div>' % (e(label), btn)
+    return btn
 
 
 def aff_disclosure(depth=1):
@@ -91,7 +98,7 @@ def aff_inject(body, page, depth=1):
         item = items.get(model)
         if item:
             used.append(item)
-            return aff_button(item, "best5-card", depth)
+            return aff_button(item, "best5-card", depth, label=item.get("model", ""))
         if model in oos:
             used.append(model)
             return aff_oos_note()

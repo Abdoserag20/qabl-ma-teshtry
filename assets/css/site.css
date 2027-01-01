@@ -723,3 +723,5 @@ a.sec-card:hover{transform:translateY(-3px);border-color:var(--gold)}
 .aff-note{margin:6px 0 18px;line-height:1.7}
 .aff-note a{text-decoration:underline}
 .aff-oos{margin:14px 0 6px;padding:10px 14px;border:1px dashed currentColor;border-radius:10px;display:inline-block;opacity:.85}
+.qmt-buy-item{display:inline-block;margin:10px 12px 6px 0;vertical-align:top}
+.qmt-buy-label{display:block;font-size:12px;opacity:.75;margin-bottom:6px;letter-spacing:.2px}
