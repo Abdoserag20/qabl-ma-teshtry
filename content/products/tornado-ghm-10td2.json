@@ -1,0 +1,70 @@
+{
+ "slug": "tornado-ghm-10td2",
+ "name": "سخان تورنيدو غاز ١٠ لتر ديجيتال — GHM-10TD2",
+ "brand": "GHM-10TD2",
+ "model": "Tornado",
+ "category": "water-heaters",
+ "summary": "سخان غاز فوري ١٠ لتر بشاشة ديجيتال يعمل بالغاز الطبيعي أو الأنبوبة، بمبادل حراري نحاس، بضمان ٣ سنين.",
+ "specs": {
+  "السعة": "١٠ لتر",
+  "النوع": "سخان غاز فوري",
+  "نوع الغاز": "الغاز الطبيعي أو غاز البوتاجاز",
+  "ضغط الغاز": "٣٠٠٠ باسكال (بوتاجاز) / ٢٠٠٠ (طبيعي) / ١٠٠٠ (مخلق)",
+  "الشاشة": "ديجيتال لدرجة الحرارة",
+  "الإشعال": "إلكتروني",
+  "المبادل الحراري": "نحاس خالص",
+  "نظام العادم": "خروج طبيعي — مدخنة ١١٠ مم",
+  "الأبعاد (ارتفاع × عرض × عمق)": "٥٥٠ × ٣٣٠ × ١٧٥ مم",
+  "بلد المنشأ": "مصر",
+  "الضمان": "٣ سنين شامل",
+  "اللون": "أبيض"
+ },
+ "specs_short": [
+  "غاز فوري",
+  "١٠ لتر",
+  "طبيعي أو أنبوبة",
+  "ضمان ٣ سنين"
+ ],
+ "pros": [
+  "بيشتغل بالغاز الطبيعي أو الأنبوبة — مرونة لو الشبكة اتغيرت",
+  "أبعاد ٥٥٠ × ٣٣٠ × ١٧٥ مم — أعمق وأضيق من الموديل التاني، بتوفر مساحة عرض",
+  "مبادل حراري نحاس وشاشة ديجيتال",
+  "عامل أمان عند انطفاء الشعلة ومؤشر بطارية"
+ ],
+ "cons": [
+  "محتاج مدخنة وتركيب فني معتمد",
+  "ضمان ٣ سنين",
+  "مفيش ذكر لعوامل أمان إضافية زي قفل الأطفال في صفحة المنتج"
+ ],
+ "best_for": "شقة موصّلة بالغاز الطبيعي وعايزة سخان فوري ١٠ لتر.",
+ "watch_out": "اسأل عن ضغط الغاز عندك (طبيعي/أنبوبة) قبل الشراء عشان الضبط يبقى صح.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-gas-water-heater-10-litre-digital-screen-white-color-ghm-10td2",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/ar/tornado-gas-water-heater-10-litre-digital-screen-white-color-ghm-10td2",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "غاز",
+  "١٠ لتر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-ghm-10td2",
+ "image": "assets/img/products/tornado-ghm-10td2.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/ar/tornado-gas-water-heater-10-litre-digital-screen-white-color-ghm-10td2",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado_gas_water_heater_digital_10_litre_for_liquefied_petroleum_natural_gas_ghm-10td2_side.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 16,
+ "image_w": 600,
+ "image_h": 480
+}

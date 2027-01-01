@@ -1,0 +1,68 @@
+{
+ "slug": "tornado-teee-80mw",
+ "name": "سخان تورنيدو ٨٠ لتر إينامل — TEEE-80MW",
+ "brand": "TEEE-80MW",
+ "model": "Tornado",
+ "category": "water-heaters",
+ "summary": "سخان تخزين كهربائي ٨٠ لتر بقدرة ٢٠٠٠ وات، كفاءة (A)، بضمان ٥ سنين.",
+ "specs": {
+  "السعة": "٨٠ لتر",
+  "القدرة": "٢٠٠٠ وات",
+  "النوع": "سخان كهربائي تحكم ميكانيكي",
+  "الشاشة": "بدون",
+  "مستوى كفاءة الطاقة": "(A)",
+  "الأبعاد (طول × عرض × ارتفاع)": "٤٥٠ × ٤٥٠ × ٨٥٥ مم",
+  "الوزن الصافي": "١٨ كجم",
+  "بلد المنشأ": "مصر",
+  "الضمان": "٥ سنين شامل",
+  "اللون": "أبيض"
+ },
+ "specs_short": [
+  "٨٠ لتر",
+  "٢٠٠٠ وات",
+  "كفاءة (A)",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "٨٠ لتر و٢٠٠٠ وات — أكبر سعة وأعلى قدرة في السخانات الكهربائية عندنا",
+  "كفاءة طاقة (A)",
+  "ضمان ٥ سنين شامل",
+  "تحكم ميكانيكي بسيط — أعطال أقل"
+ ],
+ "cons": [
+  "مفيش شاشة ديجيتال",
+  "الوزن ١٨ كجم — محتاج تركيب فني وتثبيت قوي",
+  "سخان تخزين باستهلاك حفظ حرارة"
+ ],
+ "best_for": "أسرة كبيرة أو استخدام أكتر من حمام في نفس الوقت.",
+ "watch_out": "لازم فني تركيب — ١٨ كجم على الحيطة مش تركيب شخصي.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/tornado-electric-water-heater-80-liter-enamel-led-lamp-white-teee-80mw",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+   "url": "https://www.elarabygroup.com/pub/en/tornado-electric-water-heater-80-liter-enamel-led-lamp-white-teee-80mw",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "كهربائي",
+  "٨٠ لتر"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "tornado-teee-80mw",
+ "image": "assets/img/products/tornado-teee-80mw.webp",
+ "image_source": {
+  "label": "صورة المنتج — العربي جروب (الوكيل الرسمي)",
+  "page": "https://www.elarabygroup.com/pub/en/tornado-electric-water-heater-80-liter-enamel-led-lamp-white-teee-80mw",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/t/o/tornado-electric-water-heater-80-liter-enamel-led-lamp-white-teee-80mw-front1.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 14,
+ "image_w": 600,
+ "image_h": 600
+}
