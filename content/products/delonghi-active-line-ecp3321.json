@@ -1,0 +1,69 @@
+{
+ "slug": "delonghi-active-line-ecp3321",
+ "name": "ماكينة إسبريسو ديلونجي أكتيف لاين — ECP33.21.BK",
+ "brand": "De'Longhi",
+ "model": "ECP33.21.BK",
+ "category": "coffee-machines",
+ "summary": "ماكينة إسبريسو يدوية بضغط ١٥ بار وخزان ١.١ لتر، بتسخين فوري وحامل فلتر لثلاث دوزات، بلون أسود.",
+ "specs": {
+  "النوع": "إسبريسو يدوية (Active Line)",
+  "ضغط المضخة": "١٥ بار",
+  "سعة خزان المياه": "١.١ لتر",
+  "القدرة": "١١٠٠ وات",
+  "الجهد": "٢٢٠–٢٤٠ فولت",
+  "التردد": "٥٠/٦٠ هرتز",
+  "أقصى ارتفاع كوب": "١٣٠ مم",
+  "الأبعاد": "١٨٥ × ٢٤٠ × ٣٠٥ مم",
+  "الوزن": "٤.١١ كجم",
+  "اللون": "أسود",
+  "الدوزات": "٣ (بما فيها الكبسولات ESE)",
+  "نظام الرغوة": "يدوي (Autocappuccino)"
+ },
+ "specs_short": [
+  "١٥ بار",
+  "خزان ١.١ لتر",
+  "إسبريسو يدوية"
+ ],
+ "pros": [
+  "١٥ بار ضغط — كافي لإسبريسو بكريمة حقيقية",
+  "حجم صغير (عرض ١٨٥ مم) بينفع على رف مطبخ ضيق",
+  "بتاخد كبسولات ESE غير المطحون العادي",
+  "وزن ٤ كجم بس، سهلة النقل"
+ ],
+ "cons": [
+  "يدوية — لازم تطحن وتحضّر بنفسك، مش أوتوماتيك",
+  "خزان ١.١ لتر يعني تعبئة أكتر لو بتعمل قهوة كتير",
+  "نظام الرغوة يدوي مش أوتوماتيك"
+ ],
+ "best_for": "حد بيحب يعمل الإسبريسو بنفسه وعنده مطحنة، ومكانه محدود.",
+ "watch_out": "الصفحة الرسمية كانت كاتبة «غير متوفر» وقت الفحص (١ يناير ٢٠٢٧) — راجع التوفر قبل الشراء. الماكينة مش معاها مطحنة، محتاج مطحنة منفصلة.",
+ "tags": [
+  "إسبريسو يدوية",
+  "١٥ بار"
+ ],
+ "added": "2027-01-01",
+ "updated": "2027-01-01",
+ "id": "delonghi-active-line-ecp3321",
+ "image": "assets/img/products/delonghi-active-line-ecp3321.webp",
+ "image_source": {
+  "label": "صورة المنتج — De'Longhi مصر (الموقع الرسمي)",
+  "page": "https://www.delonghi.com/en-eg/p/active-line-ecp33.21.bk-ec-series-manual-espresso-maker/ECP33.21.BK.html?pid=0132104182",
+  "asset": "https://dam.delonghi.com/902x902/assets/107361",
+  "checked": "2027-01-01"
+ },
+ "order": 12,
+ "image_w": 900,
+ "image_h": 900,
+ "sources": [
+  {
+   "label": "صفحة المنتج على De'Longhi مصر (الموقع الرسمي)",
+   "url": "https://www.delonghi.com/en-eg/p/active-line-ecp33.21.bk-ec-series-manual-espresso-maker/ECP33.21.BK.html?pid=0132104182",
+   "checked": "2027-01-01"
+  },
+  {
+   "label": "صورة المنتج — De'Longhi مصر",
+   "url": "https://www.delonghi.com/en-eg/p/active-line-ecp33.21.bk-ec-series-manual-espresso-maker/ECP33.21.BK.html?pid=0132104182",
+   "checked": "2027-01-01"
+  }
+ ]
+}
