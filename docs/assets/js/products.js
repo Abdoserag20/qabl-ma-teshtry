@@ -9,6 +9,8 @@
   var grid = document.querySelector("[data-products]");
   var countEl = document.querySelector("[data-products-count]");
   var emptyEl = document.querySelector("[data-products-empty]");
+  var PAGE = 12;
+  var moreWrap = null;
   var state = { cat: "all", brand: "all", spec: "all", q: "", sort: "featured" };
 
   function txt(p) { return (p.name + " " + p.brand + " " + (p.model || "") + " " + (p.summary || "") + " " + (p.tags || []).join(" ")).toLowerCase(); }
@@ -32,6 +34,14 @@
       '<button class="icon-btn" data-cmp="' + esc(p.id) + '" aria-pressed="false" aria-label="أضف ' + esc(p.name) + ' للمقارنة" title="المقارنة"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h10M4 17h6"/></svg></button>' +
       "</div></div></article>";
   }
+  function ensureMore() {
+    if (!grid || moreWrap) return;
+    moreWrap = document.createElement("div");
+    moreWrap.className = "row mt-3";
+    moreWrap.style.justifyContent = "center";
+    moreWrap.innerHTML = '<button class="btn btn--ghost" type="button" data-more>شوف المزيد</button>';
+    grid.parentNode.insertBefore(moreWrap, grid.nextSibling);
+  }
   function render() {
     if (!grid) return;
     var nq = norm(state.q);
@@ -49,17 +59,22 @@
       name: function (a, b) { return a.name.localeCompare(b.name, "ar"); }
     };
     list.sort(sorters[state.sort] || sorters.featured);
-    grid.innerHTML = list.map(card).join("");
+    var shown = list.slice(0, state.limit || PAGE);
+    grid.innerHTML = shown.map(card).join("");
+    ensureMore();
+    if (moreWrap) moreWrap.classList.toggle("hidden", shown.length >= list.length);
     if (countEl) countEl.textContent = list.length;
     if (emptyEl) emptyEl.classList.toggle("hidden", list.length > 0);
     document.dispatchEvent(new CustomEvent("qmt:products-rendered"));
     if (window.qmt && window.qmt.reveal) window.qmt.reveal(grid);
   }
   document.addEventListener("click", function (e) {
+    if (e.target.closest("[data-more]")) { state.limit = (state.limit || PAGE) + PAGE; render(); return; }
     var b = e.target.closest("[data-filter]");
     if (!b) return;
     var key = b.getAttribute("data-filter"), val = b.getAttribute("data-value");
     state[key] = val;
+    state.limit = PAGE;
     document.querySelectorAll('[data-filter="' + key + '"]').forEach(function (x) { x.classList.toggle("is-on", x === b); x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
     render();
   });
@@ -67,11 +82,12 @@
     var s = e.target.closest("select[data-filter]");
     if (!s) return;
     state[s.getAttribute("data-filter")] = s.value;
+    state.limit = PAGE;
     render();
   });
   document.addEventListener("input", function (e) {
-    if (e.target.matches("[data-product-search]")) { state.q = e.target.value; render(); }
-    if (e.target.matches("[data-product-sort]")) { state.sort = e.target.value; render(); }
+    if (e.target.matches("[data-product-search]")) { state.q = e.target.value; state.limit = PAGE; render(); }
+    if (e.target.matches("[data-product-sort]")) { state.sort = e.target.value; state.limit = PAGE; render(); }
   });
   document.addEventListener("qmt:store", function () {
     document.querySelectorAll("[data-fav],[data-cmp]").forEach(function (b) {

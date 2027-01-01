@@ -471,7 +471,6 @@ def render_products_index(products):
   <div class="box hidden" data-products-empty>مفيش منتجات مطابقة للفلاتر دي. جرّب تشيل فلتر أو تدوّر باسم تاني.</div>
   <noscript><div class="box warn">الفلاتر والبحث التفاعلي محتاجين JavaScript. لو مشغّلوش، <a href="guides.html">الأدلة</a> كلها متاحة كنصوص كاملة.</div></noscript>
 </div>
-{products_data_script(products)}
 {compare_bar(depth)}
 """ + footer(depth) + scripts(depth, ("products", "compare", "share"))
     return "products.html", doc
@@ -714,7 +713,6 @@ def render_compare(products):
   <div data-compare-table></div>
   <div class="box hidden" data-compare-empty><h3>مفيش منتجات مختارة</h3><p>افتح <a href="products.html">صفحة المنتجات</a> وضيف اللي تحب تقارنه من أيقونة المقارنة في كل بطاقة.</p></div>
 </div>
-{products_data_script(products)}
 {compare_bar(depth)}
 """ + footer(depth) + scripts(depth, ("compare", "share"))
     return "compare.html", doc
@@ -732,7 +730,6 @@ def render_favorites(products):
   <div class="grid grid-3" data-favorites></div>
   <div class="box hidden" data-favorites-empty><h3>لسه مفيش حاجة في المفضلة</h3><p>اضغط أيقونة القلب في أي منتج، وهتلاقيه هنا.</p><a class="btn btn--sm mt-2" href="products.html">تصفح المنتجات</a></div>
 </div>
-{products_data_script(products)}
 """ + footer(depth) + scripts(depth, ("compare", "share"))
     return "favorites.html", doc
 
