@@ -1,0 +1,69 @@
+{
+ "slug": "samsung-rt40dg3111bvmr",
+ "name": "ثلاجة سامسونج ٤١٩ لتر بابين أسود — RT40DG3111BV",
+ "brand": "Samsung",
+ "model": "RT40DG3111BV",
+ "category": "refrigerators",
+ "summary": "ثلاجة بابين (فريزر أعلى) سعة ٤١٩ لتر بلون أسود، بدون تجميد، أبعادها ٧٠٥ × ١٧٣٥ × ٧٤٠ مم، ووزنها ٨٢ كجم.",
+ "specs": {
+  "السعة الصافية": "٤١٩ لتر",
+  "سعة الثلاجة": "٣١٢ لتر",
+  "سعة المجمد": "١٠٧ لتر",
+  "النوع": "بابين — فريزر أعلى",
+  "تقنية عدم التجميد": "نعم",
+  "نوع التبريد": "تقنية التبريد الأحادي",
+  "الأرفف": "٣ أرفف زجاج مقوّى",
+  "حاويات الباب": "٥ حاويات",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٧٠٥ × ١٧٣٥ × ٧٤٠ مم",
+  "الوزن الصافي": "٨٢ كجم",
+  "اللون": "أسود"
+ },
+ "specs_short": [
+  "٤١٩ لتر",
+  "بدون تجميد",
+  "أسود",
+  "٥ حاويات باب"
+ ],
+ "pros": [
+  "٤١٩ لتر — من أكبر سعات البابين في الكتالوج",
+  "بدون تجميد مع ٥ حاويات باب ودرج خضار",
+  "لون أسود كافيار",
+  "٧٠٥ مم عرض — أوسع من ٣٤٠ لتر بـ٥٠ مم بس"
+ ],
+ "cons": [
+  "الوزن ٨٢ كجم — نقل وتركيب لازم فنيين",
+  "عمق ٧٤٠ مم — محتاج مساحة",
+  "٣ أرفف بس (أقل من ٤ في الموديل الأصغر)"
+ ],
+ "best_for": "أسرة كبيرة محتاجة ٤٠٠+ لتر بمقاس عرض معقول.",
+ "watch_out": "اتأكد من عرض باب المطبخ — الثلاجة ٧٠٥ مم والعمق ٧٤٠ مم.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على سامسونج مصر",
+   "url": "https://www.samsung.com/eg/refrigerators/top-mount-freezer/rt3500dm-top-mount-freezer-419l-black-rt40dg3111bvmr/",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي سامسونج",
+   "url": "https://www.samsung.com/eg/refrigerators/top-mount-freezer/rt3500dm-top-mount-freezer-419l-black-rt40dg3111bvmr/",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٤١٩ لتر",
+  "بدون تجميد"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "samsung-rt40dg3111bvmr",
+ "image": "assets/img/products/samsung-rt40dg3111bvmr.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي سامسونج",
+  "page": "https://www.samsung.com/eg/refrigerators/top-mount-freezer/rt3500dm-top-mount-freezer-419l-black-rt40dg3111bvmr/",
+  "asset": "https://images.samsung.com/is/image/samsung/p6pim/eg/rt40dg3111bvmr/gallery/eg-top-mount-freezer-544135-rt40dg3111bvmr-551963696?$1164_776_PNG$",
+  "checked": "2026-12-31"
+ },
+ "order": 9,
+ "image_w": 900,
+ "image_h": 600
+}

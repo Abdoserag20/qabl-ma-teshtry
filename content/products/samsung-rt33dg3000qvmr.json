@@ -1,0 +1,68 @@
+{
+ "slug": "samsung-rt33dg3000qvmr",
+ "name": "ثلاجة سامسونج ٣٤٠ لتر بابين فضّي — RT33DG3000QVM",
+ "brand": "Samsung",
+ "model": "RT33DG3000QVM",
+ "category": "refrigerators",
+ "summary": "ثلاجة بابين (فريزر أعلى) سعة ٣٤٠ لتر بلون فضّي، بدون تجميد، أبعادها ٦٥٥ × ١٦٨٠ × ٦٦٠ مم، ووزنها ٧١ كجم.",
+ "specs": {
+  "السعة الصافية": "٣٤٠ لتر",
+  "سعة الثلاجة": "٢٤٣ لتر",
+  "سعة المجمد": "٩٧ لتر",
+  "النوع": "بابين — فريزر أعلى",
+  "تقنية عدم التجميد": "نعم",
+  "نوع التبريد": "تقنية التبريد الشامل",
+  "الأرفف": "٤ أرفف زجاج مقوّى",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٦٥٥ × ١٦٨٠ × ٦٦٠ مم",
+  "الوزن الصافي": "٧١ كجم",
+  "اللون": "فضّي"
+ },
+ "specs_short": [
+  "٣٤٠ لتر",
+  "بدون تجميد",
+  "فضّي",
+  "٤ أرفف"
+ ],
+ "pros": [
+  "٣٤٠ لتر — سعة كويسة لأسرة ٤–٥ أفراد",
+  "بدون تجميد (No Frost) — مش محتاج تفريغ يدوي للثلج",
+  "أرفف زجاج مقوّى ودرج خضار شفاف",
+  "عرض ٦٥٥ مم — أضيق من موديلات ٤١٩ لتر"
+ ],
+ "cons": [
+  "مفيش موزّع مياه في الموديل ده",
+  "عمق ٦٦٠ مم مع المقبض — اتأكد من مساحة المطبخ",
+  "الوزن ٧١ كجم — نقل وتركيب بمجهود"
+ ],
+ "best_for": "أسرة متوسطة عايزة ثلاجة بابين بدون تجميد بمقاس مش عريض.",
+ "watch_out": "قِس فتحة المطبخ والعمق مع المقبض قبل الشراء.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على سامسونج مصر",
+   "url": "https://www.samsung.com/eg/refrigerators/top-mount-freezer/rt3500dm-top-mount-freezer-340l-silver-rt33dg3000qvmr/",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي سامسونج",
+   "url": "https://www.samsung.com/eg/refrigerators/top-mount-freezer/rt3500dm-top-mount-freezer-340l-silver-rt33dg3000qvmr/",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٣٤٠ لتر",
+  "بدون تجميد"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "samsung-rt33dg3000qvmr",
+ "image": "assets/img/products/samsung-rt33dg3000qvmr.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي سامسونج",
+  "page": "https://www.samsung.com/eg/refrigerators/top-mount-freezer/rt3500dm-top-mount-freezer-340l-silver-rt33dg3000qvmr/",
+  "asset": "https://images.samsung.com/is/image/samsung/p6pim/eg/rt33dg3000qvmr/gallery/eg-top-mount-freezer-517863-rt33dg3000qvmr-543403442?$1164_776_PNG$",
+  "checked": "2026-12-31"
+ },
+ "order": 8,
+ "image_w": 900,
+ "image_h": 600
+}
