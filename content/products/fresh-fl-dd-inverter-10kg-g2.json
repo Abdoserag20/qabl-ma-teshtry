@@ -1,0 +1,72 @@
+{
+ "slug": "fresh-fl-dd-inverter-10kg-g2",
+ "name": "غسالة فريش ١٠ كجم إنفرتر دفع مباشر — FL-DD Inverter 10Kgs G2-OB",
+ "brand": "Fresh",
+ "model": "FL–DD Inverter–10Kgs -G2-OB",
+ "category": "washing-machines",
+ "summary": "غسالة تحميل أمامي فريش ١٠ كجم بمحرك إنفرتر دفع مباشر وبخار وعصر ١٤٠٠ لفة، بلون أزرق وضمان ٥ سنين داخلي وخارجي.",
+ "specs": {
+  "السعة": "١٠ كجم",
+  "نوع التحميل": "أمامي",
+  "المحرك": "إنفرتر دفع مباشر (Direct Drive)",
+  "سرعة الدوران": "١٤٠٠ لفة/دقيقة",
+  "بخار (Steam Wash)": "نعم",
+  "دورة الغسيل السريع": "١٥ دقيقة",
+  "تصنيف كفاءة الطاقة": "A",
+  "قفل الأطفال": "نعم",
+  "اللون": "أزرق",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٥٩٥ × ٨٥٠ × ٦٠٠ مم",
+  "كود الموديل": "500017757",
+  "الضمان": "٥ سنين داخلي و٥ سنين خارجي"
+ },
+ "specs_short": [
+  "١٠ كجم",
+  "١٤٠٠ لفة",
+  "إنفرتر دفع مباشر",
+  "بخار"
+ ],
+ "pros": [
+  "١٠ كجم أكبر سعة في قسم الغسالات عندنا — مناسبة لأسرة كبيرة أو بطاطين",
+  "١٤٠٠ لفة عصر",
+  "بخار في الغسيل",
+  "ضمان ٥ سنين داخلي وخارجي",
+  "دورة سريعة ١٥ دقيقة"
+ ],
+ "cons": [
+  "عمق ٦٠٠ مم — محتاجة مساحة أوسع من غسالة ٥٥٠",
+  "الأزرق الغامق مش هيمشي مع كل ديكور"
+ ],
+ "best_for": "أسرة كبيرة (٥ أفراد أو أكتر) أو بيت بيغسل بطاطين ومفارش كتير.",
+ "watch_out": "قِس مكان الغسالة قبل الشراء — العرض ٥٩٥ مم والعمق ٦٠٠ مم، وباب الغسالة محتاج مساحة قدامه.",
+ "tags": [
+  "أمامي",
+  "إنفرتر",
+  "١٠ كجم",
+  "بخار"
+ ],
+ "added": "2027-01-01",
+ "updated": "2027-01-01",
+ "id": "fresh-fl-dd-inverter-10kg-g2",
+ "image": "assets/img/products/fresh-fl-dd-inverter-10kg-g2.webp",
+ "image_source": {
+  "label": "صورة المنتج — فريش مصر (الموقع الرسمي)",
+  "page": "https://fresh.com.eg/en/products/fresh-washing-machine-10-kgs-inverter-direct-drive-g2-ocean-blue",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/1/0/10_.jpg",
+  "checked": "2027-01-01"
+ },
+ "order": 13,
+ "image_w": 900,
+ "image_h": 900,
+ "sources": [
+  {
+   "label": "صفحة المنتج على فريش مصر (الموقع الرسمي)",
+   "url": "https://fresh.com.eg/en/products/fresh-washing-machine-10-kgs-inverter-direct-drive-g2-ocean-blue",
+   "checked": "2027-01-01"
+  },
+  {
+   "label": "صورة المنتج — فريش مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-washing-machine-10-kgs-inverter-direct-drive-g2-ocean-blue",
+   "checked": "2027-01-01"
+  }
+ ]
+}
