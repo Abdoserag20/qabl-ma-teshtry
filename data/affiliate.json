@@ -3,9 +3,9 @@
  "generated_at": "2026-12-31",
  "note": "ملف واحد لكل روابط أمازون. الزرار بيتعرض بس لو buy_enabled=true (ASIN متحقق وكود الموديل ظاهر حرفيًا في عنوان إعلان أمازون). ممنوع سعر أو «أرخص سعر» أو خصم في أي صفحة.",
  "counts": {
-  "buy_enabled": 37,
+  "buy_enabled": 40,
   "out_of_stock": 2,
-  "total": 45
+  "total": 48
  },
  "items": [
   {
@@ -766,6 +766,57 @@
    "status": "verified",
    "slot": "buy-primary",
    "evidence": "عنوان الإعلان: Fresh Stainless Kettle ESK17154 1.7 Liters — متوفر 2027-01-01"
+  },
+  {
+   "page": "products/fresh-chef-blender.html",
+   "slug": "fresh-chef-blender",
+   "brand": "Fresh",
+   "model": "Chef (500014316)",
+   "asin": "B0BR5MCVQ2",
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B0BR5MCVQ2?tag=beforeyoub07f-21",
+   "verified_at": "2027-01-01",
+   "available": true,
+   "asin_verified": true,
+   "availability_checked_at": "2027-01-01",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان الإعلان: Fresh Chef Blender, 500014316, 360 Watts — متوفر 2027-01-01"
+  },
+  {
+   "page": "products/tornado-tvc-180sg.html",
+   "slug": "tornado-tvc-180sg",
+   "brand": "Tornado",
+   "model": "TVC-180SG",
+   "asin": "B09TZ7N81F",
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B09TZ7N81F?tag=beforeyoub07f-21",
+   "verified_at": "2027-01-01",
+   "available": true,
+   "asin_verified": true,
+   "availability_checked_at": "2027-01-01",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان الإعلان: TORNADO Vacuum Cleaner 1800 Watt, Anti-bacteria Filter, Grey TVC-180SG — متوفر 2027-01-01"
+  },
+  {
+   "page": "products/tornado-tsf-18mb.html",
+   "slug": "tornado-tsf-18mb",
+   "brand": "Tornado",
+   "model": "TSF-18MB",
+   "asin": "B0993VTN3J",
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B0993VTN3J?tag=beforeyoub07f-21",
+   "verified_at": "2027-01-01",
+   "available": true,
+   "asin_verified": true,
+   "availability_checked_at": "2027-01-01",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان الإعلان: Tornado Stand Fan 18in ... Black, Red TSF-18MB — متوفر 2027-01-01"
   }
  ],
  "availability_checked_at": "2027-01-01"
