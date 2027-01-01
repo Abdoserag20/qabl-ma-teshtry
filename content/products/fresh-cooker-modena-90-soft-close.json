@@ -1,0 +1,69 @@
+{
+ "slug": "fresh-cooker-modena-90-soft-close",
+ "name": "بوتاجاز فريش Modena ستانلس ٩٠×٦٠ بأمان كامل وSoft Close",
+ "brand": "Fresh",
+ "model": "Modena stainless Soft Close",
+ "category": "cookers",
+ "summary": "بوتاجاز فريش Modena مقاس ٩٠×٦٠×٨٥ سم بلون ستانلس، فرن بمروحة وأمان كامل ودرج تسخين وباب Soft Close، بضمان ٥ سنين.",
+ "specs": {
+  "المقاس": "٩٠ × ٦٠ سم",
+  "الارتفاع": "٨٥ سم",
+  "الأمان": "أمان كامل (Full Safety)",
+  "الفرن": "فرن بمروحة (Oven Fan)",
+  "الشعلات": "شعلات كوب (Cup Burners)",
+  "درج التسخين": "نعم (Warming Drawer)",
+  "الباب": "Soft Close",
+  "اللون": "ستانلس",
+  "موديل المصنّع": "Modena stainless Soft Close",
+  "كود الموديل": "500019722",
+  "الضمان": "٥ سنين"
+ },
+ "specs_short": [
+  "٩٠×٦٠",
+  "أمان كامل",
+  "Soft Close",
+  "ضمان ٥ سنين"
+ ],
+ "pros": [
+  "أمان كامل — قطع غاز تلقائي لو الشعلة انطفت",
+  "باب الفرن Soft Close — بيقفل بهدوء من غير خبط",
+  "فرن بمروحة ودرج تسخين",
+  "ضمان ٥ سنين"
+ ],
+ "cons": [
+  "مفيش عدد شعلات في الجدول",
+  "٩٠ سم محتاج مساحة",
+  "ستانلس بيحتاج تنظيف منتظم"
+ ],
+ "best_for": "أسرة كبيرة عايزة بوتاجاز ٩٠ سم بأمان كامل وباب هادي.",
+ "watch_out": "قِس فتحة المطبخ واسأل عن عدد الشعلات.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Fresh مصر",
+   "url": "https://fresh.com.eg/en/products/fresh-gas-cooker-modena-stainless-90x60-soft-close",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Fresh",
+   "url": "https://fresh.com.eg/en/products/fresh-gas-cooker-modena-stainless-90x60-soft-close",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٩٠×٦٠",
+  "أمان كامل"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "fresh-cooker-modena-90-soft-close",
+ "image": "assets/img/products/fresh-cooker-modena-90-soft-close.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Fresh",
+  "page": "https://fresh.com.eg/en/products/fresh-gas-cooker-modena-stainless-90x60-soft-close",
+  "asset": "https://be.fresh.com.eg/media/catalog/product/cache/74c1057f7991b4edb2bc7bdaa94de933/f/r/fresh_gas_cooker_modena_stainless_90x60_1.png",
+  "checked": "2026-12-31"
+ },
+ "order": 16,
+ "image_w": 569,
+ "image_h": 569
+}
