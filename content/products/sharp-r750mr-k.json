@@ -1,0 +1,66 @@
+{
+ "slug": "sharp-r750mr-k",
+ "name": "ميكروويف شارب ٢٥ لتر جريل — R-750MR(K)",
+ "brand": "Sharp",
+ "model": "R-750MR(K)",
+ "category": "microwaves",
+ "summary": "ميكروويف شارب ٢٥ لتر بقدرة ٩٠٠ وات مع شواية و٦ برامج طهي، بلون أسود.",
+ "specs": {
+  "السعة": "٢٥ لتر",
+  "القدرة": "٩٠٠ وات",
+  "النوع": "ميكروويف + شواية (Grill)",
+  "عدد برامج الطهي": "٦ برامج",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٥١٣ × ٣٠٦.٢ × ٤٢٩.٥ مم",
+  "الوزن الصافي": "١٥.١ كجم",
+  "الضمان": "سنتان شامل",
+  "اللون": "أسود"
+ },
+ "specs_short": [
+  "٢٥ لتر",
+  "شواية",
+  "٦ برامج",
+  "ضمان سنتين"
+ ],
+ "pros": [
+  "٢٥ لتر + شواية — بتشوي الدجاج واللحمة مش تسخين بس",
+  "٦ برامج طهي جاهزة",
+  "ضمان سنتين",
+  "أسود بمقاس ٥١٣ مم عرض"
+ ],
+ "cons": [
+  "عمق ٤٢٩.٥ مم — أعمق من ميكروويف ٢٥ لتر العادي",
+  "١٥.١ كجم — تقيل نسبيًا",
+  "مفيش ذكر لمستويات الطاقة في الجدول"
+ ],
+ "best_for": "مطبخ محتاج تسخين وشوي في جهاز واحد.",
+ "watch_out": "قِس عمق الرصّة قبل الشراء (٤٢٩.٥ مم).",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Sharp",
+   "url": "https://www.elarabygroup.com/pub/en/sharp-microwave-grill-25-litre-900-watt-black-color-grill-6-cooking-menus-r-750mr-k",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Sharp",
+   "url": "https://www.elarabygroup.com/pub/en/sharp-microwave-grill-25-litre-900-watt-black-color-grill-6-cooking-menus-r-750mr-k",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٢٥ لتر",
+  "شواية"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "sharp-r750mr-k",
+ "image": "assets/img/products/sharp-r750mr-k.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Sharp",
+  "page": "https://www.elarabygroup.com/pub/en/sharp-microwave-grill-25-litre-900-watt-black-color-grill-6-cooking-menus-r-750mr-k",
+  "asset": "https://www.elarabygroup.com/media/catalog/product/cache/5116950b38ac2fccc004635ffc15cfa3/s/h/sharp-microwave-grill-25-liter-900-watt-6-menus-black-r-750mr-k-front.jpg",
+  "checked": "2026-12-31"
+ },
+ "order": 10,
+ "image_w": 600,
+ "image_h": 600
+}

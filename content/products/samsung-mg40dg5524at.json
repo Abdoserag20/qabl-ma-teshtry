@@ -1,0 +1,71 @@
+{
+ "slug": "samsung-mg40dg5524at",
+ "name": "ميكروويف سامسونج ٤٠ لتر شواية — MG40DG5524AT",
+ "brand": "Samsung",
+ "model": "MG40DG5524AT",
+ "category": "microwaves",
+ "summary": "ميكروويف سامسونج ٤٠ لتر بشواية وقدرة خرج ٩٠٠ وات و٦ مستويات طاقة، بلون ستانلس وكابينة سوداء.",
+ "specs": {
+  "السعة": "٤٠ لتر",
+  "طاقة الخرج (ميكروويف)": "٩٠٠ وات",
+  "استهلاك الطاقة (ميكروويف)": "١٥٠٠ وات",
+  "استهلاك الشواية": "١٤٠٠ وات",
+  "أقصى استهلاك": "٢٩٠٠ وات",
+  "مستويات الطاقة": "٦",
+  "النوع": "شواية",
+  "طريقة التحكم": "شاشة وقرص",
+  "خامة التجويف": "طلاء سيراميك",
+  "حجم القرص الدوّار": "٣٦٠ مم",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٥٥٥ × ٣١٣ × ٤٨٨ مم",
+  "اللون": "ستانلس ستيل / أسود",
+  "مصدر الطاقة": "٢٢٠ فولت / ٥٠ هرتز"
+ },
+ "specs_short": [
+  "٤٠ لتر",
+  "شواية",
+  "٦ مستويات",
+  "سيراميك"
+ ],
+ "pros": [
+  "٤٠ لتر — أكبر سعة ميكروويف في الكتالوج",
+  "شواية ١٤٠٠ وات + ٦ مستويات طاقة",
+  "تجويف بطلاء سيراميك — أنضف وأسهل في التنظيف",
+  "قفل أمان للأطفال وإزالة روائح و٣٠ ثانية إضافية"
+ ],
+ "cons": [
+  "أقصى استهلاك ٢٩٠٠ وات — محتاج مقبس قوي لوحده",
+  "٥٥٥ مم عرض × ٤٨٨ عمق — محتاج رصّة كبيرة",
+  "مفيش طهي بالبخار ولا طهي بمستشعر في الموديل ده"
+ ],
+ "best_for": "أسرة كبيرة أو حد بيستخدم الشواية والتسخين مع بعض.",
+ "watch_out": "اتأكد من مقبس مستقل يتحمل ٢٩٠٠ وات، وقِس الرصّة قبل الشراء.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Samsung",
+   "url": "https://www.samsung.com/eg/business/microwave-ovens/solo/mw5500d-grill-solo-mwo-seamless-and-recessed-handle-design-sheath-heater-mg40dg5524atgy/",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Samsung",
+   "url": "https://www.samsung.com/eg/business/microwave-ovens/solo/mw5500d-grill-solo-mwo-seamless-and-recessed-handle-design-sheath-heater-mg40dg5524atgy/",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٤٠ لتر",
+  "شواية"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "samsung-mg40dg5524at",
+ "image": "assets/img/products/samsung-mg40dg5524at.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Samsung",
+  "page": "https://www.samsung.com/eg/business/microwave-ovens/solo/mw5500d-grill-solo-mwo-seamless-and-recessed-handle-design-sheath-heater-mg40dg5524atgy/",
+  "asset": "https://images.samsung.com/is/image/samsung/p6pim/eg/mg40dg5524atgy/gallery/eg-mw5500d-mg40dg5524at-mg40dg5524atgy-543825175?$1164_776_PNG$",
+  "checked": "2026-12-31"
+ },
+ "order": 12,
+ "image_w": 900,
+ "image_h": 600
+}

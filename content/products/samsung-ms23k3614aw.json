@@ -1,0 +1,64 @@
+{
+ "slug": "samsung-ms23k3614aw",
+ "name": "ميكروويف سامسونج ٢٣ لتر بدون شواية — MS23K3614AW",
+ "brand": "Samsung",
+ "model": "MS23K3614AW",
+ "category": "microwaves",
+ "summary": "ميكروويف سامسونج ٢٣ لتر بقدرة استهلاك ١١٥٠ وات وبدون شواية، أبعاده ٤٨٩ × ٢٧٥ × ٣٧٤ مم.",
+ "specs": {
+  "السعة": "٢٣ لتر",
+  "استهلاك الطاقة (ميكروويف)": "١١٥٠ وات",
+  "النوع": "بدون شواية",
+  "نوع التركيب": "منفصل (غير مضمّن)",
+  "الأبعاد (عرض × ارتفاع × عمق)": "٤٨٩ × ٢٧٥ × ٣٧٤ مم",
+  "الساعة": "نعم"
+ },
+ "specs_short": [
+  "٢٣ لتر",
+  "١١٥٠ وات",
+  "بدون شواية",
+  "٤٨٩ مم عرض"
+ ],
+ "pros": [
+  "٢٣ لتر بمقاس ٤٨٩ مم عرض — أضيق من ميكروويف ٢٥ لتر",
+  "ساعة مدمجة",
+  "ارتفاع ٢٧٥ مم — بياخد مساحة رأسية أقل",
+  "سامسونج بمصدر مواصفات كامل"
+ ],
+ "cons": [
+  "بدون شواية — تسخين بس",
+  "مفيش ذكر لمستويات الطاقة أو البرامج في الجدول",
+  "الضمان مش مذكور في صفحة المواصفات"
+ ],
+ "best_for": "مطبخ صغير محتاج ميكروويف تسخين بمقاس مضغوط.",
+ "watch_out": "اسأل عن مدة الضمان من التاجر — مش مذكورة في جدول المواصفات.",
+ "sources": [
+  {
+   "label": "صفحة المنتج على Samsung",
+   "url": "https://www.samsung.com/eg/microwave-ovens/solo/mw3500k-dual-dial-ms23k3614aw-eg/",
+   "checked": "2026-12-31"
+  },
+  {
+   "label": "صورة المنتج — الموقع الرسمي Samsung",
+   "url": "https://www.samsung.com/eg/microwave-ovens/solo/mw3500k-dual-dial-ms23k3614aw-eg/",
+   "checked": "2026-12-31"
+  }
+ ],
+ "tags": [
+  "٢٣ لتر",
+  "بدون شواية"
+ ],
+ "added": "2026-12-31",
+ "updated": "2026-12-31",
+ "id": "samsung-ms23k3614aw",
+ "image": "assets/img/products/samsung-ms23k3614aw.webp",
+ "image_source": {
+  "label": "صورة المنتج — الموقع الرسمي Samsung",
+  "page": "https://www.samsung.com/eg/microwave-ovens/solo/mw3500k-dual-dial-ms23k3614aw-eg/",
+  "asset": "https://images.samsung.com/is/image/samsung/p6pim/eg/ms23k3614aw-eg/gallery/eg-mw3500k-solo-mwo-with-dual-dial-ms23k3614aw-eg-543825090?$1164_776_PNG$",
+  "checked": "2026-12-31"
+ },
+ "order": 11,
+ "image_w": 900,
+ "image_h": 600
+}
