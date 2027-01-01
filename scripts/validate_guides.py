@@ -8,7 +8,7 @@ Checks (all must pass):
   - 'updated' (when present) is a YYYY-MM-DD date and not older than 'date'
   - the page's related slugs (if any) all exist
   - the rendered page in docs/ exists and contains the sources block
-Optional: --live also fetches each source URL and reports non-200s (LG/Fresh
+Optional: --links crawls every internal href in docs/; --live also fetches each source URL and reports non-200s (LG/Fresh
 reject non-browser clients, so those are reported as "blocked", not failures).
 """
 import glob, json, os, re, sys
@@ -106,6 +106,28 @@ def main():
                 blocked += 1
                 print("  non-200 %s %s (used by %s)" % (code, u, ", ".join(sorted(set(urls_seen[u])))))
         print("live check: %d non-200 (LG/Fresh block non-browser clients)" % blocked)
+
+    if "--links" in sys.argv:
+        from urllib.parse import urlparse
+        broken = {}
+        total = 0
+        for f in glob.glob(os.path.join(DOCS, "**", "*.html"), recursive=True):
+            base = os.path.dirname(f)
+            html = open(f, encoding="utf-8").read()
+            for href in re.findall(r'href="([^"]+)"', html):
+                if href.startswith(("http", "mailto:", "tel:", "#", "javascript:", "sms:", "data:")):
+                    continue
+                p = urlparse(href).path
+                if not p:
+                    continue
+                target = os.path.normpath(os.path.join(base, p)) if not p.startswith("/") \
+                    else os.path.normpath(os.path.join(DOCS, p.lstrip("/")))
+                total += 1
+                if not os.path.exists(target):
+                    broken.setdefault(href, set()).add(os.path.relpath(f, DOCS))
+        print("internal links: %d | broken: %d" % (total, len(broken)))
+        for h, files in list(broken.items())[:20]:
+            fail(msgs, "links", "%s (from %s)" % (h, ", ".join(sorted(files)[:2])))
 
     if msgs:
         print("FAIL:")
