@@ -3,9 +3,9 @@
  "generated_at": "2026-12-31",
  "note": "ملف واحد لكل روابط أمازون. الزرار بيتعرض بس لو buy_enabled=true (ASIN متحقق وكود الموديل ظاهر حرفيًا في عنوان إعلان أمازون). ممنوع سعر أو «أرخص سعر» أو خصم في أي صفحة.",
  "counts": {
-  "buy_enabled": 32,
+  "buy_enabled": 37,
   "out_of_stock": 2,
-  "total": 40
+  "total": 45
  },
  "items": [
   {
@@ -681,6 +681,91 @@
    "status": "verified",
    "slot": "buy-primary",
    "evidence": "عنوان الإعلان: Ariston Andris Electric Water Heater, 30 Liters - RUBIS PRO 30 V EG — متوفر 2027-01-01"
+  },
+  {
+   "page": "products/toshiba-mw3-em25peibk.html",
+   "slug": "toshiba-mw3-em25peibk",
+   "brand": "Toshiba",
+   "model": "MW3-EM25PEI(BK)",
+   "asin": "B0FMQ9VVXX",
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B0FMQ9VVXX?tag=beforeyoub07f-21",
+   "verified_at": "2027-01-01",
+   "available": true,
+   "asin_verified": true,
+   "availability_checked_at": "2027-01-01",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان الإعلان: Toshiba Microwave MW3-EM25PEI(BK) 1000W Origin Inverter — متوفر 2027-01-01"
+  },
+  {
+   "page": "products/tornado-tof-49y.html",
+   "slug": "tornado-tof-49y",
+   "brand": "Tornado",
+   "model": "TOF-49Y",
+   "asin": "B09HSK8H8K",
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B09HSK8H8K?tag=beforeyoub07f-21",
+   "verified_at": "2027-01-01",
+   "available": true,
+   "asin_verified": true,
+   "availability_checked_at": "2027-01-01",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان الإعلان: TORNADO Orbit Fan 16 Inch 4 Blades White TOF-49Y — متوفر 2027-01-01"
+  },
+  {
+   "page": "products/tornado-tvc-1600mr.html",
+   "slug": "tornado-tvc-1600mr",
+   "brand": "Tornado",
+   "model": "TVC-1600MR",
+   "asin": "B0101SKLZY",
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B0101SKLZY?tag=beforeyoub07f-21",
+   "verified_at": "2027-01-01",
+   "available": true,
+   "asin_verified": true,
+   "availability_checked_at": "2027-01-01",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان الإعلان: TORNADO Vacuum Cleaner 1600 Watt HEPA Filter Black x Red TVC-1600MR — متوفر 2027-01-01"
+  },
+  {
+   "page": "products/fresh-microwave-28l-fmw-28ecb.html",
+   "slug": "fresh-microwave-28l-fmw-28ecb",
+   "brand": "Fresh",
+   "model": "FMW-28ECB",
+   "asin": "B01LQ92QAU",
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B01LQ92QAU?tag=beforeyoub07f-21",
+   "verified_at": "2027-01-01",
+   "available": true,
+   "asin_verified": true,
+   "availability_checked_at": "2027-01-01",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان الإعلان: Fresh FMW-28ECB Microwave Oven 28L, Black — متوفر 2027-01-01"
+  },
+  {
+   "page": "products/fresh-esk17154-kettle.html",
+   "slug": "fresh-esk17154-kettle",
+   "brand": "Fresh",
+   "model": "ESK17154 (500011511)",
+   "asin": "B08X6DB7ZS",
+   "tag": "beforeyoub07f-21",
+   "url": "https://www.amazon.eg/dp/B08X6DB7ZS?tag=beforeyoub07f-21",
+   "verified_at": "2027-01-01",
+   "available": true,
+   "asin_verified": true,
+   "availability_checked_at": "2027-01-01",
+   "buy_enabled": true,
+   "status": "verified",
+   "slot": "buy-primary",
+   "evidence": "عنوان الإعلان: Fresh Stainless Kettle ESK17154 1.7 Liters — متوفر 2027-01-01"
   }
  ],
  "availability_checked_at": "2027-01-01"
