@@ -4,10 +4,11 @@ slug: ac-capacity-calculator
 description: حاسبة مجانية لتحديد قدرة التكييف المناسبة لغرفتك بالمتر المربع: BTU والحصان، مع عوامل الشمس وعدد الأفراد وارتفاع السقف.
 date: 2026-12-25
 read: 6
-updated: 2026-12-25
-faq: [{"q": "إزاي أحسب قدرة التكييف؟", "a": "٦٠٠ وحدة BTU لكل متر مربع، مع تعديل للشمس وعدد الأفراد والطابق."}, {"q": "ليه القدرة الزيادة مش مكسب؟", "a": "لأن الجهاز بيسقّع ويقف قبل إزالة الرطوبة، فتحس ببرد غير مريح."}, {"q": "إيه اللي بيغيّر الحساب؟", "a": "الرطوبة، النوافذ الكبيرة، المطبخ، وارتفاع السقف."}]
+updated: 2027-01-01
+faq: [{"q": "إزاي أحسب قدرة التكييف؟", "a": "١٠٠٠ وحدة BTU لكل متر مربع حسب جدول جهاز حماية المستهلك، مع تعديل للشمس وعدد الأفراد والطابق."}, {"q": "ليه القدرة الزيادة مش مكسب؟", "a": "لأن الجهاز بيسقّع ويقف قبل إزالة الرطوبة، فتحس ببرد غير مريح."}, {"q": "إيه اللي بيغيّر الحساب؟", "a": "الرطوبة، النوافذ الكبيرة، المطبخ، وارتفاع السقف."}]
 related: ac-1-5-vs-2-25, inverter-vs-standard-ac, split-vs-window-ac, electricity-cost-calculator
 decision: ["القدرة بتتحسب من المساحة والحمل الحراري، مش من رقم «الحصان» في الإعلان.", "في مصر، جدول جهاز حماية المستهلك بيربط المساحة بالقدرة بمعدل يقرب من ١٠٠٠ BTU لكل متر مربع (١٠ متر ≈ ١٠ آلاف BTU).", "الدور الأخير والسقف المعرّض للشمس والشبابيك الغربية بيزودوا القدرة المطلوبة.", "الإنفرتر أوفر لو التكييف بيشتغل ساعات طويلة، والعادي مناسب للاستخدام القصير."]
+sources: [{"label": "جهاز حماية المستهلك المصري — الجهد المطلوب للمساحات بالنسبة لأجهزة التكيف", "url": "https://cpa.gov.eg/ar-eg/%D9%86%D8%B5%D8%A7%D8%A6%D8%AD-%D8%B9%D8%A7%D9%85%D8%A9/ArtMID/471/ArticleID/1964/%D8%A7%D9%84%D8%AC%D9%87%D8%AF-%D8%A7%D9%84%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%84%D9%84%D9%85%D8%B3%D8%A7%D8%AD%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D9%86%D8%B3%D8%A8%D8%A9-%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9-%D8%A7%D9%84%D8%AA%D9%83%D9%8A%D9%81", "checked": "2027-01-01"}, {"label": "مواصفات LG — صفحة المنتج الرسمية (S4-Q12JA3AE)", "url": "https://www.lg.com/eg_ar/residential-air-conditioners/single-split-inverter-air-conditioners/s4-q12ja3ae/", "checked": "2027-01-01"}, {"label": "مواصفات Fresh — صفحة المنتج الرسمية (Smart Inverter Cool Plasma)", "url": "https://fresh.com.eg/en/products/fresh-air-conditioner-smart-inverter-2-25-hp-cool-plasma", "checked": "2027-01-01"}, {"label": "مواصفات Sharp — صفحة المنتج الرسمية (AY-AP12ZHE)", "url": "https://www.elarabygroup.com/pub/en/sharp-split-air-conditioner-1-5-hp-cool-heat-digital-plasmacluster-white-ay-ap12zhe", "checked": "2027-01-01"}, {"label": "جهاز حماية المستهلك المصري — الموقع الرسمي", "url": "https://www.cpa.gov.eg/", "checked": "2027-01-01"}]
 ---
 <p class="lede">أكبر خطأ في شراء التكييف: قدرة أكبر من اللازم أو أقل. الأقل مش هتبرّد، والأكبر بتستهلك أكتر وبتشتغل بكرات وقطع تشغيل متكررة. الحاسبة دي تقدّر القدرة على أساس مساحة غرفتك وعوامل بسيطة.</p>
 
@@ -16,9 +17,9 @@ decision: ["القدرة بتتحسب من المساحة والحمل الحر�
 <input id="area" type="number" inputmode="decimal" placeholder="مثال: 20" min="4" max="120">
 <label for="sun">تعرض الغرفة للشمس</label>
 <select id="sun">
-<option value="1.0">مظللة أغلب اليوم</option>
-<option value="1.1" selected>شمس جزئية</option>
-<option value="1.25">شمس مباشرة على الشبابيك أغلب اليوم</option>
+<option value="0.95">مظللة أغلب اليوم</option>
+<option value="1.0" selected>شمس جزئية</option>
+<option value="1.15">شمس مباشرة على الشبابيك أغلب اليوم</option>
 </select>
 <label for="people">عدد الأفراد اللي بيقعدوا في الغرفة عادة</label>
 <input id="people" type="number" inputmode="numeric" value="2" min="1" max="12">
@@ -29,7 +30,7 @@ decision: ["القدرة بتتحسب من المساحة والحمل الحر�
 </select>
 <input type="button" id="ac-go" value="احسب القدرة">
 <div class="out" id="ac-out">اكتب مساحة الغرفة واضغط «احسب القدرة».</div>
-<p class="note">الحساب تقديري ويعتمد على متوسط ٦٠٠ وحدة BTU لكل متر مربع في مناخ مصر، مع تعديلات للشمس وعدد الأفراد والطابق. الغرف ذات النوافذ الزجاجية الكبيرة أو المطابخ تحتاج قدرة أعلى — راجع فني تركيب معتمد قبل الشراء.</p>
+<p class="note">الحساب تقديري ومبني على جدول جهاز حماية المستهلك المصري: ١٠٠٠ وحدة BTU لكل متر مربع (١٠ م² ≈ ١٠ آلاف BTU ≈ ١.٢٥ حصان)، مع تعديلات للشمس وعدد الأفراد والطابق. الغرف ذات النوافذ الزجاجية الكبيرة أو المطابخ تحتاج قدرة أعلى — راجع فني تركيب معتمد قبل الشراء.</p>
 </div>
 <script>
 (function(){
@@ -41,15 +42,18 @@ decision: ["القدرة بتتحسب من المساحة والحمل الحر�
     var sun=parseFloat(document.getElementById('sun').value);
     var ppl=parseInt(document.getElementById('people').value||'2',10);
     var fl=parseFloat(document.getElementById('floor').value);
-    var btu=a*600*sun+(Math.max(0,ppl-2)*400)+(a*600*fl);
+    var btu=a*1000*sun+(Math.max(0,ppl-2)*400)+(a*1000*fl);
     btu=Math.round(btu/500)*500;
-    var hp=(btu/9000);
+    var hp=(btu/8000);
     var rec;
-    if(hp<=1.1) rec='١ حصان (٩٠٠٠ BTU) أو ١.٢٥ حصان حسب ظروف الغرفة';
-    else if(hp<=1.6) rec='١.٥ حصان (١٢٠٠٠ BTU)';
-    else if(hp<=2.2) rec='٢.٢٥ حصان (١٨٠٠٠ BTU)';
-    else if(hp<=2.8) rec='٣ حصان (٢٤٠٠٠ BTU)';
-    else rec='أكثر من ٣ حصان — يُفضّل وحدة مركزية أو أكتر من وحدة، استشر فنيًا';
+    if(btu<=10000) rec='١.٢٥ حصان (١٠ آلاف BTU)';
+    else if(btu<=12000) rec='١.٥ حصان (١٢ ألف BTU)';
+    else if(btu<=16000) rec='٢ حصان (١٦ ألف BTU)';
+    else if(btu<=20000) rec='٢.٥ حصان (٢٠ ألف BTU)';
+    else if(btu<=24000) rec='٣ حصان (٢٤ ألف BTU)';
+    else if(btu<=32000) rec='٤ حصان (٣٢ ألف BTU)';
+    else if(btu<=40000) rec='٥ حصان (٤٠ ألف BTU)';
+    else rec='أكثر من ٥ حصان — يُفضّل أكتر من وحدة أو نظام مركزي، استشر فنيًا';
     document.getElementById('ac-out').textContent='القدرة التقديرية: '+btu.toLocaleString('en-US')+' BTU ≈ '+hp.toFixed(1)+' حصان — المقاس الأنسب: '+rec;
   });
 })();

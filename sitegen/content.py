@@ -32,6 +32,12 @@ def load_pages():
             except Exception:
                 meta["faq"] = []
         meta.setdefault("faq", [])
+        if "sources" in meta and isinstance(meta["sources"], str):
+            try:
+                meta["sources"] = json.loads(meta["sources"])
+            except Exception:
+                meta["sources"] = []
+        meta.setdefault("sources", [])
         meta["related"] = [s.strip() for s in meta.get("related", "").split(",") if s.strip()]
         meta["category"] = meta.get("category") or C.ARTICLE_CATS.get(meta["slug"], "")
         pages.append(meta)

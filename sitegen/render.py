@@ -187,6 +187,16 @@ def render_article(meta, pages, products):
     if meta.get("faq"):
         faq_html = '<div class="box faq" id="faq"><h2>أسئلة شائعة</h2>%s</div>' % \
             "".join('<h3>%s</h3><p>%s</p>' % (e(q["q"]), e(q["a"])) for q in meta["faq"])
+    sources_html = ""
+    if meta.get("sources"):
+        lis = "".join(
+            '<li><a href="%s" target="_blank" rel="noopener nofollow">%s</a> — تم الفحص: %s</li>'
+            % (e(x.get("url", "")), e(x.get("label", "")), e(x.get("checked", "")))
+            for x in meta["sources"] if x.get("url"))
+        if lis:
+            sources_html = ('<div class="box mt-3" id="sources"><h3>المصادر وتاريخ الفحص</h3>'
+                            '<p class="small muted">الأرقام والمواصفات في الدليل ده متاخدة من المصادر دي، وكل مصدر اتفتح واتفحص في التاريخ المكتوب جنبه.</p>'
+                            '<ul class="clean">%s</ul></div>' % lis)
     prevnext = ""
     same_cat = [x for x in pages if x["type"] != "page" and x.get("category") == cat_slug]
     idx = [i for i, x in enumerate(same_cat) if x["slug"] == slug]
@@ -249,6 +259,7 @@ def render_article(meta, pages, products):
     {toc_html}
     <div class="prose">{body}</div>
     {faq_html}
+    {sources_html}
     {share}
     <div class="box warn mt-3"><h3>قبل ما تدفع</h3><p>الأسعار والتوفر بيتغيروا كل يوم، وإحنا مش بنكتب أرقام أسعار في المحتوى عن قصد. افتح صفحة المنتج على المتجر وشوف السعر النهائي والشحن والضمان قبل الشراء.</p></div>
   </div>
