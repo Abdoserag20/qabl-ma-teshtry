@@ -59,6 +59,7 @@ def main():
     changed, failed = [], []
     # one HTTP request per ASIN: the same listing can back several pages (product page + guides)
     cache = {}
+    done = 0
     for it in data["items"]:
         verified = it.get("status") == "verified" and bool(it.get("asin"))
         it["asin_verified"] = verified
@@ -67,7 +68,7 @@ def main():
             it["buy_enabled"] = False
             continue
         if it["asin"] not in cache:
-            time.sleep(1.5)  # pace requests: Amazon starts returning 503 on bursts
+            time.sleep(0.7)  # pace requests: Amazon starts returning 503 on bursts
             try:
                 cache[it["asin"]] = ("ok", parse_available(fetch(it["asin"], tag)))
             except Exception as e:
@@ -83,6 +84,11 @@ def main():
         it["buy_enabled"] = bool(available)
         if before is not None and before != available:
             changed.append((it["asin"], it["model"], "back in stock" if available else "out of stock"))
+        done += 1
+        if not dry and done % 10 == 0:
+            # checkpoint: a timeout mid-run must not throw away the checks already done
+            with open(DATA, "w", encoding="utf-8") as fh:
+                json.dump(data, fh, ensure_ascii=False, indent=1)
     data["availability_checked_at"] = today
     data["counts"] = {
         "buy_enabled": sum(1 for i in data["items"] if i.get("buy_enabled")),
