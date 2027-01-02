@@ -974,7 +974,7 @@ def compare_slug(a, b):
     return "compare/%s-vs-%s.html" % (x, y)
 
 
-def render_compare_page(a, b, products):
+def render_compare_page(a, b, products, compact_title=False):
     depth = 1
     path = compare_slug(a, b)
     cat = C.CATEGORY_NAMES.get(a.get("category"), "")
@@ -1044,7 +1044,26 @@ def render_compare_page(a, b, products):
   <div class="section-head"><div><span class="eyebrow">المصادر</span><h2>كل رقم هنا ليه مصدر</h2></div></div>
   <ul class="src-list">{''.join(sources) or '<li>المواصفات من صفحات المصنّع الرسمية — راجع صفحة كل منتج.</li>'}</ul>
 </div>"""
-    doc = head("مقارنة %s و%s — الفروق والمواصفات | %s" % (a["name"], b["name"], C.BRAND),
+    from collections import Counter as _C
+    _models = _C(((p.get("model") or "").strip()) for p in products)
+    def _cmp_key(p):
+        m = (p.get("model") or "").strip()
+        if m and _models[m] == 1:
+            return m
+        nm = (p.get("name") or "").strip()
+        if "—" in nm:
+            tail = nm.rsplit("—", 1)[1].strip()
+            if tail:
+                return tail
+        toks = nm.split()
+        return toks[-1] if toks else p["id"]
+    _ka, _kb = _cmp_key(a), _cmp_key(b)
+    if _ka == _kb:
+        _ka, _kb = a["id"], b["id"]
+    _title = ("مقارنة %s و%s — الفروق | %s" % (_ka, _kb, C.BRAND)
+              if compact_title else
+              "مقارنة %s و%s — الفروق والمواصفات | %s" % (a["name"], b["name"], C.BRAND))
+    doc = head(_title,
                "مقارنة %s و%s مواصفة بمواصفة: الفروق، المميزات والعيوب، ومين يناسبه كل واحد — بمصادر من صفحة المصنّع." % (a["name"], b["name"]),
                path, depth, ld) + header(depth, "compare.html", True) + body + footer(depth) + scripts(depth, ("share",))
     return path, doc

@@ -72,8 +72,16 @@ def main():
 
     # ---- ready-made comparison pages (same-category pairs from real product data) ----
     cmp_pairs = R.compare_pairs(products)
-    for a, b in cmp_pairs:
-        path, doc = R.render_compare_page(a, b, products)
+    # Some product names are long enough that the 62-char SERP title truncates before the
+    # distinguishing part, so different pairs end up with identical <title> tags. Detect those
+    # collisions up front and give just those pages a compact model-code title.
+    from collections import Counter as _Counter
+    from sitegen import templates as _T
+    _cmp_titles = ["%s" % _T.page_title("مقارنة %s و%s — الفروق والمواصفات | %s" % (a["name"], b["name"], C.BRAND)) for a, b in cmp_pairs]
+    _dup_titles = {x for x, n in _Counter(_cmp_titles).items() if n > 1}
+    _cmp_compact = [(_cmp_titles[i] in _dup_titles) for i in range(len(cmp_pairs))]
+    for _i, (a, b) in enumerate(cmp_pairs):
+        path, doc = R.render_compare_page(a, b, products, compact_title=_cmp_compact[_i])
         write(path, doc)
         written.append(path)
         urls.append((path, TODAY))
