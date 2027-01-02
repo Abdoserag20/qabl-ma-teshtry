@@ -330,7 +330,8 @@ main{min-height:60vh}
 .prose a:hover{text-decoration-color:var(--accent)}
 .prose blockquote{margin:26px 0;padding:16px 20px;border-inline-start:3px solid var(--accent);background:var(--surface-2);border-radius:0 var(--r) var(--r) 0;color:var(--ink)}
 .prose code{font-family:var(--font-mono);font-size:.92em;background:var(--surface-3);padding:2px 6px;border-radius:6px;border:1px solid var(--line)}
-.prose table{width:100%;border-collapse:collapse;margin:24px 0;font-size:14.5px;display:block;overflow-x:auto;white-space:nowrap}
+.prose{min-width:0}
+.prose table{width:100%;max-width:100%;border-collapse:collapse;margin:24px 0;font-size:14.5px;display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;white-space:nowrap}
 .prose th,.prose td{border:1px solid var(--line);padding:11px 13px;text-align:start;vertical-align:top}
 .prose th{background:var(--surface-3);font-weight:700;color:var(--ink);white-space:normal}
 .prose tr:nth-child(even) td{background:color-mix(in srgb,var(--surface) 60%,transparent)}
@@ -465,7 +466,8 @@ html.js .reveal.in{animation:fadeUp .6s var(--ease-out) forwards}
 
 /* ---------- 16. Responsive ---------- */
 @media (max-width:1080px){
-  .article-layout{grid-template-columns:1fr}
+  .article-layout{grid-template-columns:minmax(0,1fr)}
+  .article-layout>*{min-width:0}
   .article-aside{position:static;flex-direction:row;flex-wrap:wrap}
   .aside-card{flex:1 1 260px}
   .footer-grid{grid-template-columns:1fr 1fr}
@@ -491,6 +493,8 @@ html.js .reveal.in{animation:fadeUp .6s var(--ease-out) forwards}
   .search{padding:4px}
   .search .btn{padding:9px 14px;font-size:14px}
   .prose table{font-size:13.5px}
+  .prose table{white-space:normal}
+  .prose th{white-space:nowrap}
   .footer-grid{grid-template-columns:1fr}
   .compare-bar .wrap{padding-block:10px}
   .toasts{inset-inline:12px;bottom:12px;max-width:none}
